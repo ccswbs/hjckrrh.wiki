@@ -52,14 +52,14 @@ To fix this issue, prior to starting the migration manually create the folder *f
 
 The migration should be run from the command-line, with the command `drush import-html subgroup`. This should be ran from the path you have designated as the site root in earlier steps. The subgroup is the folder of html files within the main folder of the html files that was brought over. For example if the old site had the following structure:
 
-> site/
-> home.html
-> ---- contact/
-> ---- ---- contact_us.html
-> ---- ---- other_page.html
-> ---- undergrad/
-> ---- ---- page1.html
-> ---- ---- page2.html
+> site/  
+> home.html  
+> ---- contact/  
+> ---- ---- contact_us.html  
+> ---- ---- other_page.html  
+> ---- undergrad/  
+> ---- ---- page1.html  
+> ---- ---- page2.html  
 
 In this case, the two sub-groups would be contact and undergrad. This migration would then be:
 `drush import-html contact/`
