@@ -62,5 +62,11 @@ The migration should be run from the command-line, with the command `drush impor
 > ---- ---- page2.html  
 
 In this case, the two sub-groups would be contact and undergrad. This migration would then be:
-`drush import-html contact/`
+`drush import-html contact/`  
 `drush import-html undergrad/`
+
+# Post Migration
+##URL Redirects
+##Links
+
+# Troubleshooting
