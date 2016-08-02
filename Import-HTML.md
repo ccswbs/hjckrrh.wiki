@@ -87,10 +87,10 @@ This should fix the links to the images and the files. If they still don't work 
 
 ###Links to the same Site
 
-These are a little trickier to fix as the links are changed to link to the static html page that gets moved to the imported directory. Use the following, ensuring that the "Use Regular Expressions" is checked off:
+These are a little trickier to fix as the links are changed to link to the static html page that gets moved to the imported directory. Use the following, ensuring that the "Use Regular Expressions" is checked off:  
 
-**Search** >([A-Z-]{1,})(\/sites\/uoguelph.ca.[A-Z-]{1,}\/files\/public\/imported)([A-Z\/_]{1,})(.shtml)
-**Replace** >\1\3
+**Search** ([A-Z-]{1,})(\/sites\/uoguelph.ca.[A-Z-]{1,}\/files\/public\/imported)([A-Z\/_]{1,})(.shtml)
+**Replace** \1\3
 
 If the pages are brought over as something other than .shtml then change accordingly.
 
@@ -98,6 +98,6 @@ If the pages are brought over as something other than .shtml then change accordi
 
 Here are some of the weird things you may encounter:
 
-* **Images won't show up even after fixing the links and ensuring the proper permissions: ** One of the weird causes of this issue is when the files that are imported have spaces in the name. The module strips these spaces and replaces them with underscores, but doesn't update the links. If any links have %20 in them, this is most likely the reason. To fix this, use the search and replace module to change the "%20" to "_".
+* **Images won't show up even after fixing the links and ensuring the proper permissions:** One of the weird causes of this issue is when the files that are imported have spaces in the name. The module strips these spaces and replaces them with underscores, but doesn't update the links. If any links have %20 in them, this is most likely the reason. To fix this, use the search and replace module to change the "%20" to "_".
 
 * On a more broad note, the module does not handle any % in links well. If files on the server have % in them, try and remove them and see if that works.
