@@ -29,7 +29,7 @@ Navigate to:
 */var/www/html/aoda.---.uoguelph.ca/aoda/sites/uoguelph.ca.site/files/site/*
 Hit the "Next" button at the bottom of the page to save these changes, but immediately hit back.
 
-2. Once back, navigate to the Manage Settings tab. Ensure the following are set:
+Once back, navigate to the Manage Settings tab. Ensure the following are set:
 * *Import and content analysis options\>Import template to use\>* simplehtml2simplehtml 
 * *Replication Options\>URLs and Linking\>* Trim suffixes, Legacy Aliases, Try to relink Files by discarding suffixes (checked on)
 * *Replication Options\>Data Mapping Rules\>Field Mapping*  
