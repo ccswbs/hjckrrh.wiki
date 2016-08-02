@@ -80,8 +80,8 @@ Most that we have encountered look like this when they come through:
 
 They are missing the site name before the /sites/ in the URL. To fix this simply bring up the search and replace module and use the following:  
   
-**Search** >/sites/uoguelph.ca.SITE/files/public/imported/  
-**Replace** >/SITE/sites/uoguelph.ca.SITE/files/public/imported/
+**Search** /sites/uoguelph.ca.SITE/files/public/imported/  
+**Replace** /SITE/sites/uoguelph.ca.SITE/files/public/imported/
 
 This should fix the links to the images and the files. If they still don't work see the troubleshooting section.
 
@@ -102,3 +102,5 @@ Here are some of the weird things you may encounter:
 * **Images won't show up even after fixing the links and ensuring the proper permissions:** One of the weird causes of this issue is when the files that are imported have spaces in the name. The module strips these spaces and replaces them with underscores, but doesn't update the links. If any links have %20 in them, this is most likely the reason. To fix this, use the search and replace module to change the "%20" to "_".
 
 * On a more broad note, the module does not handle any % in links well. If files on the server have % in them, try and remove them and see if that works.
+
+* **Something messed up and I need to roll-back:** To our knowledge there is nothing like `drush mr` so to "rollback" the site simply select all the pages in "find content" and then delete all the pages 
