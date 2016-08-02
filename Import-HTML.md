@@ -80,7 +80,7 @@ Most that we have encountered look like this when they come through:
 
 They are missing the site name before the /sites/ in the URL. To fix this simply bring up the search and replace module and use the following:  
   
-**Search** >/sites/uoguelph.ca.SITE/files/public/imported/
+**Search** >/sites/uoguelph.ca.SITE/files/public/imported/  
 **Replace** >/SITE/sites/uoguelph.ca.SITE/files/public/imported/
 
 This should fix the links to the images and the files. If they still don't work see the troubleshooting section.
@@ -90,7 +90,7 @@ This should fix the links to the images and the files. If they still don't work 
 
 These are a little trickier to fix as the links are changed to link to the static html page that gets moved to the imported directory. Use the following, ensuring that the "Use Regular Expressions" is checked off:  
 
-**Search** ([A-Z-]{1,})(\/sites\/uoguelph.ca.[A-Z-]{1,}\/files\/public\/imported)([A-Z\/_]{1,})(.shtml)
+**Search** ([A-Z-]{1,})(\/sites\/uoguelph.ca.[A-Z-]{1,}\/files\/public\/imported)([A-Z\/_]{1,})(.shtml)  
 **Replace** \1\3
 
 If the pages are brought over as something other than .shtml then change accordingly.
