@@ -78,7 +78,8 @@ This module does not handle the multi-site installation gracefully, and needs so
 Most that we have encountered look like this when they come through:
 `/sites/uoguelph.ca.SITE/files/public/imported/...`
 
-They are missing the site name before the /sites/ in the URL. To fix this simply bring up the search and replace module and use the following:
+They are missing the site name before the /sites/ in the URL. To fix this simply bring up the search and replace module and use the following:  
+  
 **Search** >/sites/uoguelph.ca.SITE/files/public/imported/
 **Replace** >/SITE/sites/uoguelph.ca.SITE/files/public/imported/
 
