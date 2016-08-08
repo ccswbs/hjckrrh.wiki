@@ -95,6 +95,17 @@ These are a little trickier to fix as the links are changed to link to the stati
 
 If the pages are brought over as something other than .shtml then change accordingly.
 
+###Changing from unfiltered HTML to filtered HTML
+This step is vital as the client won't be able to edit any unfiltered html page.
+Recommend making a backup or doing this on a copy of the site prior to doing it on the actual site.
+
+1. Use Find and Replace Scanner module (scanner) to find all instances of "\n" with regular expression search turned on.
+2. Replace all instances of "\n" with blank (nothing).
+3. Check your pages to ensure they are showing the way you would like them to (eg. no line breaks inserted)
+4. If you know all the fields with formats that you have to update, you can skip the next step. Otherwise, on your server, switch to mysql and type ```use information_schema;``` then type ```SELECT table_name, column_name from COLUMNS where table_schema='your-database-name' and column_name LIKE "%format%";``` This will give you a list of tables that you may need to update. Some system tables (eg. date_formats, filter, etc.) you can ignore because they are unrelated to your data fields.
+5. For each table and corresponding field, run the following: ```update sample-table set sample-format-column='filtered_html' where sample-format-column='unfiltered_html';```
+6. Leave mysql and run drush cc all
+
 # Troubleshooting
 
 Here are some of the weird things you may encounter:
