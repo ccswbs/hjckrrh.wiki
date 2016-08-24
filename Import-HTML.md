@@ -68,8 +68,20 @@ In this case, the two sub-groups would be contact and undergrad. This migration 
 This will migrate all the pages in the sub-folder and will create a menu with that name.
 
 # Post Migration
+
+##NOTE:  
+Next import-html migration, check if not deleting the redirects, just the aliases removes the infinite loops, and lets us skip some steps.
+
 ##URL Redirects
 This module creates redirects for each page that comes over, which will cause infinite loops. Go to *Configuration>URL Redirects* and select all the redirects and delete them.
+
+##Fix URL Aliases  
+Need to delete the generated aliases that have the form "content/" or "*.html" as the user can only change the most recent URL alias, which may not allow them to change the current alias. To fix this issue:  
+1. If the old site was drupal then run `delete from url_alias where alias like "content\/%" or alias like "%.html";`
+2. If the old site was html then you need to convert the *.html aliases into redirects  
+    -Get list of all *.html aliases by running something like `select * from url_alias where alias like '%.html'`  
+    -Make a csv file with the following columns: From URL, To URL, Redirect Status, Language  
+    -Use the path_redirect_import old aliases of format  
 
 ##Links
 This module does not handle the multi-site installation gracefully, and needs some link reworking to ensure they still work. There are two types of links that need reworking: the image/files links, and the links to other pages on the site.
