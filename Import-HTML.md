@@ -77,7 +77,7 @@ This module creates redirects for each page that comes over, which will cause in
 
 ##Fix URL Aliases  
 Need to delete the generated aliases that have the form "content/" or "*.html" as the user can only change the most recent URL alias, which may not allow them to change the current alias. To fix this issue:  
-1. If the old site was drupal then run `delete from url_alias where alias like "content\/%" or alias like "%.html";`
+1. If the old site was drupal then run `delete from url_alias where alias like "content\/%" or alias like "%.html";`  
 2. If the old site was html then you need to convert the *.html aliases into redirects  
     -Get list of all *.html aliases by running something like `select * from url_alias where alias like '%.html'`  
     -Make a csv file with the following columns: From URL, To URL, Redirect Status, Language  
