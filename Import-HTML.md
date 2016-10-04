@@ -1,12 +1,12 @@
 # Prepping Site
 1. Ensure Site is installed 
 2. Ensure the following modules are turned on:
-* Import HTML
-* Import HTML - Preprocess cleanups
-* Import HTML - Search & Replace 
-* Import HTML - Skip Forms
-* Import HTML - Taxonomy Indexes
-* Import HTML - XPath  Scraping Rules
+   * Import HTML
+   * Import HTML - Preprocess cleanups
+   * Import HTML - Search & Replace 
+   * Import HTML - Skip Forms
+   * Import HTML - Taxonomy Indexes
+   * Import HTML - XPath  Scraping Rules
 
 
 # Getting HTML Files
