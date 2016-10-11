@@ -18,7 +18,7 @@ This module requires the HTML files to be saved on the server. Save under the pa
 2. If the site is Drupal then you need to use the command:
 `wget -np http://www.uoguelph.ca/site`. If the site name is not proceeded by www.uoguelph.ca (eg. www.sitename.ca), you can omit the -np option.
 
-**Other useful WGET options**
+## Useful WGET options
 - '-np' or '--no-parent' to avoid ascending to the parent
 - '-m' for mirror functionality (turns on recursion, time stamping, 
 - '-p' causes Wget to download all the files that are necessary to properly display a given HTML page. This includes such things as inlined images, sounds, and referenced stylesheets.
