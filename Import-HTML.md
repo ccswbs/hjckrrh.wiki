@@ -16,7 +16,15 @@ This module requires the HTML files to be saved on the server. Save under the pa
 
 1. If the site is static HTML then rsync or scp the files into the location above
 2. If the site is Drupal then you need to use the command:
-`wget -np http://www.uoguelph.ca/site`
+`wget -np http://www.uoguelph.ca/site`. If the site name is not proceeded by www.uoguelph.ca (eg. www.sitename.ca), you can omit the -np option.
+
+**Other useful WGET options**
+'-np' or '--no-parent' to avoid ascending to the parent
+'-m' for mirror functionality (turns on recursion, time stamping, 
+'-p' causes Wget to download all the files that are necessary to properly display a given HTML page. This includes such things as inlined images, sounds, and referenced stylesheets.
+'-w 10' to wait 10 seconds between each download. You can update the number if you like. Good for not overloading servers.
+'--random-wait' uses the base wait value (ie. 10 in this case) and causes the time between requests to randomly jump between 0 and double that time (ie. 0 and 20 seconds). Good for situations where sites may automatically block clients who appear to be mirroring the site.
+'-D www.sitename.com' allows you to restrict wget indexing to that specific host
 
 If there are any errors copying to this location then check the permissions and ensure files/ has write privileges.
 
