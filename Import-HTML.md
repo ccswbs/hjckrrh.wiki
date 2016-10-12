@@ -7,7 +7,7 @@
    * Import HTML - Skip Forms
    * Import HTML - Taxonomy Indexes
    * Import HTML - XPath  Scraping Rules
-
+   * Scanner - Search and Replace
 
 # Getting HTML Files
 
@@ -30,7 +30,11 @@ Note: You will likely be under the aoda.web.uoguelph.ca environment when running
 
 If there are any errors copying to this location then check the permissions and ensure files/ has write privileges.
 
-# Set Settings on Site:
+# Prep Site before Migration
+
+- Ensure URL aliases are set up properly BEFORE migration
+
+# Set Import HTML Settings on Site:
 
 Navigate to:
 > Structure/Import HTML Site
@@ -103,7 +107,7 @@ Next import-html migration, check if not deleting the redirects, just the aliase
 This module creates redirects for each page that comes over, which will cause infinite loops. Go to *Configuration>URL Redirects* and select all the redirects and delete them.
 
 ##Fix URL Aliases  
-Need to delete the generated aliases that have the form "content/" or "*.html" as the user can only change the most recent URL alias, which may not allow them to change the current alias. To fix this issue:  
+This fix was necessary when URL aliases were not properly set up as part of the AODA template. In that case, all pages were set to /content/[node-title]. To fix this situation, you would need to delete the generated aliases that have the form "content/" or "*.html" as the user can only change the most recent URL alias, which may not allow them to change the current alias. To fix this issue:  
 1. If the old site was drupal then run `delete from url_alias where alias like "content\/%" or alias like "%.html";`  
 2. If the old site was html then you need to convert the *.html aliases into redirects  
     -Get list of all *.html aliases by running something like `select * from url_alias where alias like '%.html'`  
@@ -117,7 +121,7 @@ This module does not handle the multi-site installation gracefully, and needs so
 Most that we have encountered look like this when they come through:
 `/sites/uoguelph.ca.SITE/files/public/imported/...`
 
-They are missing the site name before the /sites/ in the URL. To fix this simply bring up the search and replace module and use the following:  
+They are missing the site name before the /sites/ in the URL. To fix this simply bring up the Scanner Search and Replace module and use the following:  
   
 **Search** /sites/uoguelph.ca.SITE/files/public/imported/  
 **Replace** /SITE/sites/uoguelph.ca.SITE/files/public/imported/
@@ -135,7 +139,7 @@ These are a little trickier to fix as the links are changed to link to the stati
 If the pages are brought over as something other than .shtml then change accordingly.
 
 ###Changing from unfiltered HTML to filtered HTML
-This step is vital as the client won't be able to edit any unfiltered html page.
+If you did not set all pages to "Filtered HTML" in the Import HTML profile prior to migration, you may need to go back and fix your previously migrated pages. This step is vital as the client won't be able to edit any unfiltered html page.
 Recommend making a backup or doing this on a copy of the site prior to doing it on the actual site.
 
 1. Use Find and Replace Scanner module (scanner) to find all instances of "\n" with regular expression search turned on.
