@@ -43,17 +43,18 @@ Once back, navigate to the Manage Settings tab. Ensure the following are set:
 * *Import and content analysis options\>Import template to use\>* simplehtml2simplehtml 
 * *Import and content analysis options\>Content Tag ID\>* Type in the element id for the main content area on your source site (eg. if all content is inside <div id="pagetext">...</div>, type in pagetext)
 * *Replication Options\>URLs and Linking\>* Trim suffixes, Legacy Aliases, Try to relink Files by discarding suffixes (checked on)
+* *Replication Options\>Menu Settings\>* For news and events, uncheck "Add each page to menu"
 * *Replication Options\>Data Mapping Rules\>Field Mapping*  
     * content-> field_page_body  
     * bodycopy -> field_page_body  
-    * pagecontent -> field_page_body  
-    * (Assuming a migration into pages)  
+    * pagecontent -> field_page_body
+    * Assuming a migration into pages where the body content can be found in an element called "content", "bodycopy" or "pagecontent".) Remember to update these mappings when migrating into a different content type (eg. field_event_body)
 
 Note: Leave all other option as their defaults 
 
 ## Setting Up Site-specific Import Profiles
 
-If you have a profile that has specific 
+If you have a profile that has specific field mappings, on the Manage Settings page, select New and set up a new profile for that specific migration. For example, the events pages might have different element IDs than the news pages of a source site, so you may want to set up different import profiles.
 
 ## Setting Up Site-specific Templates
 
