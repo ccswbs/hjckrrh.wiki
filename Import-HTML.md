@@ -70,9 +70,9 @@ On the server, navigate to /sites/all/modules/import_html/templates. Make a copy
 
 # Set Imported Directory Permissions
 
-This is a weird step that is crucial. The import module moves all files into the folder *files/imported/* and if this directory does not exist it will create it. When the module creates this directory it does not have the proper permissions, and since the module has created it, the owner is apache not wsadmin. 
+This is a weird step that is crucial. The import module moves all files into the folder *files/public/imported/* and if this directory does not exist it will create it. When the module creates this directory it does not have the proper permissions, and since the module has created it, the owner is apache not wsadmin. 
 
-To fix this issue, prior to starting the migration manually create the folder *files/imported* directory and ensure the proper write permissions are given (`chmod -R u+w imported`)
+To fix this issue, prior to starting the migration manually create the folder *files/public/imported* directory and ensure the proper write permissions are given (`chmod -R u+w imported`)
 
 
 # Running the Migration
