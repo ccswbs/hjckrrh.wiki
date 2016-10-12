@@ -48,6 +48,8 @@ If images and documents are in the same folders as the pages being migrated, imm
 Once back, navigate to the Manage Settings tab. Ensure the following are set:
 * *Import and content analysis options\>Import template to use\>* simplehtml2simplehtml 
 * *Import and content analysis options\>Content Tag ID\>* Type in the element id for the main content area on your source site (eg. if all content is inside <div id="pagetext">...</div>, type in pagetext)
+* *Replication Options\>Node Type for new pages\>* Select the node content type you are migrating to (likely Page)
+* *Replication Options\>Default Input Filter\>*Select Filtered HTML
 * *Replication Options\>URLs and Linking\>* Trim suffixes, Legacy Aliases, Try to relink Files by discarding suffixes (checked on)
 * *Replication Options\>Menu Settings\>* For news and events, uncheck "Add each page to menu"
 * *Replication Options\>Data Mapping Rules\>Field Mapping*  
