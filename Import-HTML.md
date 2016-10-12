@@ -41,6 +41,7 @@ Hit the "Next" button at the bottom of the page to save these changes, but immed
 
 Once back, navigate to the Manage Settings tab. Ensure the following are set:
 * *Import and content analysis options\>Import template to use\>* simplehtml2simplehtml 
+* *Import and content analysis options\>Content Tag ID\>* Type in the element id for the main content area on your source site (eg. if all content is inside <div id="pagetext">...</div>, type in pagetext)
 * *Replication Options\>URLs and Linking\>* Trim suffixes, Legacy Aliases, Try to relink Files by discarding suffixes (checked on)
 * *Replication Options\>Data Mapping Rules\>Field Mapping*  
     * content-> field_page_body  
@@ -49,6 +50,10 @@ Once back, navigate to the Manage Settings tab. Ensure the following are set:
     * (Assuming a migration into pages)  
 
 Note: Leave all other option as their defaults 
+
+## Setting Up Site-specific Import Profiles
+
+If you have a profile that has specific 
 
 ## Setting Up Site-specific Templates
 
