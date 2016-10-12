@@ -135,3 +135,7 @@ Here are some of the weird things you may encounter:
 * On a more broad note, the module does not handle any % in links well. If files on the server have % in them, try and remove them and see if that works.
 
 * **Something messed up and I need to roll-back:** To our knowledge there is nothing like `drush mr` so to "rollback" the site simply select all the pages in "find content" and then delete all the pages 
+
+# Resources
+
+1. Guidebook - https://www.drupal.org/node/46013#Guide
