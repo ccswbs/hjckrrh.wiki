@@ -35,7 +35,11 @@ Navigate to:
 
 1. On the first page that appears, the first text box is "Site Root on Server". Fill this in with the location that you stored the HTML files in the step above. If you followed the example above it would be:
 */var/www/html/aoda.---.uoguelph.ca/aoda/sites/uoguelph.ca.site/files/site/*
-Hit the "Next" button at the bottom of the page to save these changes, but immediately hit back.
+Hit the "Next" button at the bottom of the page to save these changes.
+
+If images and documents are *not* in the same folder as the pages being migrated, you will need to migrate these separately. Navigate to the Import HTML UI and select the "Import HTML Site" tab. Under "Select files to import, check "Image" and "Document". Scroll to the bottom of the page and click the Import Files button.
+
+If images and documents are in the same folders as the pages being migrated, immediately hit the back button to return to the previous page.
 
 ## Default Setup
 
