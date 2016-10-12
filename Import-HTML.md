@@ -12,7 +12,9 @@
 # Getting HTML Files
 
 This module requires the HTML files to be saved on the server. Save under the path:
-*/var/www/html/aoda.client.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/SITE*
+*/var/www/html/aoda.---.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/SITE*
+
+Note: You will likely be under the aoda.web.uoguelph.ca environment when running this migration.
 
 1. If the site is static HTML then rsync or scp the files into the location above
 2. If the site is Drupal then you need to use the command:
