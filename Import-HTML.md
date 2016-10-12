@@ -100,11 +100,8 @@ This will migrate all the pages in the sub-folder and will create a menu with th
 
 # Post Migration
 
-##NOTE:  
-Next import-html migration, check if not deleting the redirects, just the aliases removes the infinite loops, and lets us skip some steps.
-
 ##URL Redirects
-This module creates redirects for each page that comes over, which will cause infinite loops. Go to *Configuration>URL Redirects* and select all the redirects and delete them.
+This module may create redirects for each page that comes over, which will cause infinite loops. Go to *Configuration>URL Redirects* and select all the redirects and delete them.
 
 ##Fix URL Aliases  
 This fix was necessary when URL aliases were not properly set up as part of the AODA template. In that case, all pages were set to /content/[node-title]. To fix this situation, you would need to delete the generated aliases that have the form "content/" or "*.html" as the user can only change the most recent URL alias, which may not allow them to change the current alias. To fix this issue:  
@@ -155,10 +152,10 @@ Here are some of the weird things you may encounter:
 
 * **Images won't show up even after fixing the links and ensuring the proper permissions:** One of the weird causes of this issue is when the files that are imported have spaces in the name. The module strips these spaces and replaces them with underscores, but doesn't update the links. If any links have %20 in them, this is most likely the reason. To fix this, use the search and replace module to change the "%20" to "_".
 
-* On a more broad note, the module does not handle any % in links well. If files on the server have % in them, try and remove them and see if that works.
+* On a more broad note, the module does not handle any % in links well. If files on the server have % in them, try and remove the percentage symbols (%) and see if that works.
 
 * **Something messed up and I need to roll-back:** To our knowledge there is nothing like `drush mr` so to "rollback" the site simply select all the pages in "find content" and then delete all the pages 
 
 # Resources
 
-1. Guidebook - https://www.drupal.org/node/46013#Guide
+1. Ancient Import HTML Guidebook page - https://www.drupal.org/node/46013#Guide
