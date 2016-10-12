@@ -37,6 +37,8 @@ Navigate to:
 */var/www/html/aoda.---.uoguelph.ca/aoda/sites/uoguelph.ca.site/files/site/*
 Hit the "Next" button at the bottom of the page to save these changes, but immediately hit back.
 
+## Default Setup
+
 Once back, navigate to the Manage Settings tab. Ensure the following are set:
 * *Import and content analysis options\>Import template to use\>* simplehtml2simplehtml 
 * *Replication Options\>URLs and Linking\>* Trim suffixes, Legacy Aliases, Try to relink Files by discarding suffixes (checked on)
@@ -47,7 +49,10 @@ Once back, navigate to the Manage Settings tab. Ensure the following are set:
     * (Assuming a migration into pages)  
 
 Note: Leave all other option as their defaults 
- 
+
+## Setting Up Site-specific Templates
+
+On the server, navigate to /sites/all/modules/import_html/templates. Make a copy of the simplehtml2simplehtml.xsl file and give it a unique name (eg. ug-YOUR-SITE-NAME.xsl). You can now edit this file to scrape particular bits of data (eg. the title) Once done, return to the Import HTML UI and select your template instead of simplehtml2simplehtml under *Import and content analysis options*.
 
 # Set Imported Directory Permissions
 
