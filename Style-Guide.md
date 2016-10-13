@@ -1,27 +1,24 @@
-# Code Snippet
-
-This code snippet demonstrates the classes you would use for each available button colour &amp; size
-
-## Standard Buttons
+# Button Styles
+This code snippet demonstrates the classes you would use to style a link so it looks like a button. You can style both the button colour &amp; size.
 
 <pre>
 &lt;!-- Standard button --&gt;
-&lt;button type="button" class="btn btn-default"&gt;Default&lt;/button&gt;
+&lt;a src="#" class="btn btn-default"&gt;Default&lt;/a&gt;
 
 &lt;!-- Provides extra visual weight and identifies the primary action in a set of buttons --&gt;
-&lt;button type="button" class="btn btn-primary"&gt;Primary&lt;/button&gt;
+&lt;a src="#" class="btn btn-primary"&gt;Primary&lt;/a&gt;
 
 &lt;!-- Indicates a successful or positive action --&gt;
-&lt;button type="button" class="btn btn-success"&gt;Success&lt;/button&gt;
+&lt;a src="#" class="btn btn-success"&gt;Success&lt;/a&gt;
 
 &lt;!-- Contextual button for informational alert messages --&gt;
-&lt;button type="button" class="btn btn-info"&gt;Info&lt;/button&gt;
+&lt;a src="#"class="btn btn-info"&gt;Info&lt;/a&gt;
 
 &lt;!-- Indicates caution should be taken with this action --&gt;
-&lt;button type="button" class="btn btn-warning"&gt;Warning&lt;/button&gt;
+&lt;a src="#" class="btn btn-warning"&gt;Warning&lt;/a&gt;
 
 &lt;!-- Indicates a dangerous or potentially negative action --&gt;
-&lt;button type="button" class="btn btn-danger"&gt;Danger&lt;/button&gt;
+&lt;a src="#" class="btn btn-danger"&gt;Danger&lt;/a&gt;
 </pre>
 
 ## Button Sizes
