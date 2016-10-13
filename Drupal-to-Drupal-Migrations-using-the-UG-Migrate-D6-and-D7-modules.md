@@ -281,7 +281,7 @@ Stub nodes occur when a child menu item is migrated and there is no parent avail
 1. For a list of stubs and their menu link title, run: ```SELECT * FROM (SELECT replace(link_path,'node/','') as replacedPath,link_title FROM menu_links) as tempMenulink WHERE tempMenulink.replacedPath in (SELECT nid FROM node WHERE TITLE like "Stub");```
 2. Navigate to each of these stubs. See if you can determine what the Stub's name should have been and where it should have appeared in the menu. Since it's a Stub, this may not be possible, so don't worry if it's not obvious yet.
 3. Navigate to the source/legacy site.
-4. Compare the menus of your source/legacy and destination sites. Each time you find a missing item in the menu, it is likely one of the Stubs you are seeing in this list. See the [Troubleshooting guide on fixing missing menu-links](#) for guidance.
+4. Compare the menus of your source/legacy and destination sites. Each time you find a missing item in the menu, it is likely one of the Stubs you are seeing in this list. See the [Troubleshooting guide on fixing missing menu-links](#some-menu-links-are-not-showing-up-in-main-menu) for guidance.
 
 
 ##Switch All Content to Filtered HTML
