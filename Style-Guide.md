@@ -1,8 +1,8 @@
-<h2>Code Snippet</h2>
+# Code Snippet
 
-<p>This code snippet demonstrates the classes you would use for each available button colour &amp; size</p>
+This code snippet demonstrates the classes you would use for each available button colour &amp; size
 
-<h3>Standard Buttons</h3>
+## Standard Buttons
 
 <pre>
 &lt;!-- Standard button --&gt;
@@ -24,7 +24,7 @@
 &lt;button type="button" class="btn btn-danger"&gt;Danger&lt;/button&gt;
 </pre>
 
-<h3>Button Sizes</h3>
+## Button Sizes
 
 <pre style="line-height: 20.8px;">
 &lt;!-- Large button: This can be done with any of the aforementioned colours  --&gt;
@@ -35,9 +35,9 @@
 &lt;!-- Small button: This can be done with any of the aforementioned colours --&gt;
 &lt;button type="button" class="btn btn-default btn-sm"&gt;Small&lt;/button&gt;</pre>
 
-<h2>Examples</h2>
+## Examples
 
-<p>This example demonstrates the different button colours &amp; sizes that are available.</p>
+This example demonstrates the different button colours &amp; sizes that are available.
 
 <p><button class="btn btn-default" type="button">Default White</button></p>
 
