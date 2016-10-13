@@ -1,9 +1,8 @@
 # Table of Contents
 
 1. Buttons
-2. Columns
-3. Images
-
+2. Images
+3. Templates
 
 # Buttons
 The following code snippets demonstrate the style classes you would use to style a button or a link so that it looks like a button. You can control the colour and size of each button.
@@ -62,8 +61,15 @@ The following image demonstrates the different button colours &amp; sizes that a
 
 ## Expanding and Collapsing Buttons
 
-#Columns
+# Images
 
+### Corners
+### Aligning Images
+### Creating a Responsive Image Grid
+
+# Templates
+
+## Two Columns
 This code snippet demonstrates the method you would use to create two columns.
 
 ```
@@ -86,9 +92,30 @@ This code snippet demonstrates the method you would use to create two columns.
 </div>
 ```
 
+## Content Listing with a Right-Aligned Image
+This code snippet demonstrates the method you would use to create a listing of content with a right-aligned image with text.
 
-# Images
+```
+ <div class="media-listing-page">
+  <article class="row media">
+    <div class="col-md-4">
+      <div class="media-thumbnail"><img alt="" class="img-responsive img-rounded" src="image link"></div>
+    </div>
 
-### Corners
-### Aligning Images
-### Creating a Responsive Image Grid
+    <div class="col-md-8">
+      <header class="media-header">
+        <h2 class="media-heading">heading</h2>
+      </header>
+  
+      <div class="media-summary">
+        <p>paragraph text</p>
+       < /div>
+     </div>
+  </article>
+ </div>
+```
+
+Notes:
+Add more "<article class='row media'>" tags to add new content
+Only need a single "media-listing-page" tag around all article tags
+You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
