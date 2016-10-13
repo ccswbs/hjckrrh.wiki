@@ -4,10 +4,10 @@ The following guide can assist you with structuring and styling content on a pag
 
 # Table of Contents
 
-1. [Buttons](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#buttons)
-2. [Images](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#images)
-3. [Slideshows](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#slideshows)
-4. [Templates](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#templates)
+1. [Buttons](#buttons)
+2. [Images](#images)
+3. [Slideshows](#slideshows)
+4. [Templates](#templates)
 
 # Buttons
 >IMAGEINSERT HERE
