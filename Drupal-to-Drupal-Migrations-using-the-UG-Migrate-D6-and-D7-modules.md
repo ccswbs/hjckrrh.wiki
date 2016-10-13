@@ -215,7 +215,7 @@ From this point you can move onto the next migration as though you were running 
 
 ## Troubleshooting
 
-## Useful Drush Commands
+### Useful Drush Commands
 
 - **migrate-analyze (maz)**	Analyze the source fields for a migration.
 - **migrate-audit (ma)**	View information on problems in a migration.
