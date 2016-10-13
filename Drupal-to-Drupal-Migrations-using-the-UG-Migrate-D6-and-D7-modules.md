@@ -215,6 +215,34 @@ From this point you can move onto the next migration as though you were running 
 
 ## Troubleshooting
 
+###The specified connection is not defined: legacy_d7
+1. Ensure your legacy database is defined (as legacy_d7 or legacy_d6) in the settings.php file. 
+2. After updating, run ```drush mreg``` to reregister your new settings.
+3. If still seeing warnings, run ```drush cc all``` to clear cache just in case.
+4. If you are STILL seeing the warnings, you likely have both the ug_migrate_d6 and ug_migrate_d7 modules enabled. Disable the one that you are not using (eg. if it's a D7 to D7 migration, disable the ug_migrate_d7 module using ```drush pm-disable ug_migrate_d6```)
+5. Still seeing the warning? Clear cache again (```drush cc all```)
+
+###Class UGUser6Migration no longer exists```
+
+1. Run ```drush migrate-deregister --orphans``` to clear out any orphaned migrations.
+2. If you still see the warnings, clear cache afterwards with ```drush cc all```
+
+###Integrity Constraint Violation: Duplicate entry moderator (or other role)
+```SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry &#039;moderator&#039; for key &#039;name&#039;: INSERT INTO {role} (name, weight) VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1); Array ( [:db_insert_placeholder_0] =&gt; moderator [:db_insert_placeholder_1] =&gt; 11)(/var/www/html/aoda.web.uoguelph.ca/aoda/includes/common.inc:7361) [error]```
+
+1. This shows up if there is an entry (in this case, the moderator role) that you are migrating which already exists on your destination site.
+1. Go into your migrate config settings file
+2. Map the moderator role to the moderator role in your $roles variable. It will look like this when you're done: 
+   ```
+        $role_mappings = array(
+           'author' => 'author',
+           'editor' => 'editor',
+           'site manager' => 'site manager', 
+           'moderator' => 'moderator',
+           'publisher' => 'publisher'
+        );
+   ```
+
 ### Fixing Stubs
 
 # Useful Drush Commands
