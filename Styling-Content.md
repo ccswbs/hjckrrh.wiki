@@ -20,29 +20,50 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 </pre>
 
 ### Colours
+
+#### Default / White
 >IMAGEINSERT HERE
 
 ```
 <!-- Standard button style -->
 <button type="button" class="btn btn-default">Default</button>
 <a href="#" class="btn btn-default">Default</a>
+```
 
-<!-- Provides extra visual weight and identifies the primary action in a set of buttons -->
+#### Primary / Blue
+>IMAGEINSERT HERE
+```
+<!-- Identifies the primary action in a set of buttons -->
 <button type="button" class="btn btn-primary">Primary</button>
 <a href="#" class="btn btn-primary">Primary</a>
-
+```
+#### Success / Green
+>IMAGEINSERT HERE
+```
 <!-- Indicates a successful or positive action -->
 <button type="button" class="btn btn-success">Success</button>
 <a href="#" class="btn btn-success">Success</a>
+```
 
+#### Info / Grey
+>IMAGEINSERT HERE
+```
 <!-- Contextual button for informational alert messages -->
 <button type="button" class="btn btn-info">Info</button>
 <a href="#" class="btn btn-info">Info</a>
+```
 
+#### Warning / Orange
+>IMAGEINSERT HERE
+```
 <!-- Indicates caution should be taken with this action -->
 <button type="button" class="btn btn-warning">Warning</button>
 <a href="#" class="btn btn-warning">Warning</a>
+```
 
+#### Danger / Red
+>IMAGEINSERT HERE
+```
 <!-- Indicates a dangerous or potentially negative action -->
 <button type="button" class="btn btn-danger">Danger</button>
 <a href="#" class="btn btn-danger">Danger</a>
@@ -50,24 +71,29 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 ### Sizes
 
-<pre>
-&lt;!-- Large button: This can be done with any of the aforementioned colours  --&gt;
-&lt;a href="#" class="btn btn-default btn-lg"&gt;Large&lt;/a&gt;
-</pre>
-
-<pre>
-&lt;!-- Small button: This can be done with any of the aforementioned colours --&gt;
-&lt;a href="#" class="btn btn-default btn-sm"&gt;Small&lt;/a&gt;</pre>
-
-<pre>
-&lt;!-- Full-width buttons: This can be done with any of the aforementioned colours --&gt;
-&lt;a href="#" class="btn btn-default btn-lg btn-block"&gt;Full-width button&lt;/a&gt;</pre>
-
-### Colour and Size Examples
-
-The following image demonstrates the different button colours &amp; sizes that are available.
-
+#### Large
 >IMAGEINSERT HERE
+```
+<!-- Large button: This can be done with any of the aforementioned colours  -->
+<button type="button" class="btn btn-default btn-lg">Large</button>
+<a href="#" class="btn btn-default btn-lg">Large</a>
+```
+
+#### Small
+>IMAGEINSERT HERE
+```
+<!-- Smallbutton: This can be done with any of the aforementioned colours  -->
+<button type="button" class="btn btn-default btn-sm">Small</button>
+<a href="#" class="btn btn-default btn-sm">Small</a>
+```
+
+#### Full Width
+>IMAGEINSERT HERE
+```
+<!-- Smallbutton: This can be done with any of the aforementioned colours  -->
+<button type="button" class="btn btn-default btn-block">Full-width button</button>
+<a href="#" class="btn btn-default btn-block">Full-width button</a>
+```
 
 ## Expanding and Collapsing Buttons
 
