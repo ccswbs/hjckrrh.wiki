@@ -23,13 +23,20 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 - **Service:** ```services/[node:title]```
 
 ## Turn off Client Account Activation Emails
-Under Configuration, select Account Settings. Under Emails / Account activation ---> uncheck Notify user when account is activated.
+1. Under Configuration, select Account Settings. Under Emails / Account activation
+2. Uncheck Notify user when account is activated.
 
 ## Enable Features
 Enable all feature content types that you are planning to migrate into (eg. Page, News, etc.).
 
 Also ensure the following base features are turned on:
 - ug_path_breadcrumbs
+
+## Bind the LDAP service account
+1. Go to Configuration / People / LDAP Configuration / 2. Servers
+2. Scroll down to Binding Method and select Service Account Bind
+3. Paste "uid=drupalpx,ou=people,o=uoguelph.ca" into DN for non-anonymous search
+4. In KeePass search for the "Drupal LDAP User", copy the password and paste into "Password for non-anonymous search" and then scroll down and click "Update"
 
 
 # Running a Migration
