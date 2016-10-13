@@ -6,7 +6,8 @@ The following guide can assist you with structuring and styling content on a pag
 
 1. [Buttons](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#buttons)
 2. [Images](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#images)
-3. [Templates](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#templates)
+3. [Slideshows](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#slideshows)
+4. [Templates](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#templates)
 
 # Buttons
 >IMAGEINSERT HERE
@@ -213,6 +214,42 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
          <figcaption class="caption"><a href="#">Name of Link 3</a></figcaption>
       </figure>
    </div>
+</div>
+```
+
+#Slideshows
+Use the following code to create an inline paginated slideshow.
+
+```
+<div class="carousel slide" data-interval="false" data-keyboard="true" data-wrap="false" id="carousel-name">
+
+	<div class="carousel-table">
+		<a class="glyphicon glyphicon-chevron-left" data-slide="prev" href="#carousel-name" role="button"><span class="sr-only">Previous slide</span></a>
+
+		<ul class="carousel-indicators pagination">
+			<li class="active"><a data-slide-to="0" data-target="#carousel-name" href="#">1</a></li>
+			<li><a data-slide-to="1" data-target="#carousel-name" href="#">2</a></li>
+			<li><a data-slide-to="2" data-target="#carousel-name" href="#">3</a></li>
+		</ul>
+		<a class="glyphicon glyphicon-chevron-right" data-slide="next" href="#carousel-name" role="button"><span class="sr-only">Next slide</span></a>
+	</div>
+
+	<div class="carousel-inner" role="listbox">
+		<div class="item active"><img alt="Alt text for first image. " class="img-responsive img-rounded" src="...">
+			<h2>Heading for the first slide</h2>
+			<p>Text for the first slide</p>
+		</div>
+
+		<div class="item"><img alt="Alt text for second image." class="img-responsive img-rounded" src="...">
+			<h2>Heading for the second slide</h2>
+			<p>Text for the second slide</p>
+		</div>
+
+		<div class="item"><img alt="Alt text for third image." class="img-responsive img-rounded" src="...">
+			<h2>Heading for the third slide</h2>
+			<p>Text for the third slide</p>
+		</div>
+	</div>
 </div>
 ```
 
