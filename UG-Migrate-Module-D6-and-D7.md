@@ -17,7 +17,7 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
       - [Troubleshooting](#troubleshooting)
 1. [Post-Migration Steps](#post-migration-steps)
 
-
+---
 #Configure your Destination Site
 The following steps assume that you have already created an empty Drupal destination site using the AODA Drupal framework. You will be migrating into this site from your source Drupal 6 or Drupal 7 site.
 
@@ -124,6 +124,7 @@ $databases = array (
 
 ```
 
+---
 # Analyze Source (Legacy) Site Mappings
 This steps assumes you have access to the [AODA Drupal Migration Overview spreadsheet](https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0). If you do not have access, you can create your own spreadsheet with the necessary mappings for each field, provided you have a list of all the fields for each AODA Drupal framework feature content type.
 
@@ -182,7 +183,6 @@ For each content type that you are planning to migrate:
 **fields:** ```SELECT type_name, field_name FROM content_node_field_instance ORDER BY type_name;```
 
 ----
-
 # Filling out the Migration Settings File
 
 Before starting this step, ensure there is a migration spreadsheet under [Migration Overview - Status of Migrations](https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=1213241399) spreadsheet. Fill out all the details in the spreadsheet before you start. Ensure the Status of each migration is updated in real-time (allows multiple developers to work on the same migration).
@@ -192,6 +192,7 @@ Before starting this step, ensure there is a migration spreadsheet under [Migrat
 
 >WORK IN PROGRESS
 
+---
 # Running a Migration
 
 This step assumes you have added your legacy/source site database details into your destination site settings.php file. It also assumes that you have created a migrate_settings_d7.php or migrate_settings_d6.php file and saved it in the destination site folder.
@@ -209,6 +210,7 @@ This step assumes you have added your legacy/source site database details into y
 
 ### Fixing Stubs
 
+---
 # Post-Migration Steps
 
 ##Switch All Content to Filtered HTML
