@@ -139,7 +139,78 @@ This demonstrates a circular image using the img-circle class.
 >IMAGEINSERT HERE
 
 ### Aligning Images
+
+####Centering Images
+Avoid using <center> to center images on the page. Instead, use the "center-block" class.
+
+```
+<img src="..." class="img-responsive center-block" alt="Descriptive alt text" />
+```
+
+####Floating Images Left
+Use the "pull-left" or "pull-right" classes to float images left or right. You can put a "clearfix" class on the parent element to clear the float.
+
+```
+<div class="clearfix"><img src="..." class="img-responsive pull-left" alt="Descriptive alt text" /></div>
+```
+
+####Floating Images Right
+
+```
+<div class="clearfix"><img src="..." class="img-responsive pull-right" alt="Descriptive alt text" /></div>
+```
+
+
 ### Creating a Responsive Image Grid
+
+#### 2 Column Responsive Image Grid
+Use the following code to create one row of a 2 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
+
+```
+<div class="row">
+   <div class="col-md-6 col-lg-6 col-xs-12 col-sm-6">
+      <figure class="thumbnail">
+         <img alt="" class="img-responsive center-block img-rounded" src="/src/for/your/image" />
+         <figcaption class="caption"><a href="#">Name of Link 1</a></figcaption>
+      </figure>
+   </div>
+
+   <div class="col-md-6 col-lg-6 col-xs-12 col-sm-6">
+      <figure class="thumbnail">
+         <img alt="" class="img-responsive center-block img-rounded" src="/src/for/your/image" />
+         <figcaption class="caption"><a href="#">Name of Link 2</a></figcaption>
+      </figure>
+   </div>
+</div>
+```
+
+#### 3 Column Responsive Image Grid
+Use the following code to create one row of a 3 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
+
+```
+<div class="row">
+   <div class="col-md-4 col-lg-4 col-xs-12 col-sm-4">
+      <figure class="thumbnail">
+         <img alt="" class="img-responsive center-block img-rounded" src="/src/for/your/image" />
+         <figcaption class="caption"><a href="#">Name of Link 1</a></figcaption>
+      </figure>
+   </div>
+
+   <div class="col-md-4 col-lg-4 col-xs-12 col-sm-4">
+      <figure class="thumbnail">
+         <img alt="" class="img-responsive center-block img-rounded" src="/src/for/your/image" />
+         <figcaption class="caption"><a href="#">Name of Link 2</a></figcaption>
+      </figure>
+   </div>
+
+   <div class="col-md-4 col-lg-4 col-xs-12 col-sm-4">
+      <figure class="thumbnail">
+         <img alt="" class="img-responsive center-block img-rounded" src="/src/for/your/image" />
+         <figcaption class="caption"><a href="#">Name of Link 3</a></figcaption>
+      </figure>
+   </div>
+</div>
+```
 
 # Templates
 
