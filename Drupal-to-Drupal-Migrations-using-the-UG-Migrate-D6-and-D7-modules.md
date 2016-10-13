@@ -215,6 +215,23 @@ From this point you can move onto the next migration as though you were running 
 
 ## Troubleshooting
 
+## Useful Drush Commands
+
+- **migrate-analyze (maz)**	Analyze the source fields for a migration.
+- **migrate-audit (ma)**	View information on problems in a migration.
+- **migrate-register (mreg)**	Register or re-register any statically defined migrations.
+- **migrate-deregister**	Remove all tracking of a migration
+- **migrate-fields-destination (mfd)**	List the fields available for mapping in a destination.
+- **migrate-fields-source (mfs)**	List the fields available for mapping from a source.
+- **migrate-import (mi)**	Perform one or more migration processes
+- **migrate-mappings (mm)**	View information on all field mappings in a migration.
+- **migrate-messages (mmsg)**	View any messages associated with a migration.
+- **migrate-reset-status (mrs)**	Reset a active migration's status to idle
+- **migrate-rollback (mr)**	Roll back the destination objects from a given migration
+- **migrate-status (ms)**	List all migrations with current status.
+- **migrate-stop (mst)**	Stop an active migration operation
+- **migrate-wipe (mw)**	Delete all nodes from specified content types
+
 ### Debug Tips
 
 1. Run ```drush ms``` and check to see if any migrations did not come over fully. In some cases, this is normal (eg. Users will always be one less because it never migrates User 1) however in most cases, the number imported should match the total.
@@ -269,8 +286,6 @@ If a system-generated menu item is missing, all of its children are going to app
 4. If the title is Stub, update the title so that it matches what the title SHOULD have been, using the source site as a guide.
 5. Save the page
 6. You should be able to see the child (and possibly all its children) in the menu now
-
-# Useful Drush Commands
 
 ---
 # Post-Migration Steps
