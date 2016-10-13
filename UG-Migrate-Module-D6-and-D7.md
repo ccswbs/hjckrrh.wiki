@@ -2,6 +2,13 @@
 
 The following guide can assist you with migrating a Drupal 6 or Drupal 7 source site into a Drupal 7 destination site using the UG Migrate D6 and UG Migrate D7 modules (respectively). If information is missing in this wiki, see https://trello.com/c/dpxetsdb/113-running-a-migration for more guidance (eventually all information on the card should be in this guide).
 
+##Terms
+
+- **Destination Site** - this refers to the destination site for your migration. You are migrating TO this site.
+- **Legacy Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Source site.
+- **Source Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Legacy site.
+
+
 #Pre-Migration
 The following steps assume that you have already created an empty Drupal destination site using the AODA Drupal framework. You will be migrating into this site from your source Drupal 6 or Drupal 7 site.
 
