@@ -58,7 +58,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 The following image demonstrates the different button colours &amp; sizes that are available.
 
-[IMAGEINSERT - insert image of button styles]
+>[IMAGEINSERT - insert image of button styles]
 
 ## Expanding and Collapsing Buttons
 
