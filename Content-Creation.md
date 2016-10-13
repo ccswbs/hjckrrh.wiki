@@ -126,21 +126,23 @@ The following code snippets demonstrates a button toggle that will show or hide 
 # Images
 
 ### Shapes
-
+#### Rounded Images
+This demonstrates an image with rounded corners using the img-rounded class.
 ```
 <img src="/link/to/image" class="img-responsive img-rounded" />
-<img src="/link/to/image" class="img-responsive img-thumbnail" />
-<img src="/link/to/image" class="img-responsive img-circle" />
 ```
-
-#### Examples
-This demonstrates an image with rounded corners using the img-rounded class.
 >IMAGEINSERT HERE
 
 This demonstrates an image with rounded square corners and a border using the img-thumbnail class.
+```
+<img src="/link/to/image" class="img-responsive img-thumbnail" />
+```
 >IMAGEINSERT HERE
 
 This demonstrates a circular image using the img-circle class.
+```
+<img src="/link/to/image" class="img-responsive img-circle" />
+```
 >IMAGEINSERT HERE
 
 ### Aligning Images
@@ -188,6 +190,7 @@ Use the following code to create one row of a 2 column grid. Repeat for as many 
    </div>
 </div>
 ```
+>IMAGEINSERT HERE
 
 #### 3 Column Responsive Image Grid
 Use the following code to create one row of a 3 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
@@ -216,6 +219,7 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
    </div>
 </div>
 ```
+>IMAGEINSERT HERE
 
 #Slideshows
 Use the following code to create an inline paginated slideshow.
@@ -252,6 +256,7 @@ Use the following code to create an inline paginated slideshow.
 	</div>
 </div>
 ```
+>IMAGEINSERT HERE
 
 # Templates
 
@@ -277,6 +282,7 @@ This code snippet demonstrates the method you would use to create two columns.
 	</div>
 </div>
 ```
+>IMAGEINSERT HERE
 
 ## Listing Text Content with a Left-Aligned Image
 This code snippet demonstrates the method you would use to create a listing of content with a left-aligned image with text.
@@ -301,7 +307,9 @@ This code snippet demonstrates the method you would use to create a listing of c
  </div>
 ```
 
-Notes:
-Add more "<article class='row media'>" tags to add new content
-Only need a single "media-listing-page" tag around all article tags
-You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
+### Notes:
+- Add more "<article class='row media'>" tags to add new content
+- Only need a single "media-listing-page" tag around all article tags
+- You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
+
+>IMAGEINSERT HERE
