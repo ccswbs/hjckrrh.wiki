@@ -22,6 +22,16 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 - **Profile:** ```people/[node:title]```
 - **Service:** ```services/[node:title]```
 
+## Turn off Client Account Activation Emails
+Under Configuration, select Account Settings. Under Emails / Account activation ---> uncheck Notify user when account is activated.
+
+## Enable Features
+Enable all feature content types that you are planning to migrate into (eg. Page, News, etc.).
+
+Also ensure the following base features are turned on:
+- ug_path_breadcrumbs
+
+
 # Running a Migration
 
 ## Drush Commands
