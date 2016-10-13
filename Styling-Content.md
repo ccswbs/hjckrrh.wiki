@@ -32,6 +32,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Primary / Blue
 >IMAGEINSERT HERE
+
 ```
 <!-- Identifies the primary action in a set of buttons -->
 <button type="button" class="btn btn-primary">Primary</button>
@@ -39,6 +40,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 #### Success / Green
 >IMAGEINSERT HERE
+
 ```
 <!-- Indicates a successful or positive action -->
 <button type="button" class="btn btn-success">Success</button>
@@ -47,6 +49,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Info / Grey
 >IMAGEINSERT HERE
+
 ```
 <!-- Contextual button for informational alert messages -->
 <button type="button" class="btn btn-info">Info</button>
@@ -55,6 +58,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Warning / Orange
 >IMAGEINSERT HERE
+
 ```
 <!-- Indicates caution should be taken with this action -->
 <button type="button" class="btn btn-warning">Warning</button>
@@ -63,6 +67,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Danger / Red
 >IMAGEINSERT HERE
+
 ```
 <!-- Indicates a dangerous or potentially negative action -->
 <button type="button" class="btn btn-danger">Danger</button>
@@ -73,6 +78,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Large
 >IMAGEINSERT HERE
+
 ```
 <!-- Large button: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-lg">Large</button>
@@ -81,6 +87,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Small
 >IMAGEINSERT HERE
+
 ```
 <!-- Smallbutton: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-sm">Small</button>
@@ -89,6 +96,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 #### Full Width
 >IMAGEINSERT HERE
+
 ```
 <!-- Smallbutton: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-block">Full-width button</button>
