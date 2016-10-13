@@ -1,3 +1,7 @@
+#Introduction
+
+The following guide can assist you with structuring and styling content on a page using the AODA Drupal Theme. Many of the recommended code snippets are from the Bootstrap Framework. Visit [Bootstrap CSS](http://getbootstrap.com/css/) for a full list of CSS classes.
+
 # Table of Contents
 
 1. Buttons
