@@ -176,12 +176,12 @@ For each content type that you are planning to migrate:
 
 ## Drush Commands
 
+## Troubleshooting
+
+### Fixing Stubs
+
 # Post-Migration
 
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
 2. Check Notify user when account is activated.
-
-# Migration Troubleshooting
-
-## Fixing Stubs
