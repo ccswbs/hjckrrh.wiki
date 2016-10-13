@@ -5,6 +5,8 @@
 3. Templates
 
 # Buttons
+>IMAGEINSERT HERE
+
 The following code snippets demonstrate the style classes you would use to style a button or a link so that it looks like a button. You can control the colour and size of each button.
 
 ### When to use a button vs a link
@@ -18,25 +20,33 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 </pre>
 
 ### Colours
-<pre>
-&lt;!-- Standard button style --&gt;
-&lt;a href="#" class="btn btn-default"&gt;Default&lt;/a&gt;
+>IMAGEINSERT HERE
 
-&lt;!-- Provides extra visual weight and identifies the primary action in a set of buttons --&gt;
-&lt;a href="#" class="btn btn-primary"&gt;Primary&lt;/a&gt;
+```
+<!-- Standard button style -->
+<button type="button" class="btn btn-default">Default</button>
+<a href="#" class="btn btn-default">Default</a>
 
-&lt;!-- Indicates a successful or positive action --&gt;
-&lt;a href="#" class="btn btn-success"&gt;Success&lt;/a&gt;
+<!-- Provides extra visual weight and identifies the primary action in a set of buttons -->
+<button type="button" class="btn btn-primary">Primary</button>
+<a href="#" class="btn btn-primary">Primary</a>
 
-&lt;!-- Contextual button for informational alert messages --&gt;
-&lt;a href="#"class="btn btn-info"&gt;Info&lt;/a&gt;
+<!-- Indicates a successful or positive action -->
+<button type="button" class="btn btn-success">Success</button>
+<a href="#" class="btn btn-success">Success</a>
 
-&lt;!-- Indicates caution should be taken with this action --&gt;
-&lt;a href="#" class="btn btn-warning"&gt;Warning&lt;/a&gt;
+<!-- Contextual button for informational alert messages -->
+<button type="button" class="btn btn-info">Info</button>
+<a href="#" class="btn btn-info">Info</a>
 
-&lt;!-- Indicates a dangerous or potentially negative action --&gt;
-&lt;a href="#" class="btn btn-danger"&gt;Danger&lt;/a&gt;
-</pre>
+<!-- Indicates caution should be taken with this action -->
+<button type="button" class="btn btn-warning">Warning</button>
+<a href="#" class="btn btn-warning">Warning</a>
+
+<!-- Indicates a dangerous or potentially negative action -->
+<button type="button" class="btn btn-danger">Danger</button>
+<a href="#" class="btn btn-danger">Danger</a>
+```
 
 ### Sizes
 
@@ -57,7 +67,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 
 The following image demonstrates the different button colours &amp; sizes that are available.
 
->[IMAGEINSERT - insert image of button styles]
+>IMAGEINSERT HERE
 
 ## Expanding and Collapsing Buttons
 
