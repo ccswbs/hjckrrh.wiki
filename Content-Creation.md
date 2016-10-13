@@ -104,6 +104,19 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 ## Expanding and Collapsing Buttons
+The following code snippets demonstrates a button toggle that will show or hide the section of text below it. Replace 'uniqueNameForControl' with a unique name for the code snippet. Every time you use this snippet on a page, you will need to provide a different 'uniqueNameForControl' for that particular code snippet (eg. uniqueName1, uniqueName2, uniqueName3, etc.)
+
+```
+<h2><button aria-controls="uniqueNameForControl" aria-expanded="false" class="btn btn-primary" data-target="#uniqueNameForControl" data-toggle="collapse" type="button">More Info about Expandable Section</button></h2>
+<div aria-expanded="false" class="collapse" id="uniqueNameForControl" role="region">
+   <p>Content that will be shown or hidden using the button</p>
+</div>
+
+<h2><button aria-controls="uniqueNameForControl2" aria-expanded="false" class="btn btn-primary" data-target="#uniqueNameForControl2" data-toggle="collapse" type="button">More Info about Expandable Section</button></h2>
+<div aria-expanded="false" class="collapse" id="uniqueNameForControl2" role="region">
+   <p>Content that will be shown or hidden using the button</p>
+</div>
+```
 
 # Images
 
