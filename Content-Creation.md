@@ -120,7 +120,24 @@ The following code snippets demonstrates a button toggle that will show or hide 
 
 # Images
 
-### Corners
+### Shapes
+
+```
+<img src="/link/to/image" class="img-responsive img-rounded" />
+<img src="/link/to/image" class="img-responsive img-thumbnail" />
+<img src="/link/to/image" class="img-responsive img-circle" />
+```
+
+#### Examples
+This demonstrates an image with rounded corners using the img-rounded class.
+>IMAGEINSERT HERE
+
+This demonstrates an image with rounded square corners and a border using the img-thumbnail class.
+>IMAGEINSERT HERE
+
+This demonstrates a circular image using the img-circle class.
+>IMAGEINSERT HERE
+
 ### Aligning Images
 ### Creating a Responsive Image Grid
 
