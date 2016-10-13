@@ -27,10 +27,11 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 2. Uncheck Notify user when account is activated.
 
 ## Enable Features
-Enable all feature content types that you are planning to migrate into (eg. Page, News, etc.).
-
-Also ensure the following base features are turned on:
-- ug_path_breadcrumbs
+1. Enable all feature content types that you are planning to migrate into (eg. Page, News, etc.).
+2. If migrating from a Drupal 6 site, enable the UG Migrate D6 module (ensure UG Migrate D7 is disabled).
+3. If migrating from a Drupal 7 site, enable the UG Migrate D7 module (ensure UG Migrate D6 is disabled).
+3. Ensure the following base features are turned on:
+   - ug_path_breadcrumbs
 
 ## Bind the LDAP service account
 1. Go to Configuration / People / LDAP Configuration / 2. Servers
