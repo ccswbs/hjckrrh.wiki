@@ -141,7 +141,7 @@ This demonstrates a circular image using the img-circle class.
 ### Aligning Images
 
 ####Centering Images
-Avoid using <center> to center images on the page. Instead, use the "center-block" class.
+Avoid using ```<center>``` to center images on the page. Instead, use the "center-block" class.
 
 ```
 <img src="..." class="img-responsive center-block" alt="Descriptive alt text" />
