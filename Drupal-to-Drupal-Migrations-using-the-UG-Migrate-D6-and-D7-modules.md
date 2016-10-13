@@ -13,7 +13,7 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 1. [Configure your Destination Site](#configure-your-destination-site)
 1. [Analyze Source Legacy Site Mappings](#analyze-source-legacy-site-mappings)
 1. [Filling out the Migration Settings File](#filling-out-the-migration-settings-file)
-1. [Running a Migration](#running-a-migration)
+1. [Running a Migration](#running-a-site-to-site-migration)
       - [Troubleshooting](#troubleshooting)
 1. [Post-Migration Steps](#post-migration-steps)
 
