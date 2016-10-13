@@ -2,6 +2,8 @@ See https://trello.com/c/dpxetsdb/113-running-a-migration to start. Eventually p
 
 #Introduction
 
+The following guide can assist you with migrating a Drupal 6 or Drupal 7 source site into a Drupal 7 destination site using the UG Migrate D6 and UG Migrate D7 modules (respectively).
+
 #Pre-Migration
 
 ## Set Up Files Directory (Public & Private)
