@@ -107,6 +107,62 @@ $databases = array (
 
 ```
 
+# Analyze Source (Legacy) Site Mappings
+
+##Set up spreadsheet
+
+1. Duplicate the [Template] tab on the Migration Overview template: https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0
+2. Rename the duplicated tab as the sitename.
+3. Duplicate an existing site column on the Migration overview tab and rename to match the name of the new [Template] tab
+
+##Analyze Legacy Database
+
+###Tips
+- Paste SQL results into Sublime 2 text editor. Shift-right click at the start of a column and drag down to make a vertical selection. Helps with cleaning up rows and columns.
+- If you need more rows of a certain category (eg. menus), insert rows below the type of row you need. Copy the type of row you need and paste into the inserted rows. This will bring along any conditional formatting or functions.
+
+###Column Guide
+
+- **Migrate?:** For each row, use this column to specify whether or not to migrate. Specify either Yes, No, TBD, or Manual (if it needs to be done manually)
+- **Status:** Use this column to specify status of migration. If you do not plan to migrate the data, you can right away specify "Ignore" or "None" (e.g. if there is no content). After you have run a successful migration, confirm that the data has come through, then specify "Done" for each row where data has come through. If data does NOT come through, specify "Issues" and add a comment under the Comment column.
+
+###Steps: Querying the Database
+Note: Commands are specific to D7 source websites. For Drupal 6 sql queries, see next section.
+
+For each row category (eg. menu, menu links, roles, etc.), do the following:
+
+1. **menu:** Run ```SELECT menu_name FROM menu_custom;```. Add the results under Source Field. If you plan to migrate a menu, add "Yes" under Migrate? column and a 1 under Total. If you are not sure, add "TBD" under Migrate? and a 0 under Total. Otherwise add a "No" under Migrate column, an "Ignore" under Status, and a 0 under Total. For any Drupal system menus that do not need to be migrated, such as navigation, management, shortcut-set-1, and user-menu, specify "No" under the Migrate? column.
+2. **menu (TOTAL):** If you plan to migrate menus, add "Yes" under the Migrate? column. When the full migration is complete (with no issues), add "Done" under the Status column. Otherwise specify either "Ignore","None", or "Issues".
+3. **menu links:*** Run ```SELECT l.menu_name, COUNT(l.link_title) as num_of_links FROM menu_links as l JOIN menu_custom as m where m.menu_name=l.menu_name GROUP BY menu_name;```. Add the menu names to Source Field column. Add the number of links data to Total column.
+4. **menu links (TOTAL):**  If you plan to migrate menus, add "Yes" under the Migrate? column. When the full migration is complete (with no issues), add "Done" under the Status column. Otherwise specify either "Ignore","None", or "Issues".
+5. **users:** If you plan to migrate users, add "Yes" under Migrate? column. When migration is complete, add "Done" under Status column. Use drush migrate to add data under Total column (for total number of users) and Imported column (for total number of imported users). This number will be off by 1 since we do not migrate User 1.
+6. **files:** Run ```SELECT count(fid) from file_managed;``` After migration, confirm that all necessary files are in the file_managed database on the destination site.
+7. **roles:** Run ```SELECT name from role;```. Add the results to [row: roles / col: Source Field]. For administrator, anonymous user, and authenticated user, add No under the Migrate? column and "Ignore" under the Status column. If you plan to migrate the other roles, add Yes under Migrate?. When migration is completed successfully, add "Done" under Status.
+8. **roles (TOTAL):** If you plan to migrate roles, add "Yes" under the Migrate? column. When the full migration is complete (with no issues), add "Done" under the Status column. Otherwise specify either "Ignore","None", or "Issues".
+9. **taxonomy:** Run ```SELECT vid, name, machine_name from taxonomy_vocabulary;``` (see below for D6 version) Add the results from the machine_name column under Source Field column. For each result, add a 1 under the Total column.
+10. **taxonomy (TOTAL):** If you plan to migrate taxonomies, add "Yes" under the Migrate? column. When the full migration is complete (with no issues), add "Done" under the Status column. Otherwise specify either "Ignore","None", or "Issues".
+11. **nodetypes:** Run ```SELECT COUNT(node.nid) as node_count, node.type from node group by node.type;``` Add the results from the type column under Source Field column. Add the results from the node_count column under Total.  If you plan to migrate a nodetype, add "Yes" under Migrate? column and add the destination content type (machine name) under the Destination Field column (for example, if you plan to migrate article into the AODA platform news content type, you would put "news" here). If you are not sure, add "TBD" under Migrate?. Otherwise add a "No" under Migrate column and an "Ignore" under Status.
+12. **fields:** Run ```SELECT field_name, bundle, entity_type FROM field_config_instance ORDER BY bundle;``` (see below for D6 SQL version). Add results from field_name column under Source Field column. Add results from bundle under Source Entity column. If you are planning NOT to migrate any of these fields, put a No under the Migrate column and an "Ignore" under the Status column.
+
+###Steps: Mapping Node Fields
+This will involve the spreadsheet.
+
+For each content type that you are planning to migrate:
+
+1. **Confirm which source nodetypes you plan to migrate:** Check the **nodetype** rows which have a Yes under the Migrate column. Under the Destination Field column, you will see the machine name of the content type you are migrating **to**. Source Field column will tell you the content type you are migrating **from**.
+
+2. **Confirm there are category rows associated with each destination nodetype you plan to migrate into:** Towards the lower end of the spreadsheet, there are a number of rows associated with the content types in the AODA platform (eg. page, news, event, banner, faq). You should see rows associated with each content type you are planning to migrate to as well as destination fields associated with each destination nodetype. If you do not see a destination content type that you KNOW exists on the AODA platform, just add it beneath the existing ones. Include any destination fields that are associated with the added content type. You can remove any category rows associated with nodetypes you are not migrating.
+
+3. **Find the source fields for each source nodetype you plan to migrate:** For each source nodetype you plan to migrate, check the **fields** rows and find all fields which match the source nodetype you plan to migrate (look under the Source Entity column to match the source content type. For example, if you plan to migrate the article content type, you would see "article" under the Source Entity column)
+
+4. **Map the source fields for each source nodetype to the destination fields for each destination nodetype:** For each field found in the previous step (ie. fields associated with your source nodetype), try and match the field to a destination field for your destination nodetype. For example, if you have a location field associated with a source event content type (eg. field_source_event_location), you would copy this field name and paste it under the Source Field column that matches the row for [Migration: event / Destination Field: field_event_location]. Once you've associated the field name with a destination field type, you can delete the **fields** row where you copied it from. If you are unable to match all the fields for the source content type, add another row in the content type section, paste the unmapped field under Source Field and leave Destination Field blank. This way we know it exists, and you can include a TBD if you need to figure out what to do or a No if you do not plan to migrate it.
+
+
+###D6 SQL commands
+
+**taxonomy:** ```SELECT vid, name FROM vocabulary;```
+**fields:** ```SELECT type_name, field_name FROM content_node_field_instance ORDER BY type_name;```
+
 # Running a Migration
 
 ## Drush Commands
