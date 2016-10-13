@@ -215,19 +215,27 @@ From this point you can move onto the next migration as though you were running 
 
 ## Troubleshooting
 
-###The specified connection is not defined: legacy_d7
+### Debug Tips
+
+1. Run ```drush ms``` and check to see if any migrations did not come over fully. In some cases, this is normal (eg. Users will always be one less because it never migrates User 1) however in most cases, the number imported should match the total.
+
+2. If you see a specific migration with issues, run ```drush mmsg [Name of Migration]``` to read the migration messages
+
+### Common Errors
+
+####The specified connection is not defined: legacy_d7
 1. Ensure your legacy database is defined (as legacy_d7 or legacy_d6) in the settings.php file. 
 2. After updating, run ```drush mreg``` to reregister your new settings.
 3. If still seeing warnings, run ```drush cc all``` to clear cache just in case.
 4. If you are STILL seeing the warnings, you likely have both the ug_migrate_d6 and ug_migrate_d7 modules enabled. Disable the one that you are not using (eg. if it's a D7 to D7 migration, disable the ug_migrate_d7 module using ```drush pm-disable ug_migrate_d6```)
 5. Still seeing the warning? Clear cache again (```drush cc all```)
 
-###Class UGUser6Migration no longer exists```
+####Class UGUser6Migration no longer exists
 
 1. Run ```drush migrate-deregister --orphans``` to clear out any orphaned migrations.
 2. If you still see the warnings, clear cache afterwards with ```drush cc all```
 
-###Integrity Constraint Violation: Duplicate entry moderator (or other role)
+####Integrity Constraint Violation: Duplicate entry moderator (or other role)
 ```SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry &#039;moderator&#039; for key &#039;name&#039;: INSERT INTO {role} (name, weight) VALUES (:db_insert_placeholder_0, :db_insert_placeholder_1); Array ( [:db_insert_placeholder_0] =&gt; moderator [:db_insert_placeholder_1] =&gt; 11)(/var/www/html/aoda.web.uoguelph.ca/aoda/includes/common.inc:7361) [error]```
 
 1. This shows up if there is an entry (in this case, the moderator role) that you are migrating which already exists on your destination site.
@@ -243,12 +251,36 @@ From this point you can move onto the next migration as though you were running 
         );
    ```
 
-### Fixing Stubs
+#### Some Menu Links are not showing up in Main Menu
+This occurs when some menu links show, but not others.
+
+1. Ensure the right menu is selected under Structure / Menus / Settings
+2. Check to see if the specific menu link is associated with a node OR if it's associated with non-migrated content (eg. views or Page Manager pages are not nodes, but system-generated URLs). The best way to check is to go to the source site and determine what is generating the missing link. Check Views and Page Manager to start. 
+3. In any case, if the menu-link is associated with content that was not migrated (possibly because it could not be migrated), create a placeholder page that uses the same URL alias as the missing page. Use the title that the page should have (eg. If on the old site, a page called "Foobar" was generated with a view, call your placeholder node page "Foobar")
+4. Add your placeholder page to the menu in the spot where it was missing.
+5. You will likely need to check with the client or project manager to determine what should go on this placeholder page or whether a new view or page needs to be generated so that you can link to that instead.
+
+##### Uh oh, the missing link had children and those are all missing!
+If a system-generated menu item is missing, all of its children are going to appear as though they are missing too (even if they were migrated. You might see this if migrating a site with a mega-menu.
+
+1. Search for the missing child menu name in the menu_links SQL table. ```SELECT link_path,link_title FROM menu_links where menu_name="main-menu" and link_title like "%Title of Missing Menu Item%";``` -- treat percentage as wildcard and adapt until you find your menu item). This will give you the node ID for the page (which may be called "Stub") whose menu-link is missing.
+2. Navigate to the missing page using the node ID you found.
+3. Edit the page and make its parent the placeholder you created in the previous section.
+4. If the title is Stub, update the title so that it matches what the title SHOULD have been, using the source site as a guide.
+5. Save the page
+6. You should be able to see the child (and possibly all its children) in the menu now
 
 # Useful Drush Commands
 
 ---
 # Post-Migration Steps
+
+## Fixing Stubs
+Stub nodes occur when a child menu item is migrated and there is no parent available to take ownership of the child. In this case, a stub page is created to act as the parent of the menu-link until the parent is migrated. If the parent is never migrated (eg. if the link has no associated node), the Stub node remains in the system.
+
+1. For a list of stubs and their menu link title, run: ```SELECT * FROM (SELECT replace(link_path,'node/','') as replacedPath,link_title FROM menu_links) as tempMenulink WHERE tempMenulink.replacedPath in (SELECT nid FROM node WHERE TITLE like "Stub");```
+2. Try and fix each of these stubs using the method defined in:
+
 
 ##Switch All Content to Filtered HTML
 Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
