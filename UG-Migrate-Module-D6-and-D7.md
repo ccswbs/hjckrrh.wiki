@@ -44,8 +44,7 @@ The following steps assume that you have already created an empty Drupal destina
 
 1. Open the settings.php file in your destination site folder
 2. Find the $databases array containing your site's database credentials (eg. name, username, password, host, etc.). It should look like the following:
-
-```
+   ```
 $databases = array (
   'default' =>
   array (
@@ -62,7 +61,7 @@ $databases = array (
   ),
 );
 
-```
+   ```
 
 3. Inside the $databases array, copy the default array (the entire thing up to the last comma, not including the last parenthesis and semi-colon).
 
