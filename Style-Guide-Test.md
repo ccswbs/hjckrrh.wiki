@@ -36,18 +36,3 @@ This code snippet demonstrates the classes you would use to style a link so it l
 
 This example demonstrates the different button colours &amp; sizes that are available.
 
-<p><button class="btn btn-default" type="button">Default White</a></p>
-
-<p><button class="btn btn-primary" type="button">Primary Blue</a></p>
-
-<p><button class="btn btn-success" type="button">Success Green</a></p>
-
-<p><button class="btn btn-info" type="button">Info Grey</a></p>
-
-<p><button class="btn btn-warning" type="button">Warning Orange</a></p>
-
-<p><button class="btn btn-danger" type="button">Danger Red</a></p>
-
-<p><button class="btn btn-default btn-lg" type="button">Large</a></p>
-
-<p><button class="btn btn-default btn-sm" type="button">Small</a></p>
