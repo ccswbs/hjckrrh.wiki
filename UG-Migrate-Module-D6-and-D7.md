@@ -40,6 +40,73 @@ The following steps assume that you have already created an empty Drupal destina
 3. Paste "uid=drupalpx,ou=people,o=uoguelph.ca" into DN for non-anonymous search
 4. In KeePass search for the "Drupal LDAP User", copy the password and paste into "Password for non-anonymous search" and then scroll down and click "Update"
 
+## Set up Database Legacy Credentials
+
+1. Open the settings.php file in your destination site folder
+2. Find the $databases array containing your site's database credentials (eg. name, username, password, host, etc.). It should look like the following:
+
+```
+$databases = array (
+  'default' =>
+  array (
+    'default' =>
+    array (
+      'database' => 'database_name',
+      'username' => 'database_username',
+      'password' => 'database_password',
+      'host' => 'localhost',
+      'port' => '',
+      'driver' => 'mysql',
+      'prefix' => '',
+    ),
+  ),
+);
+
+```
+
+3. Inside the $databases array, copy the default array (the entire thing up to the last comma, not including the last parenthesis and semi-colon).
+
+4. Paste your copied array directly below the default array (but still inside the $databases array).
+
+5. If you are migrating from a Drupal 7 site, change the name of your copied array from 'default' to 'legacy_d7'. If you are migrating from a Drupal 6 site, change the name of your copied array to 'legacy_d6'. 
+
+6. Inside your copied array (legacy_d7 or legacy_d6), update the database name, username, and password to match the details of the site your are migrating from.
+
+When you are finished, the $databases array should look as follows:
+
+```
+$databases = array (
+  'default' =>
+  array (
+    'default' =>
+    array (
+      'database' => 'database_name',
+      'username' => 'database_username',
+      'password' => 'database_password',
+      'host' => 'localhost',
+      'port' => '',
+      'driver' => 'mysql',
+      'prefix' => '',
+    ),
+  ),
+
+  //call this legacy_d6 if you are migrating from a Drupal 6 site
+  'legacy_d7' =>
+  array (
+    'default' =>
+    array (
+      'database' => 'source_database_name',
+      'username' => 'source_database_username',
+      'password' => 'source_database_password',
+      'host' => 'localhost',
+      'port' => '',
+      'driver' => 'mysql',
+      'prefix' => '',
+    ),
+  ),
+);
+
+```
 
 # Running a Migration
 
