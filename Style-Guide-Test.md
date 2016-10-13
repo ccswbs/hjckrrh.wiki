@@ -36,3 +36,4 @@ This code snippet demonstrates the classes you would use to style a link so it l
 
 This example demonstrates the different button colours &amp; sizes that are available.
 
+[IMAGEINSERT - insert image of button styles]
