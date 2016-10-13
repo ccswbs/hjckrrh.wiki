@@ -55,7 +55,8 @@ This allows us to bulk migrate user accounts without notifying users every time 
 1. Go to Configuration / People / LDAP Configuration / 2. Servers
 2. Scroll down to Binding Method and select Service Account Bind
 3. Paste "uid=drupalpx,ou=people,o=uoguelph.ca" into DN for non-anonymous search
-4. In KeePass search for the "Drupal LDAP User", copy the password and paste into "Password for non-anonymous search" and then scroll down and click "Update"
+4. In KeePass search for the "Drupal LDAP User", copy the password and paste into "Password for non-anonymous search"
+5. Scroll down and click "Update"
 
 ## Set up Database Legacy Credentials
 
