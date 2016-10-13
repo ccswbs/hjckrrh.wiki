@@ -258,9 +258,9 @@ Use the following code to create an inline paginated slideshow.
 ```
 >IMAGEINSERT HERE
 
-# Templates
+#Templates
 
-## Two Columns
+##Two Columns
 This code snippet demonstrates the method you would use to create two columns.
 
 ```
