@@ -10,7 +10,7 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 2. **Update file permissions:** Ensure files (recursively) is owned by wsadmin, grouped under apache, and ensure apache has read and write access (recursively)
 3. **Configure public and private folders:** Under Configuration, select File System (under Media) and ensure public and private folders are configured as follows - public: "sites/uoguelph.ca.[sitename]/files/public" and private as "sites/uoguelph.ca.[sitename]/files/private" -- press Save configuration
 
-## Set UP URL Alias patterns
+## Set Up URL Alias patterns
 
 - **Default path pattern:** [node:menu-link:parents:join-path]/[node:title]
 - **Banner:** content/banner/[node:title]
