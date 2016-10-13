@@ -109,13 +109,13 @@ $databases = array (
 
 # Analyze Source (Legacy) Site Mappings
 
-##Set up spreadsheet
+##Step 1 - Set up Site Mappings spreadsheet
 
 1. Duplicate the [Template] tab on the Migration Overview template: https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0
 2. Rename the duplicated tab as the sitename.
 3. Duplicate an existing site column on the Migration overview tab and rename to match the name of the new [Template] tab
 
-##Analyze Legacy Database
+##Step 2 - Analyze Legacy Database
 
 ###Tips
 - Paste SQL results into Sublime 2 text editor. Shift-right click at the start of a column and drag down to make a vertical selection. Helps with cleaning up rows and columns.
@@ -126,7 +126,7 @@ $databases = array (
 - **Migrate?:** For each row, use this column to specify whether or not to migrate. Specify either Yes, No, TBD, or Manual (if it needs to be done manually)
 - **Status:** Use this column to specify status of migration. If you do not plan to migrate the data, you can right away specify "Ignore" or "None" (e.g. if there is no content). After you have run a successful migration, confirm that the data has come through, then specify "Done" for each row where data has come through. If data does NOT come through, specify "Issues" and add a comment under the Comment column.
 
-###Steps: Querying the Database
+###Step 3 - Querying the Database
 Note: Commands are specific to D7 source websites. For Drupal 6 sql queries, see next section.
 
 For each row category (eg. menu, menu links, roles, etc.), do the following:
@@ -144,7 +144,7 @@ For each row category (eg. menu, menu links, roles, etc.), do the following:
 11. **nodetypes:** Run ```SELECT COUNT(node.nid) as node_count, node.type from node group by node.type;``` Add the results from the type column under Source Field column. Add the results from the node_count column under Total.  If you plan to migrate a nodetype, add "Yes" under Migrate? column and add the destination content type (machine name) under the Destination Field column (for example, if you plan to migrate article into the AODA platform news content type, you would put "news" here). If you are not sure, add "TBD" under Migrate?. Otherwise add a "No" under Migrate column and an "Ignore" under Status.
 12. **fields:** Run ```SELECT field_name, bundle, entity_type FROM field_config_instance ORDER BY bundle;``` (see below for D6 SQL version). Add results from field_name column under Source Field column. Add results from bundle under Source Entity column. If you are planning NOT to migrate any of these fields, put a No under the Migrate column and an "Ignore" under the Status column.
 
-###Steps: Mapping Node Fields
+###Step 4 - Mapping Node Fields
 This will involve the spreadsheet.
 
 For each content type that you are planning to migrate:
@@ -158,7 +158,7 @@ For each content type that you are planning to migrate:
 4. **Map the source fields for each source nodetype to the destination fields for each destination nodetype:** For each field found in the previous step (ie. fields associated with your source nodetype), try and match the field to a destination field for your destination nodetype. For example, if you have a location field associated with a source event content type (eg. field_source_event_location), you would copy this field name and paste it under the Source Field column that matches the row for [Migration: event / Destination Field: field_event_location]. Once you've associated the field name with a destination field type, you can delete the **fields** row where you copied it from. If you are unable to match all the fields for the source content type, add another row in the content type section, paste the unmapped field under Source Field and leave Destination Field blank. This way we know it exists, and you can include a TBD if you need to figure out what to do or a No if you do not plan to migrate it.
 
 
-###D6 SQL commands
+###D6-specific SQL commands
 
 **taxonomy:** ```SELECT vid, name FROM vocabulary;```
 **fields:** ```SELECT type_name, field_name FROM content_node_field_instance ORDER BY type_name;```
