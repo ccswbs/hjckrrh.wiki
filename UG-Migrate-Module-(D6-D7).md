@@ -12,15 +12,15 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 
 ## Set Up URL Alias patterns
 
-- **Default path pattern:** [node:menu-link:parents:join-path]/[node:title]
-- **Banner:** content/banner/[node:title]
-- **Course outline:** course-outlines/[node:title]
-- **Event:** events/[node:field-event-date:value:custom:Y]/[node:field-event-date:value:custom:m]/[node:title]
-- **FAQ:** faq/[node:title]
-- **Feature:** content/feature/[node:title]
-- **News:** news/[node:created:custom:Y]/[node:created:custom:m]/[node:title]
-- **Profile:** people/[node:title]
-- **Service:** services/[node:title]
+- **Default path pattern:** ```[node:menu-link:parents:join-path]/[node:title]```
+- **Banner:** ```content/banner/[node:title]```
+- **Course outline:** ```course-outlines/[node:title]```
+- **Event:** ```events/[node:field-event-date:value:custom:Y]/[node:field-event-date:value:custom:m]/[node:title]```
+- **FAQ:** ```faq/[node:title]```
+- **Feature:** ```content/feature/[node:title]```
+- **News:** ```news/[node:created:custom:Y]/[node:created:custom:m]/[node:title]```
+- **Profile:** ```people/[node:title]```
+- **Service:** ```services/[node:title]```
 
 # Running a Migration
 
