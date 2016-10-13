@@ -4,9 +4,9 @@ The following guide can assist you with structuring and styling content on a pag
 
 # Table of Contents
 
-1. Buttons
-2. Images
-3. Templates
+1. [Buttons](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#buttons)
+2. [Images](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#images)
+3. [Templates](https://github.com/ccswbs/hjckrrh/wiki/Content-Creation#templates)
 
 # Buttons
 >IMAGEINSERT HERE
