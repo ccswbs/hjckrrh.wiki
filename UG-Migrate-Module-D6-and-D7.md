@@ -9,16 +9,16 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 - **Source Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Legacy site.
 
 
-#Pre-Migration
+#Configure your Destination Site
 The following steps assume that you have already created an empty Drupal destination site using the AODA Drupal framework. You will be migrating into this site from your source Drupal 6 or Drupal 7 site.
 
-## Set Up Files Directory (Public & Private)
+## Configure Files Directory (Public & Private)
 
 1. **Ensure public/private folders exist**: Ensure public and private folders are available in the sites/uoguelph.ca.SITE/files directory. If they are not there, create them.
 2. **Update file permissions:** Ensure files (recursively) is owned by wsadmin, grouped under apache, and ensure apache has read and write access (recursively)
 3. **Configure public and private folders:** Under Configuration, select File System (under Media) and ensure public and private folders are configured as follows - public: "sites/uoguelph.ca.[sitename]/files/public" and private as "sites/uoguelph.ca.[sitename]/files/private" -- press Save configuration
 
-## Set Up URL Alias patterns
+## Configure URL Alias patterns
 
 - **Default path pattern:** ```[node:menu-link:parents:join-path]/[node:title]```
 - **Banner:** ```content/banner/[node:title]```
@@ -31,6 +31,7 @@ The following steps assume that you have already created an empty Drupal destina
 - **Service:** ```services/[node:title]```
 
 ## Turn off Client Account Activation Emails
+This allows us to bulk migrate user accounts without notifying users every time we block or activate their accounts during migration. Once the migration is complete and you have handed the site back to the client, remember to turn this back on.
 1. Under Configuration, select Account Settings. Under Emails / Account activation
 2. Uncheck Notify user when account is activated.
 
@@ -175,6 +176,12 @@ For each content type that you are planning to migrate:
 
 ## Drush Commands
 
-# Troubleshooting
+# Post-Migration
+
+## Turn Client Account Activation Emails back on
+1. Under Configuration, select Account Settings. Under Emails / Account activation
+2. Check Notify user when account is activated.
+
+# Migration Troubleshooting
 
 ## Fixing Stubs
