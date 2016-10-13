@@ -8,6 +8,9 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 - **Legacy Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Source site.
 - **Source Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Legacy site.
 
+#Table of Contents
+1.Configure your Destination Site
+
 
 #Configure your Destination Site
 The following steps assume that you have already created an empty Drupal destination site using the AODA Drupal framework. You will be migrating into this site from your source Drupal 6 or Drupal 7 site.
@@ -181,6 +184,7 @@ Before starting this step, ensure there is a migration spreadsheet under [Migrat
 1. Make a copy of the ```profiles/ug/modules/ug/ug_migrate_d7/migrate_settings_d7.php``` file and paste into your destination site folder (sites/uoguelph.ca.SITE). If doing a D6 migration, make a copy of  ```profiles/ug/modules/ug/ug_migrate_d6/migrate_settings_d6.php```
 2. 
 
+>WORK IN PROGRESS
 
 # Running a Migration
 
