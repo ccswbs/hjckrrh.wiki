@@ -9,7 +9,12 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 - **Source Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Legacy site.
 
 #Table of Contents
-1.Configure your Destination Site
+1.[Configure your Destination Site](#configure-your-destination-site)
+2. [Analyze Source Legacy Site Mappings](#analyze-source-legacy-site-mappings)
+3. [Filling out the Migration Settings File](#filling-out-the-migration-settings-file)
+4. [Running a Migration](#running-a-migration)
+   - [Troubleshooting](#troubleshooting)
+5. [Post-Migration Steps](#post-migration-steps)
 
 
 #Configure your Destination Site
@@ -203,7 +208,7 @@ This step assumes you have added your legacy/source site database details into y
 
 ### Fixing Stubs
 
-# Post-Migration
+# Post-Migration Steps
 
 ##Switch All Content to Filtered HTML
 Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
