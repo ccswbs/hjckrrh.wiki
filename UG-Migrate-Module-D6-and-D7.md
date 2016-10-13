@@ -189,15 +189,9 @@ This step assumes you have added your legacy/source site database details into y
 1. Run ```drush mreg``` to register your migration settings file.
 2. Run ```drush cc all`` to clear the cache before you run the migration.
 3. Run ```drush ms``` to check the status of your migration (and confirm that your migration registered alright). You should see a listing of all your registered migrations. All migrations with associated content should have a positive number showing under Total and a 0 under Imported. (For example, a News migration where you are planning to migrate 10 items will have a 10 under Total and a 0 under Imported because you have not run the migration yet.)
-
-## Running D6 to D7 Migration
-1. Run ```drush mi --group=ug_migrate_d6```
-
-##Running a D7 to D7 migration
-1. Run ```drush mi --group=ug_migrate_d7```
-
-##Running a D6 to D6 migration
-1. This is not a thing. 
+4. **If Running a D6 to D7 Migration:** Run ```drush mi --group=ug_migrate_d6```
+5. **If Running a D7 to D7 migration:** Run ```drush mi --group=ug_migrate_d7```
+6. **If Running a D6 to D6 migration:** This is not a thing.
 
 ## Drush Commands
 
