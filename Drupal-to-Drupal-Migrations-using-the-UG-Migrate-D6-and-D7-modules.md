@@ -44,7 +44,7 @@ This allows us to bulk migrate user accounts without notifying users every time 
 1. Under Configuration, select Account Settings. Under Emails / Account activation
 2. Uncheck Notify user when account is activated.
 
-## Enable Features
+## Enable Modules
 1. Enable all feature content types that you are planning to migrate into (eg. Page, News, etc.).
 2. If migrating from a Drupal 6 site, enable the UG Migrate D6 module (ensure UG Migrate D7 is disabled).
 3. If migrating from a Drupal 7 site, enable the UG Migrate D7 module (ensure UG Migrate D6 is disabled).
