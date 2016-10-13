@@ -1,7 +1,9 @@
-# Buttons
+# Appearance
+
+## Buttons
 This code snippet demonstrates the classes you would use to style a button or a link so that it looks like a button. You can control the colour and size of the button.
 
-## When to use a button vs a link
+### When to use a button vs a link
 If clicking the button causes the user to go to a different page, use a link. 
 <pre>
 &lt;a href="#" class="btn btn-default&gt;Link styled as a button&lt;/a&gt;
@@ -11,7 +13,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 &lt;button class="btn btn-default&gt;Button that causes a change on the current page&lt;/button&gt;
 </pre>
 
-## Button Colours
+### Button Colours
 <pre>
 &lt;!-- Standard button style --&gt;
 &lt;a href="#" class="btn btn-default"&gt;Default&lt;/a&gt;
@@ -32,7 +34,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 &lt;a href="#" class="btn btn-danger"&gt;Danger&lt;/a&gt;
 </pre>
 
-## Button Sizes
+### Button Sizes
 
 <pre>
 &lt;!-- Large button: This can be done with any of the aforementioned colours  --&gt;
@@ -43,7 +45,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 &lt;!-- Small button: This can be done with any of the aforementioned colours --&gt;
 &lt;a href="#" class="btn btn-default btn-sm"&gt;Small&lt;/a&gt;</pre>
 
-## Examples
+### Button Examples
 
 The following image demonstrates the different button colours &amp; sizes that are available.
 
