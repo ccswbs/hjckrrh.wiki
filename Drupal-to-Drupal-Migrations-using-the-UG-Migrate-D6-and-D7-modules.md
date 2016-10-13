@@ -279,7 +279,9 @@ If a system-generated menu item is missing, all of its children are going to app
 Stub nodes occur when a child menu item is migrated and there is no parent available to take ownership of the child. In this case, a stub page is created to act as the parent of the menu-link until the parent is migrated. If the parent is never migrated (eg. if the link has no associated node), the Stub node remains in the system.
 
 1. For a list of stubs and their menu link title, run: ```SELECT * FROM (SELECT replace(link_path,'node/','') as replacedPath,link_title FROM menu_links) as tempMenulink WHERE tempMenulink.replacedPath in (SELECT nid FROM node WHERE TITLE like "Stub");```
-2. Try and fix each of these stubs using the method defined in:
+2. Navigate to each of these stubs. See if you can determine what the Stub's name should have been and where it should have appeared in the menu. Since it's a Stub, this may not be possible, so don't worry if it's not obvious yet.
+3. Navigate to the source/legacy site.
+4. Compare the menus of your source/legacy and destination sites. Each time you find a missing item in the menu, it is likely one of the Stubs you are seeing in this list. See the [Troubleshooting guide on fixing missing menu-links](#) for guidance.
 
 
 ##Switch All Content to Filtered HTML
