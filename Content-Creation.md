@@ -237,8 +237,8 @@ This code snippet demonstrates the method you would use to create two columns.
 </div>
 ```
 
-## Content Listing with a Right-Aligned Image
-This code snippet demonstrates the method you would use to create a listing of content with a right-aligned image with text.
+## Listing Text Content with a Left-Aligned Image
+This code snippet demonstrates the method you would use to create a listing of content with a left-aligned image with text.
 
 ```
  <div class="media-listing-page">
