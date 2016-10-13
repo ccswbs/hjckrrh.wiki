@@ -13,7 +13,7 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 1. [Configure your Destination Site](#configure-your-destination-site)
 1. [Analyze Source Legacy Site Mappings](#analyze-source-legacy-site-mappings)
 1. [Filling out the Migration Settings File](#filling-out-the-migration-settings-file)
-1. [Running a Migration](#running-a-site-to-site-migration)
+1. [Running a Migration](#running-a-migration)
       - [Troubleshooting](#troubleshooting)
 1. [Post-Migration Steps](#post-migration-steps)
 
@@ -194,7 +194,9 @@ Before starting this step, ensure there is a migration spreadsheet under [Migrat
 >WORK IN PROGRESS
 
 ---
-# Running a Site-to-Site Migration
+#Running a Migration
+
+## Running a Site-to-Site Migration
 
 This step assumes you have added your legacy/source site database details into your destination site settings.php file. It also assumes that you have created a migrate_settings_d7.php or migrate_settings_d6.php file and saved it in the destination site folder.
 
@@ -205,7 +207,7 @@ This step assumes you have added your legacy/source site database details into y
 5. **If Running a D7 to D7 migration:** Run ```drush mi --group=ug_migrate_d7```
 6. **If Running a D6 to D6 migration:** This is not a thing.
 
-# Migrating from Multiple Sites to a Single Site
+## Migrating from Multiple Sites to a Single Site
 Treat each site as a separate migration. Between each migration, do the following:
 1. Backup your destination site database (in case things go wrong)
 2. Truncate all the migrate_map_ tables in your destination table.
