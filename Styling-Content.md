@@ -1,9 +1,11 @@
-# Appearance
+# Table of Contents
 
-## Images
+1. Buttons
+2. Columns
+3. Images
 
 
-## Buttons
+# Buttons
 The following code snippets demonstrate the style classes you would use to style a button or a link so that it looks like a button. You can control the colour and size of each button.
 
 ### When to use a button vs a link
@@ -52,10 +54,41 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 &lt;!-- Full-width buttons: This can be done with any of the aforementioned colours --&gt;
 &lt;a href="#" class="btn btn-default btn-lg btn-block"&gt;Full-width button&lt;/a&gt;</pre>
 
-### Examples
+### Colour and Size Examples
 
 The following image demonstrates the different button colours &amp; sizes that are available.
 
 [IMAGEINSERT - insert image of button styles]
 
-# Layout
+## Expanding and Collapsing Buttons
+
+#Columns
+
+This code snippet demonstrates the method you would use to create two columns.
+
+```
+<div class="row">
+	<div class="col-sm-4">
+		<ul>
+			<li>Column 1 List Item 1</li>
+			<li>Column 1 List Item 2</li>
+			<li>Column 1 List Item 3</li>
+		</ul>
+	</div>
+
+	<div class="col-sm-4">
+		<ul>
+			<li>Column 2 List Item 1</li>
+			<li>Column 2 List Item 2</li>
+			<li>Column 2 List Item 3</li>
+		</ul>
+	</div>
+</div>
+```
+
+
+# Images
+
+### Corners
+### Aligning Images
+### Creating a Responsive Image Grid
