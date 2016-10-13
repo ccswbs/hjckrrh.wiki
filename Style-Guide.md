@@ -2,7 +2,7 @@
 This code snippet demonstrates the classes you would use to style a link so it looks like a button. You can style both the button colour &amp; size.
 
 <pre>
-&lt;!-- Standard button --&gt;
+&lt;!-- Standard button style --&gt;
 &lt;a href="#" class="btn btn-default"&gt;Default&lt;/a&gt;
 
 &lt;!-- Provides extra visual weight and identifies the primary action in a set of buttons --&gt;
