@@ -207,6 +207,15 @@ This step assumes you have added your legacy/source site database details into y
 
 # Post-Migration
 
+##Switch All Content to Filtered HTML
+Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
+
+1. On ws-securehst17.cs.uoguelph.ca under wsadmin home directory, go to ~/scripts/updateFormatQueries/updateFormat
+2. Run ```mysql [name of database] --f < updateFormat``` 
+3. Navigate to the site directory and run ```drush cc all`` to clear cache
+
+Note: The force (--f) is so we can skip the lines for features that are not turned on.
+
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
 2. Check Notify user when account is activated.
