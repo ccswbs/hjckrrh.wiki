@@ -108,10 +108,11 @@ $databases = array (
 ```
 
 # Analyze Source (Legacy) Site Mappings
+This steps assumes you have access to the [AODA Drupal Migration Overview spreadsheet](https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0). If you do not have access, you can create your own spreadsheet with the necessary mappings for each field, provided you have a list of all the fields for each AODA Drupal framework feature content type.
 
 ##Step 1 - Set up Site Mappings spreadsheet
 
-1. Duplicate the [Template] tab on the Migration Overview template: https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0
+1. Duplicate the [Template] tab on the [AODA Drupal Migration Overview spreadsheet](https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0) 
 2. Rename the duplicated tab as the sitename.
 3. Duplicate an existing site column on the Migration overview tab and rename to match the name of the new [Template] tab
 
