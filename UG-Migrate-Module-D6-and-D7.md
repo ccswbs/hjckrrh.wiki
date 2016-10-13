@@ -221,14 +221,7 @@ Note: The force (--f) is so we can skip the lines for features that are not turn
 2. Check Notify user when account is activated.
 
 ##Ensure Twitter API keys are set up
-This may have been taken care of by your site install script. If not, take the following steps.
-
-1. In KeePass, search for Twitter API key.
-2. On your destination site, navigate to admin/config/services/twitter/settings.
-3. Using KeePass, enter the username as the OAuth Consumer key and the password as the OAuth Consumer secret.
-4. Save
-
-Note: To set up a non authenticated twitter account you must first sign in as ccswebsolutions and authenticate. Note that you are unable to setup a non-authenticated account without authenticating an account.
+This may have been taken care of by your site install script. If not, see https://trello.com/c/CA0bmkur/13-twitter-setup to set up Twitter.
 
 ## Copy files not associated with migration
 The migration module will only copy over files that the source database is aware of (ie. files which have an entry in the files_managed table). For the rest of the files, perform an rsync so the files directory is up-to-date. Note that if your source site does not have a public folder inside files, you may have to rsync your source files from files into files/public.
