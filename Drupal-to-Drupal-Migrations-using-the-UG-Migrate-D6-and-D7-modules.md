@@ -282,7 +282,36 @@ Stub nodes occur when a child menu item is migrated and there is no parent avail
 2. Navigate to each of these stubs. See if you can determine what the Stub's name should have been and where it should have appeared in the menu. Since it's a Stub, this may not be possible, so don't worry if it's not obvious yet.
 3. Navigate to the source/legacy site.
 4. Compare the menus of your source/legacy and destination sites. Each time you find a missing item in the menu, it is likely one of the Stubs you are seeing in this list. See the [Troubleshooting guide on fixing missing menu-links](#some-menu-links-are-not-showing-up-in-main-menu) for guidance.
+5. Once you have updated all your stubs, you'll need to update their URL aliases so they match what they used to be. You can do this one-by-one by going into each node and checking the See the guide to [updating URL aliases](#update-url-aliases) for doing this in bulk.
 
+##Update URL Aliases
+
+###Single Node
+1. Edit the node
+2. Scroll down to bottom of the page
+3. Select URL path settings
+4. Check "Generate automatic URL alias"
+5. Click Save
+
+###Multiple Nodes
+1. 
+3. In your sites folder, run ```drush cc all`` to clear cache.
+4. Enable Views Bulk Operations to bulk update the URL aliases.
+This is specifically for bulk updating a ton of nodes where "Generate automatic URL alias" is not checked and each node has an existing URL alias that you need to preserve as a redirect.
+
+1. Add Pathauto patterns to Configuration / URL Aliases
+2. Enable View Bulk Operations
+3. Create a new view to run a bulk operation.
+4. Add a field of “Bulk operations: Content”
+5. Under “Selected Bulk Operations” select “Update node alias”.
+6. Save the view.
+7. If you want to update ALL node URL aliases, run the following command in your mysql database (destination site): ```update pathauto_state set pathauto=1 where entity_type="node";```
+   - **Note:** If you want to update only specific node URL aliases, run ```UPDATE pathauto_state set pathauto=1 where entity_id in (COMMA-SEPARATED LIST OF NODE IDS);```
+8. Go the the page you just created to run the bulk operation.
+9. Run the operation.
+10. Clear cache just in case.
+
+In other words, follow the steps of this [blog](http://www.stevepolitodesign.com/blog/bulk-update-redirects-after-changing-url-pattern-drupal) to create the view and THEN update the database so the checkbox for "Generate automatic URL alias" for each node is checked. Running the view then triggers the node to save the existing alias as a URL redirect, while updating the url alias to match your new pattern.
 
 ##Switch All Content to Filtered HTML
 Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
