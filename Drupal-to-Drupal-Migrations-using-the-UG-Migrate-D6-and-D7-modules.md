@@ -306,11 +306,11 @@ If you have an extreme amount of profiles to migrate (or if you have to perform 
 
 Only use this process if:
 
-a) the profile information you are trying to migrated is contained in fields associated with a user entity as opposed to a node entity
-b) you have a TON of profiles to migrate (greater than 100)
-c) you may have to redo your migration
-d) you are very comfortable with the Migrate module
-e) you've talked to your team and they all think this is the way to go
+the profile information you are trying to migrated is contained in fields associated with a user entity as opposed to a node entity
+- you have a TON of profiles to migrate (greater than 100)
+- you may have to redo your migration
+- you are very comfortable with the Migrate module
+- you've talked to your team and they all think this is the way to go
 
 An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that the scripted process in that folder is not generic at this time. For now, use it is as a method for understanding what is necessary in order to migrate profiles using this method. If you plan to go forward, copy the entire folder and adapt the scripts so you can use them on your specific site. Note that this process can be very slow without the scripts.
 
