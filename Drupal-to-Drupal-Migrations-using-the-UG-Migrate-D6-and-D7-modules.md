@@ -339,10 +339,6 @@ Both the UG Migrate D6 and D7 modules will migrate content in their original for
 
 Note: The force (--f) is so we can skip the lines for features that are not turned on.
 
-## Turn Client Account Activation Emails back on
-1. Under Configuration, select Account Settings. Under Emails / Account activation
-2. Check Notify user when account is activated.
-
 ##Ensure Twitter API keys are set up
 This may have been taken care of by your site install script. If not, see https://trello.com/c/CA0bmkur/13-twitter-setup to set up Twitter.
 
@@ -351,3 +347,53 @@ The migration module will only copy over files that the source database is aware
 
 1. Navigate to your destination files/public directory (/sites/uoguelph.ca.SITE/files/public)
 2. Rsync files from your source site files directory into the public folder of this directory
+
+## Configure the Site Layout
+
+### Create a sidebar menu
+1. Select Add menu block
+2. Under Menu, select "<the menu selected by the page>"
+3. Under Visibility settings / Pages / Show block on specific pages, select "All pages except those listed"
+4. Below "All pages except those listed" type in "<front>"
+5. You can then add this menu block as a view pane OR you can add the menu block as a block, provided you have set up the basic page layout to handle blocks.
+
+If you adding your sidebar menu via blocks, you may need to tweak which pages the sidebar menu does not show up on. For example, you may not want the sidebar menu to show up on system-generated URLS such as:
+- news
+- news/*
+- people
+- people/*
+- events
+- events/*
+- features
+- course-outlines
+- course-outlines/*
+- faq
+- faq/*
+- services
+- services/*
+
+Navigate to each of these system-generated pages and see if the layout is broken, then tweak either the block visibility or the page layout as necessary.
+
+### Set basic page layout to handle blocks
+By default, the AODA Drupal framework provides layouts that include a middle region of 8 columns and a right region of 3 columns with an offset of 1. In order to handle blocks, we need to remove this right region and allow the "Secondary" region of blocks to take over. Prior to doing this step, check with the project manager (or client) to see if the site manager will need the ability to add side-bar content to a specific page. 
+
+1. Navigate to Structure / Pages
+2. Select "Edit" on template you wish to edit (for basic page, use the Node template (path: /node/%node))
+3. Under Variants, select Content (for basic page, select Page / Content)
+4. Select the Cog icon on the Middle region and select "Settings"
+5. Update the column size to 12 and press Save
+6. Select the Cog icon on the Right region and select "Settings"
+7. Update the column size to None.
+8. Update the Offset type to None and press Save
+9. Select the cog on the Share this page view pane.
+10. Select "Remove" and select "Ok" on the "Remove this pane?" alert
+11. Press "Update and save"
+12. Navigate to Structure / Blocks
+13. Search for "View: S1 - Share this page"
+14. Set the Region for this block to "Secondary" and press Save blocks
+
+### Set up the homepage
+
+## Turn Client Account Activation Emails back on
+1. Under Configuration, select Account Settings. Under Emails / Account activation
+2. Check Notify user when account is activated.
