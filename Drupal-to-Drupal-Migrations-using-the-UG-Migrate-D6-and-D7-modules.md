@@ -302,11 +302,19 @@ If there are less than 50 or if the following steps appear way too complex for t
 ##### Option B: The Tricky Solution
 If you have an extreme amount of profiles to migrate (or if you have to perform this migration multiple times), there is a [way to trick the Migrate module into thinking it's migrating a node instead of a user](#the-tricky-solution-for-migrating-users-as-nodes). Again...discuss with the rest of the team before proceeding with this option because it is very complicated. Each legacy database is going to be different.
 
-### The Tricky Solution for Migrating Users as Nodes
+### The Tricky Solution for Migrating User fields as if they were Node fields
 
-An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that the scripted process in that folder is not generic at this time. For now, use it is as a method for understanding what is necessary in order to migrate profiles using this method. 
+Only use this process if:
 
-If you plan to go forward, copy the entire folder and adapt the scripts so you can use them on your specific site. Note that this process can be very slow without the scripts.
+a) the profile information you are trying to migrated is contained in fields associated with a user entity as opposed to a node entity
+b) you have a TON of profiles to migrate (greater than 100)
+c) you may have to redo your migration
+d) you are very comfortable with the Migrate module
+e) you've talked to your team and they all think this is the way to go
+
+An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that the scripted process in that folder is not generic at this time. For now, use it is as a method for understanding what is necessary in order to migrate profiles using this method. If you plan to go forward, copy the entire folder and adapt the scripts so you can use them on your specific site. Note that this process can be very slow without the scripts.
+
+Once complete, you will be able to redo your migration, but you will NOT be able to update the info in the legacy database. That means that once we start this process, whatever's in the legacy database is what gets migrated. Ensure the client is aware of this and arrange a content freeze so that their users are not updating their profiles in the middle of migration.
 
 1. Backup your legacy database. This will be the main database you are working on for the rest of this process.
 2. Create a content type called "user_node" (or similar): ```insert into node_type values ('user_node','User Node','node_content','node','','',1,'Title',1,1,0,0,'user_node');```
