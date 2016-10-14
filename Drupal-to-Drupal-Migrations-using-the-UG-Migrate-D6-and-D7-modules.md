@@ -311,9 +311,6 @@ Stub nodes occur when a child menu item is migrated and there is no parent avail
 5. Click Save
 
 ###Multiple Nodes
-1. 
-3. In your sites folder, run ```drush cc all`` to clear cache.
-4. Enable Views Bulk Operations to bulk update the URL aliases.
 This is specifically for bulk updating a ton of nodes where "Generate automatic URL alias" is not checked and each node has an existing URL alias that you need to preserve as a redirect.
 
 1. Add Pathauto patterns to Configuration / URL Aliases
