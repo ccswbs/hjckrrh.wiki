@@ -305,7 +305,7 @@ Stub nodes occur when a child menu item is migrated and there is no parent avail
 
 ##Update URL Aliases
 
-There are two methods that you can choose from when updating URL aliases. If you just have a few, use the single node method. If there are a lot of nodes to work with, use the multiple nodes method.
+There are two methods that you can choose from when updating URL aliases. If you just have a few, use the single node method. If there are a lot of nodes to work with, use the multiple nodes method. Both methods assume you have already gone into Admin / Configuration / URL Aliases and updated the URL alias patterns under the Patterns tab.
 
 ###Single Node
 1. Edit the node
@@ -313,6 +313,7 @@ There are two methods that you can choose from when updating URL aliases. If you
 3. Select URL path settings
 4. Check "Generate automatic URL alias"
 5. Click Save
+6. Once you have updated all your URL aliases, find a sample of each type of URL alias (eg. page, news, events, etc.) that you updated and confirm that the URL alias was changed correctly
 
 ###Multiple Nodes
 This is specifically for bulk updating a ton of nodes where "Generate automatic URL alias" is not checked and each node has an existing URL alias that you need to preserve as a redirect.
@@ -328,12 +329,10 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 8. Go the the page you just created to run the bulk operation.
 9. Run the operation.
 10. Clear cache just in case.
+11. Once you have updated all your URL aliases, find a sample of each type of URL alias (eg. page, news, events, etc.) and confirm that the URL alias was changed correctly
 
 In other words, follow the steps of this [blog](http://www.stevepolitodesign.com/blog/bulk-update-redirects-after-changing-url-pattern-drupal) to create the view and THEN update the database so the checkbox for "Generate automatic URL alias" for each node is checked. Running the view then triggers the node to save the existing alias as a URL redirect, while updating the url alias to match your new pattern.
 
-###Confirming URL Aliases
-
-Find a sample of each URL alias and confirm that the URL alias was changed correctly.
 
 
 ##Switch All Content to Filtered HTML
