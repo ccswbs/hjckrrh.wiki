@@ -300,15 +300,15 @@ It's possible that the profile you see on the front-end is connected to the User
 If there are less than 50 or if the following steps appear way too complex for the situation, it may be quicker to just migrate this information manually. Discuss with the rest of the team to determine what the most appropriate method would be before proceeding.
 
 ##### Option B: The Tricky Solution
-If you have an extreme amount of profiles to migrate (or if you have to perform this migration multiple times), there is a [way to trick the Migrate module into thinking it's migrating a node instead of a user](#). Again...discuss with the rest of the team before proceeding with this option because it is very complicated. Each legacy database is going to be different.
-
-[WORK IN PROGRESS AREA]
+If you have an extreme amount of profiles to migrate (or if you have to perform this migration multiple times), there is a [way to trick the Migrate module into thinking it's migrating a node instead of a user](#the-tricky-solution-for-migrating-users-as-nodes). Again...discuss with the rest of the team before proceeding with this option because it is very complicated. Each legacy database is going to be different.
 
 ### The Tricky Solution for Migrating Users as Nodes
 
-An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that this process is not generic at this time and is meant to demonstrate what would be necessary in order to migrate profiles using this method.
+An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that the scripted process in that folder is not generic at this time. For now, use it is as a method for understanding what is necessary in order to migrate profiles using this method. 
 
-1. Backup your legacy database
+If you plan to go forward, copy the entire folder and adapt the scripts so you can use them on your specific site. Note that this process can be very slow without the scripts.
+
+1. Backup your legacy database. This will be the main database you are working on for the rest of this process.
 2. Create a content type called "user_node" (or similar): ```insert into node_type values ('user_node','User Node','node_content','node','','',1,'Title',1,1,0,0,'user_node');```
 3. Grab a list of usernames and UIDs: ```SELECT name, uid from users;``` You may need to make this query more specific if only SOME users have profiles and others don't. To do this, find a field that all your chosen users have. Then do: ```select name,uid from users join field_data_field_name where uid=entity_id and status=1 and bundle="user_node" and field_name_value in (select distinct field_name_value from field_data_field_name where bundle='user_node') order by uid;```
 4. Grab the highest nid and vid entries in the node table: ```SELECT max(nid) from node;``` then ```SELECT max(vid) from node;``` These numbers will let you determine what your next node IDs will be. Think of these values as $nid and $vid. Also retrieve a Unix timestamp from [Unix Time Stamp](http://www.unixtimestamp.com/)
@@ -320,27 +320,35 @@ An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/s
    INSERT into node values (2054,4679, 'user_node','und','username3',13 ,1,1472137920,1472137920,0,0,0,0,0);
    ```
 
+6. Grab a list of all of your field tables that relate to user (format will likely be ```field_data_field_NAME```). You should know when a table relates to user because a number of entries in the table will have a bundle of "user". Keep this list handy as you will need to us it often.
 
-
-6. Grab a list of all of your field tables that relate to user (format will likely be field_data_field_name). You should know it relates to user because a number of entries in the table will have a bundle of "user". Keep this list handy as you will need to return to it.
 7. Update each table from your list so that items with bundle set to "user" now have bundle set to 'user_node'. Each query will look like ```UPDATE field_data_field_name SET bundle='user_node' where bundle='user';```
 
-8. Now update the same tables so that for EVERY table:
-   - each entity_id matches the $nid you just created
-   - each revision_id is the $vid for the node you just created
+8. Now update the tables from your list so that:
+   For EVERY table:
+      - each entity_id matches the $nid you just created
+      - each revision_id is the $vid for the node you just created
 
-This means if you have 5 tables to update, you will have 10 queries for EACH user_node. You will likely need to a script to generate (See ~/scripts/migrateUsersAsProfiles/4-update-entityids-script.sh for a similar script. You can plug in queries look like:
+This means if you have 5 tables to update, you will have 10 table update queries for EACH user_node. Queries for one node will look something like the following (only you would need it for every table):
       ```
       UPDATE field_data_field_name SET revision_id=4677 where entity_id=7 and bundle='user_node';
-      UPDATE field_data_field_name SET entity_id=4677 where entity_id=7 and bundle='user_node';
-
+      UPDATE field_data_field_name SET entity_id=2052 where entity_id=7 and bundle='user_node';
+      UPDATE field_data_field_name2 SET revision_id=4677 where entity_id=7 and bundle='user_node';
+      UPDATE field_data_field_name2 SET entity_id=2052 where entity_id=7 and bundle='user_node';
       ```
 
-9. Now update the same tables so that each entity_type becomes 'node' where it's set to 'user' and bundle='user_node'. Samples of this query look like: ```UPDATE field_data_field_name SET entity_type='node' where entity_type='user' and bundle='user_node';```
+Since there will be a ton of queries, the best method for accomplishing this is with a script. 
 
+To use, make a copy of the ~/scripts/migrateUsersAsProfiles/ folder and use that for any future scripting. Run the following query: ```select concat(u.uid,',',nid,',',vid) from node as n join users as u where name=title and type="user_node";``` and paste those results into your copy of 4-update-entityids-script-source (excluding column piping. Ensure there is a new line after the last entry. Check 4-update-entityids-script.sh to make sure the right tables are being referenced (the tables should match the tables that relate to users). Then run ```./4-update-entityids-script.sh > 4-update-entityids```. This should spit out all the queries you need for every row. Check to make sure the right queries are in your generated 4-update-entityids file. Then run ```mysql [database legacy] < 4-update-entityids```
 
+9. Now update the tables from your list so that each entity_type becomes 'node' whereever it's set to 'user' and bundle='user_node'. Samples of this query look like: ```UPDATE field_data_field_name SET entity_type='node' where entity_type='user' and bundle='user_node';```
 
-You will also need to add entries for each image, so the user profile image becomes the node image. If there is no field available for image, it is possible to create one.
+10. **Associated image field with user_node:** You'll need to associate an image field with user_node. Find a content_type with an image field and copy the field instance. For example, if a content_type called 'featured_profile' has its images stored in a field called 'field_image', you can copy an instance of this field and associate it with user_node.
+
+Retrieve id from ```select max(id) from field_config_instance;``` and add 1; retrieve field_id, field_name, and options from: >>> ```select field_id, field_name, data from field_config_instance where field_name="field_image" and bundle="featured_profile";``` Create query from results and run ```insert into field_config_instance values (<id>,<field_id>,<field_name>, 'node','user_node', <options>, 0);```
+
+11. Retrieve the user profile images: ```select concat(nid,',',vid,',',picture,',', i.width,',',i.height) from users join node as n join image_dimensions as i where picture!=0 and n.type="user_node" and n.title=name and fid=picture;``` Paste this result into your copy of the 8-insert-images-script (copied form  ~/scripts/migrateUsersAsProfiles). Ensure there is a new line after the last entry. Run ```./8-insert-images-script > 8-insert-images```. Check to make sure the right queries are in your generated 8-insert-images file. Then run ```mysql [name of database] < 8-insert-images```
+
 
 ---
 # Post-Migration Steps
