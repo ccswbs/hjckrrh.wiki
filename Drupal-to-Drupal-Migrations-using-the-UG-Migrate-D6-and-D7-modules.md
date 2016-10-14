@@ -305,6 +305,8 @@ Stub nodes occur when a child menu item is migrated and there is no parent avail
 
 ##Update URL Aliases
 
+There are two methods that you can choose from when updating URL aliases. If you just have a few, use the single node method. If there are a lot of nodes to work with, use the multiple nodes method.
+
 ###Single Node
 1. Edit the node
 2. Scroll down to bottom of the page
