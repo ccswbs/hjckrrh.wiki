@@ -305,7 +305,7 @@ Stub nodes occur when a child menu item is migrated and there is no parent avail
 
 ##Update URL Aliases
 
-There are two methods that you can choose from when updating URL aliases. If you just have a few, use the single node method. If there are a lot of nodes to work with, use the multiple nodes method. Both methods assume you have already gone into Admin / Configuration / URL Aliases and updated the URL alias patterns under the Patterns tab.
+There are two methods that you can choose from when updating URL aliases. If you just have a few, use the single node method. If there are a lot of nodes to work with, use the multiple nodes method. Both methods assume you have already gone into Admin / Configuration / URL Aliases and updated the URL alias patterns under the Patterns tab. See [Configuring URL Alias Patterns](#configure-url-alias-patterns) for a list of approved URL alias patterns.
 
 ###Single Node
 1. Edit the node
