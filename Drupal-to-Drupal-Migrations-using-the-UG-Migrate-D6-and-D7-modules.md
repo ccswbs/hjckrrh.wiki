@@ -327,6 +327,11 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 
 In other words, follow the steps of this [blog](http://www.stevepolitodesign.com/blog/bulk-update-redirects-after-changing-url-pattern-drupal) to create the view and THEN update the database so the checkbox for "Generate automatic URL alias" for each node is checked. Running the view then triggers the node to save the existing alias as a URL redirect, while updating the url alias to match your new pattern.
 
+###Confirming URL Aliases
+
+Find a sample of each URL alias and confirm that the URL alias was changed correctly.
+
+
 ##Switch All Content to Filtered HTML
 Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
 
