@@ -300,11 +300,13 @@ It's possible that the profile you see on the front-end is connected to the User
 If there are less than 50 or if the following steps appear way too complex for the situation, it may be quicker to just migrate this information manually. Discuss with the rest of the team to determine what the most appropriate method would be before proceeding.
 
 ##### Option B: The Tricky Solution
-If you have an extreme amount of profiles to migrate (or if you have to perform this migration multiple times), there is a way to trick the Migrate module into thinking it's migrating a node instead of a user. Again...discuss with the rest of the team before proceeding with this option because it is very complicated. Each legacy database is going to be different.
-
-An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that this process is not generic at this time and is meant to demonstrate what would be necessary in order to migrate profiles using this method.
+If you have an extreme amount of profiles to migrate (or if you have to perform this migration multiple times), there is a [way to trick the Migrate module into thinking it's migrating a node instead of a user](#). Again...discuss with the rest of the team before proceeding with this option because it is very complicated. Each legacy database is going to be different.
 
 [WORK IN PROGRESS AREA]
+
+### The Tricky Solution for Migrating Users as Nodes
+
+An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that this process is not generic at this time and is meant to demonstrate what would be necessary in order to migrate profiles using this method.
 
 1. Backup your legacy database
 2. Create a content type called "user_node" (or similar): ```insert into node_type values ('user_node','User Node','node_content','node','','',1,'Title',1,1,0,0,'user_node');```
