@@ -242,6 +242,7 @@ From this point you can move onto the next migration as though you were running 
 
 2. If you see a specific migration with issues, run ```drush mmsg [Name of Migration]``` to read the migration messages
 
+
 ### Common Errors
 
 ####The specified connection is not defined: legacy_d7
@@ -290,6 +291,54 @@ If a system-generated menu item is missing, all of its children are going to app
 4. If the title is Stub, update the title so that it matches what the title SHOULD have been, using the source site as a guide.
 5. Save the page
 6. You should be able to see the child (and possibly all its children) in the menu now
+
+#### Some information in People Profiles migration is not coming through
+
+It's possible that the profile you see on the front-end is connected to the User account instead of a node. In that case, the migrate module is not going to be able to migrate that information because it's connected to a user entity instead of a node entity. 
+
+##### Option A: The Simple Solution
+If there are less than 50 or if the following steps appear way too complex for the situation, it may be quicker to just migrate this information manually. Discuss with the rest of the team to determine what the most appropriate method would be before proceeding.
+
+##### Option B: The Tricky Solution
+If you have an extreme amount of profiles to migrate (or if you have to perform this migration multiple times), there is a way to trick the Migrate module into thinking it's migrating a node instead of a user. Again...discuss with the rest of the team before proceeding with this option because it is very complicated. Each legacy database is going to be different.
+
+An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that this process is not generic at this time and is meant to demonstrate what would be necessary in order to migrate profiles using this method.
+
+[WORK IN PROGRESS AREA]
+
+1. Backup your legacy database
+2. Create a content type called "user_node" (or similar): ```insert into node_type values ('user_node','User Node','node_content','node','','',1,'Title',1,1,0,0,'user_node');```
+3. Grab a list of usernames and UIDs: ```SELECT name, uid from users;``` You may need to make this query more specific if only SOME users have profiles and others don't. To do this, find a field that all your chosen users have. Then do: ```select name,uid from users join field_data_field_name where uid=entity_id and status=1 and bundle="user_node" and field_name_value in (select distinct field_name_value from field_data_field_name where bundle='user_node') order by uid;```
+4. Grab the highest nid and vid entries in the node table: ```SELECT max(nid) from node;``` then ```SELECT max(vid) from node;``` These numbers will let you determine what your next node IDs will be. Think of these values as $nid and $vid. Also retrieve a Unix timestamp from [Unix Time Stamp](http://www.unixtimestamp.com/)
+5. Use this user list and the nid, vid, and timestamp values to build a query for each row of format, starting with next available nid and vid: ```INSERT into node values ([nid], [vid], 'user_node', 'und', '[username]', [uid], 1, [timestamp], [timestamp], 0, 0, 0, 0, 0);``` Remember that you can't insert a new node that has the same nid or vid as an existing node, so you have to increment with each entry. 
+
+   ```
+   INSERT into node values (2052,4677, 'user_node','und','username1',7 ,1,1472137920,1472137920,0,0,0,0,0);
+   INSERT into node values (2053,4678, 'user_node','und','username2',12 ,1,1472137920,1472137920,0,0,0,0,0);
+   INSERT into node values (2054,4679, 'user_node','und','username3',13 ,1,1472137920,1472137920,0,0,0,0,0);
+   ```
+
+
+
+6. Grab a list of all of your field tables that relate to user (format will likely be field_data_field_name). You should know it relates to user because a number of entries in the table will have a bundle of "user". Keep this list handy as you will need to return to it.
+7. Update each table from your list so that items with bundle set to "user" now have bundle set to 'user_node'. Each query will look like ```UPDATE field_data_field_name SET bundle='user_node' where bundle='user';```
+
+8. Now update the same tables so that for EVERY table:
+   - each entity_id matches the $nid you just created
+   - each revision_id is the $vid for the node you just created
+
+This means if you have 5 tables to update, you will have 10 queries for EACH user_node. You will likely need to a script to generate (See ~/scripts/migrateUsersAsProfiles/4-update-entityids-script.sh for a similar script. You can plug in queries look like:
+      ```
+      UPDATE field_data_field_name SET revision_id=4677 where entity_id=7 and bundle='user_node';
+      UPDATE field_data_field_name SET entity_id=4677 where entity_id=7 and bundle='user_node';
+
+      ```
+
+9. Now update the same tables so that each entity_type becomes 'node' where it's set to 'user' and bundle='user_node'. Samples of this query look like: ```UPDATE field_data_field_name SET entity_type='node' where entity_type='user' and bundle='user_node';```
+
+
+
+You will also need to add entries for each image, so the user profile image becomes the node image. If there is no field available for image, it is possible to create one.
 
 ---
 # Post-Migration Steps
