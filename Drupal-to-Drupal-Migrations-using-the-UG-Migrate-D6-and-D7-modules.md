@@ -39,6 +39,8 @@ The following steps assume that you have already created an empty Drupal destina
 - **Profile:** ```people/[node:title]```
 - **Service:** ```services/[node:title]```
 
+**Troubleshooting note:** If the tokens are not working correctly, try turning Entity Tokens to allow for both hyphen and underscore tokens.
+
 ## Turn off Client Account Activation Emails
 This allows us to bulk migrate user accounts without notifying users every time we block or activate their accounts during migration. Once the migration is complete and you have handed the site back to the client, remember to turn this back on.
 1. Under Configuration, select Account Settings. Under Emails / Account activation
