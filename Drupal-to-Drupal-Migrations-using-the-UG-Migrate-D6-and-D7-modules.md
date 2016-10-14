@@ -393,6 +393,7 @@ By default, the AODA Drupal framework provides layouts that include a middle reg
 14. Set the Region for this block to "Secondary" and press Save blocks
 
 ### Set up the homepage
+Navigate to your source website and get a sense of what content is showing on the homepage. See if you can display the same content in a way that works well with the new theme. For example, if the client has a slideshow, news, events, and social media on their source site homepage, try and add a front page slideshow (display on front page only), news teaser list (n3), events teaser list (e3) and the Follow Us social media view pane (S3 or S4). Check on other sites and with teammates for layout suggestions.
 
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
