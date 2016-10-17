@@ -467,6 +467,16 @@ By default, the AODA Drupal framework provides layouts that include a middle reg
 ### Set up the homepage
 Navigate to your source website and get a sense of what content is showing on the homepage. See if you can display the same content in a way that works well with the new theme. For example, if the client has a slideshow, news, events, and social media on their source site homepage, try and add a front page slideshow (display on front page only), news teaser list (n3), events teaser list (e3) and the Follow Us social media view pane (S3 or S4). Check on other sites and with teammates for layout suggestions.
 
+### Review the migrated with the team
+
+Prior to handing over the site to the client, review the migrated site with the team. Use this as an opportunity to:
+
+1. request feedback on the homepage layout
+2. demo the URL aliases
+3. review any unique quirks on the site
+4. review any menu issues
+5. quality assurance
+
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
 2. Check Notify user when account is activated.
