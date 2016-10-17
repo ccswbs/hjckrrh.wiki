@@ -7,8 +7,8 @@ The following guide can assist you with migrating a Drupal 6 or Drupal 7 source 
 - **Destination Site** - this refers to the destination site for your migration. You are migrating TO this site.
 - **Legacy Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Source site.
 - **Source Site** - this refers to the source site for the migration. You are migrating FROM this site. Used interchangeably with Legacy site.
-- sites/... - Typically we are referring to the sites folder in the Drupal installation directory
-- profiles/... - Typically we are referring to the profiles folder in the Drupal installation directory 
+- **sites/... folder** - Typically we are referring to the sites folder in the Drupal installation directory
+- **profiles/... folder** - Typically we are referring to the profiles folder in the Drupal installation directory 
 
 #Table of Contents
 
