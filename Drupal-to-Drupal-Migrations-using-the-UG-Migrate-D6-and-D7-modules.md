@@ -46,7 +46,7 @@ The following steps assume that you have already created an empty Drupal destina
 ## Turn off Client Account Activation Emails
 This allows us to bulk migrate user accounts without notifying users every time we block or activate their accounts during migration. Once the migration is complete and you have handed the site back to the client, remember to turn this back on.
 1. Under Configuration, select Account Settings. Under Emails / Account activation
-2. Uncheck Notify user when account is activated.
+2. Ensure "Notify user when account is activated" is unchecked.
 
 ## Enable Modules
 1. Enable all feature content types that you are planning to migrate into (eg. Page, News, etc.).
@@ -380,7 +380,7 @@ There are two methods that you can choose from when updating URL aliases. If you
 1. Edit the node
 2. Scroll down to bottom of the page
 3. Select URL path settings
-4. Check "Generate automatic URL alias"
+4. Ensure "Generate automatic URL alias" is checked
 5. Click Save
 6. Once you have updated all your URL aliases, find a sample of each type of URL alias (eg. page, news, events, etc.) that you updated and confirm that the URL alias was changed correctly
 
@@ -481,4 +481,4 @@ Prior to handing over the site to the client, review the migrated site with the 
 
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
-2. Check Notify user when account is activated.
+2. Ensure "Notify user when account is activated" is checked.
