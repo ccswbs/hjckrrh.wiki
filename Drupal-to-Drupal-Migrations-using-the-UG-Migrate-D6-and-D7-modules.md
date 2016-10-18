@@ -413,7 +413,13 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 
 In other words, follow the steps of this [blog](http://www.stevepolitodesign.com/blog/bulk-update-redirects-after-changing-url-pattern-drupal) to create the view and THEN update the database so the checkbox for "Generate automatic URL alias" for each node is checked. Running the view then triggers the node to save the existing alias as a URL redirect, while updating the url alias to match your new pattern.
 
+## Update "private" files in Drupal
+In the Drupal file_managed table, when you see "private://" this means the permissions for the file are inherited from the associated node.
 
+1. Generate a list of actually private files.
+[WORK IN PROGRESS]
+
+----
 
 ##Switch All Content to Filtered HTML
 Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
@@ -480,7 +486,7 @@ By default, the AODA Drupal framework provides layouts that include a middle reg
 ### Set up the homepage
 Navigate to your source website and get a sense of what content is showing on the homepage. See if you can display the same content in a way that works well with the new theme. For example, if the client has a slideshow, news, events, and social media on their source site homepage, try and add a front page slideshow (display on front page only), news teaser list (n3), events teaser list (e3) and the Follow Us social media view pane (S3 or S4). Check on other sites and with teammates for layout suggestions.
 
-### Review the migrated with the team
+### Review the migrated site with the team
 
 Prior to handing over the site to the client, review the migrated site with the team. Use this as an opportunity to:
 
