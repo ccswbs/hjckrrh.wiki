@@ -387,6 +387,7 @@ There are two methods that you can choose from when updating URL aliases. If you
 ###Multiple Nodes
 This is specifically for bulk updating a ton of nodes where "Generate automatic URL alias" is not checked and each node has an existing URL alias that you need to preserve as a redirect. It's probably a good idea to ensure there is a backup of your database before you take the following steps.
 
+####Create your View to bulk update your node aliases
 1. Navigate to your site
 2. Add [Pathauto patterns](#configure-url-alias-patterns) to Configuration / URL Aliases
 3. Enable Views Bulk Operations under Modules
@@ -396,13 +397,19 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 7. You should now be seeing the "Configure field" window. Under “Selected Bulk Operations” ensure “Update node alias” is checked. Select "Apply (all displays)"
 8. You should now be looking at the View configuration page again. Under Filter Criteria, remove "Content: Published (Yes)" -- to do this, select the words "Content: Published (Yes)" and select "Remove" in the modal window.
 9. Save the view.
-10. If you want to update ALL node URL aliases, run the following command in your mysql database (destination site): ```update pathauto_state set pathauto=1 where entity_type="node";```
+
+####Update the Pathauto setting for all nodes that you wish to update
+1. Go to the database for the site you are updating (ie. ```mysql name_of_database```)
+2. If you want to update ALL node URL aliases, run the following command in your mysql database (destination site): ```update pathauto_state set pathauto=1 where entity_type="node";```
    - **Note:** If you want to update only specific node URL aliases, run ```UPDATE pathauto_state set pathauto=1 where entity_id in (COMMA-SEPARATED LIST OF NODE IDS);```
-11. Go the view page you just created to run the bulk operation.
-12. Run the operation.
-13. Clear cache just in case.
-14. Once you have updated all your URL aliases, find a sample of each type of URL alias (eg. page, news, events, etc.) and confirm that the URL alias was changed correctly
-15. If on a client site, remember to disable UG Developer (under Structure/Features) after your work is complete.
+3. Exit mysql (```exit```) and clear the Drupal cache just in case (```drush cc all```).
+
+####Update all the node aliases
+1. Navigate to the view you just created and select "view Page"
+2. Under Operations, select "Update node alias"
+3. Ensure "select all items on all pages" is checked and then press "Execute". Press "Confirm" on the next page.
+4. Once you have updated all your URL aliases, find a sample of each type of URL alias (eg. page, news, events, etc.) and confirm that the URL alias was changed correctly
+5. If on a client site, remember to disable UG Developer (under Structure/Features) after your work is complete.
 
 In other words, follow the steps of this [blog](http://www.stevepolitodesign.com/blog/bulk-update-redirects-after-changing-url-pattern-drupal) to create the view and THEN update the database so the checkbox for "Generate automatic URL alias" for each node is checked. Running the view then triggers the node to save the existing alias as a URL redirect, while updating the url alias to match your new pattern.
 
