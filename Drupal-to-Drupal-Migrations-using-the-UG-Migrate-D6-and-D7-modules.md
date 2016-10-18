@@ -414,10 +414,17 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 In other words, follow the steps of this [blog](http://www.stevepolitodesign.com/blog/bulk-update-redirects-after-changing-url-pattern-drupal) to create the view and THEN update the database so the checkbox for "Generate automatic URL alias" for each node is checked. Running the view then triggers the node to save the existing alias as a URL redirect, while updating the url alias to match your new pattern.
 
 ## Update "private" files in Drupal
-In the Drupal file_managed table, when you see "private://" this means the permissions for the file are inherited from the associated node.
+In the Drupal file_managed table, when you see "private://" this means the permissions for the file are inherited from the associated node. Whether the file is actually private or not is determined
 
-1. Generate a list of actually private files.
-[WORK IN PROGRESS]
+###Generate a list of all files which have restricted node access
+1. Go to your legacy database ```mysql legacy_database_name```
+2. ```select nid from node_access where realm="other" and grant_view=0;```
+3. If there are any results from this query, share this list of node IDs with the project manager. The project manager and client will need to put together a plan for what to do with these nodes which had limited viewing access on the legacy site.
+
+###Change private files to public files
+1. Update private:// to public:// in the database
+
+[work in progress]
 
 ----
 
