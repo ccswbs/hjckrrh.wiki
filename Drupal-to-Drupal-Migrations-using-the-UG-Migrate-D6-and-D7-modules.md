@@ -421,13 +421,13 @@ In the Drupal file_managed table, when you see "private://" this means the permi
 2. ```select nid from node_access where realm="other" and grant_view=0;```
 3. If there are any results from this query, share this list of node IDs with the project manager. The project manager and client will need to put together a plan for what to do with these nodes which had limited viewing access on the legacy site.
 
------------- [work in progress]
-
 ###Change private files to public files
 1. Navigate to your destination database ```mysql destination_database```
 2. Update private:// to public:// in the database: ```UPDATE file_managed SET uri=REPLACE(uri,'private://','public://');```
 3. Exit mysql ```exit```
-4. Move the private files into the public folder: ```mv /var/www/html/aoda.web.uoguelph.ca/aoda/uoguelph.ca.SITE/files/private/* /var/www/html/aoda.web.uoguelph.ca/aoda/uoguelph.ca.SITE/files/public```
+4. Move the private files into the public folder: ```mv /var/www/html/aoda.web.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/private/* /var/www/html/aoda.web.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/public```
+5. In your Drupal site, ensure the Scanner (Find and Replace Scanner) module is enabled.
+6. 
 
 ------------ [work in progress]
 
