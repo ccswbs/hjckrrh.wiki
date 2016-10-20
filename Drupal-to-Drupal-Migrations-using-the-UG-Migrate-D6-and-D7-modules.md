@@ -359,6 +359,8 @@ Retrieve id from ```select max(id) from field_config_instance;``` and add 1; ret
 
 11. Retrieve the user profile images: ```select concat(nid,',',vid,',',picture,',', i.width,',',i.height) from users join node as n join image_dimensions as i where picture!=0 and n.type="user_node" and n.title=name and fid=picture;``` Paste this result into your copy of the 8-insert-images-script (copied form  ~/scripts/migrateUsersAsProfiles). Ensure there is a new line after the last entry. Run ```./8-insert-images-script > 8-insert-images```. Check to make sure the right queries are in your generated 8-insert-images file. Then run ```mysql [name of database] < 8-insert-images```
 
+#### Tricky Method for Migrating fields which have no table in the legacy database
+[To be inserted -- essentially you have to create the table using the field_data_FIELDNAME format and create an instance of the field in the field_config_instance table, probably the other field_config table as well. Basically mimic how the other fields in the database look. Then insert the data for your new field into its table.]
 
 ---
 # Post-Migration Steps
