@@ -243,7 +243,7 @@ From this point you can move onto the next migration as though you were running 
 1. Run ```drush ms``` and check to see if any migrations did not come over fully. In some cases, this is normal (eg. Users will always be one less because it never migrates User 1) however in most cases, the number imported should match the total.
 
 2. If you see a specific migration with issues, run ```drush mmsg [Name of Migration]``` to read the migration messages
-3. Check to ensure the content type is enabled under Structure / Features / UG
+3. Ensure the content type you are migrating into is enabled under Structure / Features / UG
 
 
 ### Common Errors
