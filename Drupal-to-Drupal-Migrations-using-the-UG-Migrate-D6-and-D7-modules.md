@@ -244,6 +244,7 @@ From this point you can move onto the next migration as though you were running 
 
 2. If you see a specific migration with issues, run ```drush mmsg [Name of Migration]``` to read the migration messages
 3. Ensure the content type you are migrating into is enabled under Structure / Features / UG
+4. Check if you need to add the --update option to your migrate import
 
 
 ### Common Errors
