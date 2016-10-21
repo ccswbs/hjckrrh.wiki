@@ -244,7 +244,7 @@ In each case, you may need to update the query if there are new content types. T
 
 **Query to select all migrated nodes:** ```select destid1 from migrate_map_ugnews7 union select destid1 from migrate_map_ugpage7 union select destid1 from migrate_map_ugcourseoutline7 union select destid1 from migrate_map_ugprofile7 union select destid1 from migrate_map_ugevent7 union select destid1 from migrate_map_ugfeatureditem7 union select destid1 from migrate_map_ugbanner7 union select destid1 from migrate_map_ugbook7;```
 
-**Query to find all url_aliases:** ```select * from (select replace(source,'node/','') as replacedSource,alias, pid from url_alias) as tempAlias where tempAlias.replacedSource in (select destid1 from migrate_map_ugnews7 union select destid1 from migrate_map_ugpage7 union select destid1 from migrate_map_ugcourseoutline7 union select destid1 from migrate_map_ugprofile7 union select destid1 from migrate_map_ugevent7 union select destid1 from migrate_map_ugfeatureditem7 union select destid1 from migrate_map_ugbanner7 union select destid1 from migrate_map_ugbook7);```
+**Query to find url_aliases for a particular set of Node IDs:** ```select * from (select replace(source,'node/','') as replacedSource,alias, pid from url_alias) as tempAlias where tempAlias.replacedSource in (INSERT COMMA-SEPARATED LIST OF NODE-IDs or a query returning node ids HERE);```
 
 ### Debug Tips
 
