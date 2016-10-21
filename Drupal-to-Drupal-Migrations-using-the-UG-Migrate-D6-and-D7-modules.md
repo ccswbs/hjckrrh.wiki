@@ -238,6 +238,14 @@ From this point you can move onto the next migration as though you were running 
 - **migrate-stop (mst)**	Stop an active migration operation
 - **migrate-wipe (mw)**	Delete all nodes from specified content types
 
+### Useful SQL Queries
+
+In each case, you may need to update the query if there are new content types. The following assume that there are only page, news, events, course outlines, profiles, featured items, and banners in the migration, but that is not always the case.
+
+**Query to select all migrated nodes:** ```select destid1 from migrate_map_ugnews7 union select destid1 from migrate_map_ugpage7 union select destid1 from migrate_map_ugcourseoutline7 union select destid1 from migrate_map_ugprofile7 union select destid1 from migrate_map_ugevent7 union select destid1 from migrate_map_ugfeatureditem7 union select destid1 from migrate_map_ugbanner7 union select destid1 from migrate_map_ugbook7;```
+
+**Query to find all url_aliases:** ```select * from (select replace(source,'node/','') as replacedSource,alias, pid from url_alias) as tempAlias where tempAlias.replacedSource in (select destid1 from migrate_map_ugnews7 union select destid1 from migrate_map_ugpage7 union select destid1 from migrate_map_ugcourseoutline7 union select destid1 from migrate_map_ugprofile7 union select destid1 from migrate_map_ugevent7 union select destid1 from migrate_map_ugfeatureditem7 union select destid1 from migrate_map_ugbanner7 union select destid1 from migrate_map_ugbook7);```
+
 ### Debug Tips
 
 1. Run ```drush ms``` and check to see if any migrations did not come over fully. In some cases, this is normal (eg. Users will always be one less because it never migrates User 1) however in most cases, the number imported should match the total.
