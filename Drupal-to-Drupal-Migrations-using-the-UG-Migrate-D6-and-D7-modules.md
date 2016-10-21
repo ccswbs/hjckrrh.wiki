@@ -388,7 +388,11 @@ There are two methods that you can choose from when updating URL aliases. If you
 6. Once you have updated all your URL aliases, find a sample of each type of URL alias (eg. page, news, events, etc.) that you updated and confirm that the URL alias was changed correctly
 
 ###Multiple Nodes
-This is specifically for bulk updating a ton of nodes where "Generate automatic URL alias" is not checked and each node has an existing URL alias that you need to preserve as a redirect. It's probably a good idea to ensure there is a backup of your database before you take the following steps.
+This is specifically for bulk updating a ton of nodes where "Generate automatic URL alias" is not checked and each node has an existing URL alias that you need to preserve as a redirect.
+
+####Make a backup of the site
+1. ```cd /var/tmp```
+2. ```mysqldump [name-of-your-site-database] > BACKUP-FILENAME.sql```
 
 ####Create your View to bulk update your node aliases
 1. Navigate to your site
