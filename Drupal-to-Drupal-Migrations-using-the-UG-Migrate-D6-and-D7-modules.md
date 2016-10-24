@@ -319,6 +319,10 @@ If a system-generated menu item is missing, all of its children are going to app
 5. Save the page
 6. You should be able to see the child (and possibly all its children) in the menu now
 
+#### UGBookMenuLinks7 class is ignoring a huge number of items
+
+This occurs when you run the UGBookMenuLinks7 migration, and it shows something like ```Processed 1262 (0 created, 419 updated, 0 failed, 843 ignored)```. This is because (for some reason) UGBookMenuLinks7 shows the total number of menu items, not the total number of book-related menu items. Just confirm that the number of updated items matches the number of items brought over in UGBook7. For example if 419 items were updated in UGBookMenuLinks7, I would want to see ```Processed 419``` in the UGBook7 migration. If that is the case, you can consider this a non-issue.
+
 #### Some information in People Profiles migration is not coming through
 
 It's possible that the profile you see on the front-end is connected to the User account instead of a node. In that case, the migrate module is not going to be able to migrate that information because it's connected to a user entity instead of a node entity. 
