@@ -197,6 +197,21 @@ Before starting this step, ensure there is a migration spreadsheet under [Migrat
 
 >WORK IN PROGRESS
 
+##Migrating Book
+
+You will likely need to add the following code to your migrate settings file if you plan on migrating book.
+
+```
+  $book_arguments = array(
+    'source_book_node_type' => 'book',
+    'source_book_term_category' => '',
+    'source_book_term_keyword' => '',
+    'source_book_title' => 'title',
+    'source_book_body' => 'body',
+  );
+
+```
+
 ---
 #Running a Migration
 
