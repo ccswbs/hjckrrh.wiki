@@ -155,13 +155,19 @@ Avoid using ```<center>``` to center images on the page. Instead, use the "cente
 ```
 
 ####Floating Images Left
-Use the "pull-left" or "pull-right" classes to float images left or right. You can put a "clearfix" class on the parent element to clear the float.
-
+Use the "pull-left" or "pull-right" classes to float images left or right.
 ```
-<div class="clearfix"><img src="..." class="img-responsive pull-left" alt="Descriptive alt text" /></div>
+<img src="..." class="img-responsive pull-left" alt="Descriptive alt text" />
 ```
 
 ####Floating Images Right
+
+```
+<img src="..." class="img-responsive pull-right" alt="Descriptive alt text" />
+```
+
+####Clearing Floated Images
+To clear a float, you can put a "clearfix" class on the parent element.
 
 ```
 <div class="clearfix"><img src="..." class="img-responsive pull-right" alt="Descriptive alt text" /></div>
