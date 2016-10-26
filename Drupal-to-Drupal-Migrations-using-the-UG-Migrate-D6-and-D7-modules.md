@@ -469,9 +469,9 @@ In the Drupal file_managed table, when you see "private://" this means the permi
 6. In your Drupal site, ensure the Scanner (Find and Replace Scanner) module is enabled.
 7. Navigate to Find Content / Search and Replace Scanner / Search
 8. Ensure "Published nodes only" is not checked. Ensure "Use regular expressions in search" is not checked. Leave other checkboxes in their default state.
-9. Search for "/system/files/".
+9. Search for: ```/system/files/```
 10. Check your results to make sure you're targeting the right results.
-10. In the Replace field, enter '/sites/uoguelph.ca.SITE/files/public/'
+10. In the Replace field, enter ```/sites/uoguelph.ca.SITE/files/public/```
 11. Always check your results to make sure you have not made a mistake.
 
 ----
