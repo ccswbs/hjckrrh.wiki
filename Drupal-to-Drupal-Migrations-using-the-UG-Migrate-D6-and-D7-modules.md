@@ -461,14 +461,18 @@ In the Drupal file_managed table, when you see "private://" this means the permi
 3. If there are any results from this query, share this list of node IDs with the project manager. The project manager and client will need to put together a plan for what to do with these nodes which had limited viewing access on the legacy site.
 
 ###Change private files to public files
-1. Navigate to your destination database ```mysql destination_database```
-2. Update private:// to public:// in the database: ```UPDATE file_managed SET uri=REPLACE(uri,'private://','public://');```
-3. Exit mysql ```exit```
-4. Move the private files into the public folder: ```mv /var/www/html/aoda.web.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/private/* /var/www/html/aoda.web.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/public```
-5. In your Drupal site, ensure the Scanner (Find and Replace Scanner) module is enabled.
-6. 
-
------------- [work in progress]
+1. Back up your destination database ```mysqldump destination_database > SITENAME-backup.sql```
+2. Navigate to your destination database ```mysql destination_database```
+3. Update private:// to public:// in the database: ```UPDATE file_managed SET uri=REPLACE(uri,'private://','public://');```
+4. Exit mysql ```exit```
+5. Move the private files into the public folder: ```mv /var/www/html/aoda.web.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/private/* /var/www/html/aoda.web.uoguelph.ca/aoda/sites/uoguelph.ca.SITE/files/public```
+6. In your Drupal site, ensure the Scanner (Find and Replace Scanner) module is enabled.
+7. Navigate to Find Content / Search and Replace Scanner / Search
+8. Ensure "Published nodes only" is not checked. Ensure "Use regular expressions in search" is not checked. Leave other checkboxes in their default state.
+9. Search for "/system/files/".
+10. Check your results to make sure you're targeting the right results.
+10. In the Replace field, enter '/sites/uoguelph.ca.SITE/files/public/'
+11. Always check your results to make sure you have not made a mistake.
 
 ----
 
