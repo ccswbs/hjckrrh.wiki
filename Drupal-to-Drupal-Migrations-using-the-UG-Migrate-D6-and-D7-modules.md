@@ -426,7 +426,27 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 1. ```cd /var/tmp```
 2. ```mysqldump [name-of-your-site-database] > BACKUP-FILENAME.sql```
 
-####Create your View to bulk update your node aliases
+####Update the Pathauto setting for all nodes that you wish to update
+1. Go to the database for the site you are updating (ie. ```mysql name_of_database```)
+2. If you want to update ALL node URL aliases, run the following command in your mysql database (destination site): ```update pathauto_state set pathauto=1 where entity_type="node";```
+   - **Note:** If you want to update only specific node URL aliases, run ```UPDATE pathauto_state set pathauto=1 where entity_id in (COMMA-SEPARATED LIST OF NODE IDS);```
+3. Exit mysql (```exit```) and clear the Drupal cache just in case (```drush cc all```).
+4. Proceed with either Method 1 or Method 2 depending on your situation.
+
+####Method 1: Update Node Aliases using the Find Content listing page
+Use this method if there are only a few hundred or so nodes to update (eg. if you go to the Find Content listing page, and there are only 2 or 3 pages of nodes to update, this method is fine).
+
+1. Navigate to the Find Content page of your site
+2. If you need to filter by a particular content type, under "Show Only Items where:", select the content type from the Type dropdown and press Filter.
+3. Select all rows by activating the top-most checkbox beside Title. Once checked, all row items on the page should also become checked.
+4. Under Update Options, select "Update URL Alias" and press "Update"
+5. Scroll to the bottom of the page and select the next available page of your results (eg. if you are on page 1, select page 2)
+6. Repeat steps 3 through 5 until all your results have had their URL aliases updated.
+7. Choose a few items from each content type you are updating, and check to make sure the URL aliases have been updated.
+
+####Method 2: Create a View to bulk update a TON of node aliases
+Use this method if there are thousands of nodes to update (eg. if you go to the Find Content listing page, and there are more than 9 pages of nodes to update, you might want to go this route instead).
+
 1. Navigate to your site
 2. Add [Pathauto patterns](#configure-url-alias-patterns) to Configuration / URL Aliases
 3. Enable Views Bulk Operations under Modules
@@ -436,12 +456,6 @@ This is specifically for bulk updating a ton of nodes where "Generate automatic 
 7. You should now be seeing the "Configure field" window. Under “Selected Bulk Operations” ensure “Update node alias” is checked. Select "Apply (all displays)"
 8. You should now be looking at the View configuration page again. Under Filter Criteria, remove "Content: Published (Yes)" -- to do this, select the words "Content: Published (Yes)" and select "Remove" in the modal window.
 9. Save the view.
-
-####Update the Pathauto setting for all nodes that you wish to update
-1. Go to the database for the site you are updating (ie. ```mysql name_of_database```)
-2. If you want to update ALL node URL aliases, run the following command in your mysql database (destination site): ```update pathauto_state set pathauto=1 where entity_type="node";```
-   - **Note:** If you want to update only specific node URL aliases, run ```UPDATE pathauto_state set pathauto=1 where entity_id in (COMMA-SEPARATED LIST OF NODE IDS);```
-3. Exit mysql (```exit```) and clear the Drupal cache just in case (```drush cc all```).
 
 ####Update all the node aliases
 1. Navigate to the view you just created and select "view Page"
