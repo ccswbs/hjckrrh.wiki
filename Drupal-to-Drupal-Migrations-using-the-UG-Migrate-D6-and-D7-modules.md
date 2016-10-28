@@ -568,3 +568,7 @@ Prior to handing over the site to the client, review the migrated site with the 
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
 2. Ensure "Notify user when account is activated" is checked.
+
+## Remove Any Unnecessary Views Bulk Operations views
+1. Go to /admin/structure/views
+2. Delete any views that you created during migration to bulk update content
