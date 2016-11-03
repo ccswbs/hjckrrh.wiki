@@ -502,6 +502,22 @@ Note: The force (--f) is so we can skip the lines for features that are not turn
 ##Ensure Twitter API keys are set up
 This may have been taken care of by your site install script. If not, see https://trello.com/c/CA0bmkur/13-twitter-setup to set up Twitter.
 
+## Configure Pathologic for Sites which were previously Drupal
+1. Login to the legacy site
+2. Navigate to /admin/config/content/formats/
+3. Select the format being used most frequently by the legacy site (eg. Filtered HTML)
+4. Scroll to the bottom and look for "Correct URLs with Pathologic"
+5. If there is a list of URLs in the related text box, copy this list
+6. Make note of the Processed URL format
+7. Login to the destination site
+8. Navigate to /admin/config/content/formats/filtered_html
+9. Scroll to the bottom
+10. Ensure Correct URLs with Pathologic is checked
+11. Paste in the list of URLs from the legacy site
+12. Ensure the same radio button is checked (eg. Protocol relative URL)
+13. Press Save configuration
+
+
 ## Copy files not associated with migration
 The migration module will only copy over files that the source database is aware of (ie. files which have an entry in the files_managed table). For the rest of the files, perform an rsync so the files directory is up-to-date. Note that if your source site does not have a public folder inside files, you may have to rsync your source files from files into files/public.
 
