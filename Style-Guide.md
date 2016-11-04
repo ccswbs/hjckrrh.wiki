@@ -17,11 +17,11 @@ The following code snippets demonstrate the style classes you would use to style
 ### When to use a button vs a link
 If clicking the button causes the user to go to a different page, use a link. 
 ```HTML
-&lt;a href="#" class="btn btn-default&gt;Link styled as a button&lt;/a&gt;
+<a href="#" class="btn btn-default>Link styled as a button</a>
 ```
 If clicking the button triggers a change on the page (but does not go to a different page), use a button.
 ```HTML
-&lt;button class="btn btn-default&gt;Button that causes a change on the current page&lt;/button&gt;
+<button class="btn btn-default>Button that causes a change on the current page</button>
 ```
 
 ### Colours
