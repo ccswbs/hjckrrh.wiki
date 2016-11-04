@@ -156,20 +156,20 @@ Avoid using ```<center>``` to center images on the page. Instead, use the "cente
 
 ####Floating Images Left
 Use the "pull-left" or "pull-right" classes to float images left or right.
-```
+```HTML
 <img src="..." class="img-responsive pull-left" alt="Descriptive alt text" />
 ```
 
 ####Floating Images Right
 
-```
+```HTML
 <img src="..." class="img-responsive pull-right" alt="Descriptive alt text" />
 ```
 
 ####Clearing Floated Images
 To clear a float, you can put a "clearfix" class on the parent element.
 
-```
+```HTML
 <div class="clearfix"><img src="..." class="img-responsive pull-right" alt="Descriptive alt text" /></div>
 ```
 
@@ -179,7 +179,7 @@ To clear a float, you can put a "clearfix" class on the parent element.
 #### 2 Column Responsive Image Grid
 Use the following code to create one row of a 2 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
 
-```
+```HTML
 <div class="row">
    <div class="col-md-6 col-lg-6 col-xs-12 col-sm-6">
       <figure class="thumbnail">
@@ -196,12 +196,12 @@ Use the following code to create one row of a 2 column grid. Repeat for as many 
    </div>
 </div>
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/imageGrid.jpg)
 
 #### 3 Column Responsive Image Grid
 Use the following code to create one row of a 3 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
 
-```
+```HTML
 <div class="row">
    <div class="col-md-4 col-lg-4 col-xs-12 col-sm-4">
       <figure class="thumbnail">
@@ -230,7 +230,7 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
 #Slideshows
 Use the following code to create an inline paginated slideshow.
 
-```
+```HTML
 <div class="carousel slide" data-interval="false" data-keyboard="true" data-wrap="false" id="carousel-name">
 
 	<div class="carousel-table">
@@ -269,7 +269,7 @@ Use the following code to create an inline paginated slideshow.
 ##Two Columns
 This code snippet demonstrates the method you would use to create two columns.
 
-```
+```HTML
 <div class="row">
 	<div class="col-sm-4">
 		<ul>
@@ -293,7 +293,7 @@ This code snippet demonstrates the method you would use to create two columns.
 ## Listing Text Content with a Left-Aligned Image
 This code snippet demonstrates the method you would use to create a listing of content with a left-aligned image with text.
 
-```
+```HTML
  <div class="media-listing-page">
   <article class="row media">
     <div class="col-md-4">
