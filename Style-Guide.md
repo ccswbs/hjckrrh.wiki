@@ -225,7 +225,7 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
    </div>
 </div>
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/imageGrid3.jpg)
 
 #Slideshows
 Use the following code to create an inline paginated slideshow.
@@ -262,7 +262,7 @@ Use the following code to create an inline paginated slideshow.
 	</div>
 </div>
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/slideshow.jpg)
 
 #Templates
 
