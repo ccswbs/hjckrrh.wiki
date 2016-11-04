@@ -67,7 +67,7 @@ This allows us to bulk migrate user accounts without notifying users every time 
 
 1. Open the settings.php file in your destination site folder
 2. Find the $databases array containing your site's database credentials (eg. name, username, password, host, etc.). It should look like the following:
-   ```
+   ```php
 $databases = array (
   'default' =>
   array (
