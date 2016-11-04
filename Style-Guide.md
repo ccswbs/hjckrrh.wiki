@@ -307,7 +307,7 @@ This code snippet demonstrates the method you would use to create a listing of c
   
       <div class="media-summary">
         <p>paragraph text</p>
-       < /div>
+       </div>
      </div>
   </article>
  </div>
