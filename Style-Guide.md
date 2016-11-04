@@ -29,7 +29,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Default / White
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/whiteButton.jpg)
 
-```
+```HTML
 <!-- Standard button style -->
 <button type="button" class="btn btn-default">Default</button>
 <a href="#" class="btn btn-default">Default</a>
@@ -38,7 +38,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Primary / Blue
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/primaryBlueButton.jpg)
 
-```
+```HTML
 <!-- Identifies the primary action in a set of buttons -->
 <button type="button" class="btn btn-primary">Primary</button>
 <a href="#" class="btn btn-primary">Primary</a>
@@ -46,7 +46,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Success / Green
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/successGreenButton.jpg)
 
-```
+```HTML
 <!-- Indicates a successful or positive action -->
 <button type="button" class="btn btn-success">Success</button>
 <a href="#" class="btn btn-success">Success</a>
@@ -55,7 +55,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Info / Grey
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/infoGreyButton.jpg)
 
-```
+```HTML
 <!-- Contextual button for informational alert messages -->
 <button type="button" class="btn btn-info">Info</button>
 <a href="#" class="btn btn-info">Info</a>
@@ -64,7 +64,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Warning / Orange
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/warningOrangeButton.jpg)
 
-```
+```HTML
 <!-- Indicates caution should be taken with this action -->
 <button type="button" class="btn btn-warning">Warning</button>
 <a href="#" class="btn btn-warning">Warning</a>
@@ -73,7 +73,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Danger / Red
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/dangerRedButton.jpg)
 
-```
+```HTML
 <!-- Indicates a dangerous or potentially negative action -->
 <button type="button" class="btn btn-danger">Danger</button>
 <a href="#" class="btn btn-danger">Danger</a>
@@ -84,7 +84,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Large
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/largeButton.jpg)
 
-```
+```HTML
 <!-- Large button: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-lg">Large</button>
 <a href="#" class="btn btn-default btn-lg">Large</a>
@@ -93,7 +93,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Small
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/smallButton.jpg)
 
-```
+```HTML
 <!-- Smallbutton: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-sm">Small</button>
 <a href="#" class="btn btn-default btn-sm">Small</a>
@@ -102,7 +102,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 #### Full Width
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/fullWidthButton.jpg)
 
-```
+```HTML
 <!-- Smallbutton: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-block">Full-width button</button>
 <a href="#" class="btn btn-default btn-block">Full-width button</a>
@@ -111,7 +111,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ## Expanding and Collapsing Buttons
 The following code snippets demonstrates a button toggle that will show or hide the section of text below it. Replace 'uniqueNameForControl' with a unique name for the code snippet. Every time you use this snippet on a page, you will need to provide a different 'uniqueNameForControl' for that particular code snippet (eg. uniqueName1, uniqueName2, uniqueName3, etc.)
 
-```
+```HTML
 <h2><button aria-controls="uniqueNameForControl" aria-expanded="false" class="btn btn-primary" data-target="#uniqueNameForControl" data-toggle="collapse" type="button">More Info about Expandable Section</button></h2>
 <div aria-expanded="false" class="collapse" id="uniqueNameForControl" role="region">
    <p>Content that will be shown or hidden using the button</p>
@@ -128,19 +128,19 @@ The following code snippets demonstrates a button toggle that will show or hide 
 ### Shapes
 #### Rounded Images
 This demonstrates an image with rounded corners using the img-rounded class.
-```
+```HTML
 <img src="/link/to/image" class="img-responsive img-rounded" />
 ```
 >IMAGEINSERT HERE
 
 This demonstrates an image with rounded square corners and a border using the img-thumbnail class.
-```
+```HTML
 <img src="/link/to/image" class="img-responsive img-thumbnail" />
 ```
 >IMAGEINSERT HERE
 
 This demonstrates a circular image using the img-circle class.
-```
+```HTML
 <img src="/link/to/image" class="img-responsive img-circle" />
 ```
 >IMAGEINSERT HERE
@@ -150,7 +150,7 @@ This demonstrates a circular image using the img-circle class.
 ####Centering Images
 Avoid using ```<center>``` to center images on the page. Instead, use the "center-block" class.
 
-```
+```HTML
 <img src="..." class="img-responsive center-block" alt="Descriptive alt text" />
 ```
 
