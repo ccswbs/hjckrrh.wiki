@@ -27,7 +27,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ### Colours
 
 #### Default / White
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/whiteButton.jpg)
 
 ```
 <!-- Standard button style -->
@@ -36,7 +36,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 #### Primary / Blue
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/primaryBlueButton.jpg)
 
 ```
 <!-- Identifies the primary action in a set of buttons -->
@@ -44,7 +44,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-primary">Primary</a>
 ```
 #### Success / Green
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/successGreenButton.jpg)
 
 ```
 <!-- Indicates a successful or positive action -->
@@ -53,7 +53,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 #### Info / Grey
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/infoGreyButton.jpg)
 
 ```
 <!-- Contextual button for informational alert messages -->
@@ -62,7 +62,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 #### Warning / Orange
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/warningOrangeButton.jpg)
 
 ```
 <!-- Indicates caution should be taken with this action -->
@@ -71,7 +71,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 #### Danger / Red
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/dangerRedButton.jpg)
 
 ```
 <!-- Indicates a dangerous or potentially negative action -->
@@ -82,7 +82,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ### Sizes
 
 #### Large
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/largeButton.jpg)
 
 ```
 <!-- Large button: This can be done with any of the aforementioned colours  -->
@@ -91,7 +91,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 #### Small
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/smallButton.jpg)
 
 ```
 <!-- Smallbutton: This can be done with any of the aforementioned colours  -->
@@ -100,7 +100,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ```
 
 #### Full Width
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/fullWidthButton.jpg)
 
 ```
 <!-- Smallbutton: This can be done with any of the aforementioned colours  -->
