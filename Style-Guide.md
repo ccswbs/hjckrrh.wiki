@@ -288,7 +288,7 @@ This code snippet demonstrates the method you would use to create two columns.
 	</div>
 </div>
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/twoColumn.jpg)
 
 ## Listing Text Content with a Left-Aligned Image
 This code snippet demonstrates the method you would use to create a listing of content with a left-aligned image with text.
@@ -318,4 +318,4 @@ This code snippet demonstrates the method you would use to create a listing of c
 - Only need a single "media-listing-page" tag around all article tags
 - You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
 
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/leftAllignedImage.jpg)
