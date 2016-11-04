@@ -103,7 +103,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/fullWidthButton.jpg)
 
 ```HTML
-<!-- Smallbutton: This can be done with any of the aforementioned colours  -->
+<!-- Full Width Button: This can be done with any of the aforementioned colours  -->
 <button type="button" class="btn btn-default btn-block">Full-width button</button>
 <a href="#" class="btn btn-default btn-block">Full-width button</a>
 ```
@@ -131,19 +131,19 @@ This demonstrates an image with rounded corners using the img-rounded class.
 ```HTML
 <img src="/link/to/image" class="img-responsive img-rounded" />
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/roundedImage.jpg)
 
 This demonstrates an image with rounded square corners and a border using the img-thumbnail class.
 ```HTML
 <img src="/link/to/image" class="img-responsive img-thumbnail" />
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/thumbnailImage.jpg)
 
 This demonstrates a circular image using the img-circle class.
 ```HTML
 <img src="/link/to/image" class="img-responsive img-circle" />
 ```
->IMAGEINSERT HERE
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/circleImage.jpg)
 
 ### Aligning Images
 
