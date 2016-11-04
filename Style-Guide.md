@@ -10,7 +10,7 @@ The following guide can assist you with structuring and styling content on a pag
 4. [Templates](#templates)
 
 # Buttons
-![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/buttons.jpgstyle=centerme)
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/buttons.jpg)
 
 The following code snippets demonstrate the style classes you would use to style a button or a link so that it looks like a button. You can control the colour and size of each button.
 
@@ -27,7 +27,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 ### Colours
 
 #### Default / White
-->![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/whiteButton.jpg)<-
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/whiteButton.jpg)
 
 ```HTML
 <!-- Standard button style -->
