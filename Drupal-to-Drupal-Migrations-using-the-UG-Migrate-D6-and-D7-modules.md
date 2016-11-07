@@ -503,20 +503,14 @@ Note: The force (--f) is so we can skip the lines for features that are not turn
 ##Ensure Twitter API keys are set up
 This may have been taken care of by your site install script. If not, see https://trello.com/c/CA0bmkur/13-twitter-setup to set up Twitter.
 
-## Configure Pathologic for Sites which were previously Drupal
+## Fix URLs for Sites which were previously using Pathologic
 1. Login to the legacy site
 2. Navigate to /admin/config/content/formats/
 3. Select the format being used most frequently by the legacy site (eg. Filtered HTML)
 4. Scroll to the bottom and look for "Correct URLs with Pathologic"
 5. If there is a list of URLs in the related text box, copy this list
-6. Make note of the Processed URL format
-7. Login to the destination site
-8. Navigate to /admin/config/content/formats/filtered_html
-9. Scroll to the bottom
-10. Ensure Correct URLs with Pathologic is checked
-11. Paste in the list of URLs from the legacy site
-12. Ensure the same radio button is checked (eg. Protocol relative URL)
-13. Press Save configuration
+6. On your migrated site, using the Find and Replace Scanner module, search for each of the URLs that had been previously corrected by Pathologic
+7. Fix each URL instance (eg. if https://dev.web.uoguelph.ca/SITE/ had been previously corrected by Pathologic, you would replace each instance of https://dev.web.uoguelph.ca/SITE/ with /SITE/)
 
 
 ## Copy files not associated with migration
@@ -576,11 +570,11 @@ Navigate to your source website and get a sense of what content is showing on th
 
 Prior to handing over the site to the client, review the migrated site with the team. Use this as an opportunity to:
 
-1. request feedback on the homepage layout
-2. demo the URL aliases
-3. review any unique quirks on the site
-4. review any menu issues
-5. quality assurance
+1. Request feedback on the homepage layout
+2. Demo the URL aliases
+3. Review any unique quirks on the site
+4. Review any menu issues
+5. Quality assurance
 
 ## Turn Client Account Activation Emails back on
 1. Under Configuration, select Account Settings. Under Emails / Account activation
