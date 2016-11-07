@@ -475,6 +475,12 @@ In the Drupal file_managed table, when you see "private://" this means the permi
 2. ```select nid from node_access where realm="other" and grant_view=0;```
 3. If there are any results from this query, share this list of node IDs with the project manager. The project manager and client will need to put together a plan for what to do with these nodes which had limited viewing access on the legacy site.
 
+## Copy files not associated with migration
+The migration module will only copy over files that the source database is aware of (ie. files which have an entry in the files_managed table). For the rest of the files, perform an rsync so the files directory is up-to-date. Note that if your source site does not have a public folder inside files, you may have to rsync your source files from files into files/public. Do this BEFORE you change private files into public files.
+
+1. Navigate to your destination files/public directory (/sites/uoguelph.ca.SITE/files/public)
+2. Rsync files from your source site files directory into the public folder of this directory
+
 ###Change private files to public files
 1. Back up your destination database ```mysqldump destination_database > SITENAME-backup.sql```
 2. Navigate to your destination database ```mysql destination_database```
@@ -523,12 +529,6 @@ Until [Issue 571](https://github.com/ccswbs/hjckrrh/issues/571) is fixed, you MA
 6. Take note of each result. Note that any results which say ```Can't display search result due to conflict between search term and internal preg_match_all function.``` may have results as well.
 7. If there are many results (eg. more than 20), review with the team/project manager and check if you should still proceed with fixing these filenames. Remember that users can still open the files, so this may be considered a non-issue.
 8. If you do decide to fix the issue, do not use the Find and Replace Scanner module to replace each instance. Instead, you will need to manually fix each inline file URL.
-
-## Copy files not associated with migration
-The migration module will only copy over files that the source database is aware of (ie. files which have an entry in the files_managed table). For the rest of the files, perform an rsync so the files directory is up-to-date. Note that if your source site does not have a public folder inside files, you may have to rsync your source files from files into files/public.
-
-1. Navigate to your destination files/public directory (/sites/uoguelph.ca.SITE/files/public)
-2. Rsync files from your source site files directory into the public folder of this directory
 
 ## Configure the Site Layout
 
