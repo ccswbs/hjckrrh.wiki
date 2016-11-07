@@ -512,6 +512,17 @@ This may have been taken care of by your site install script. If not, see https:
 6. On your migrated site, using the Find and Replace Scanner module, search for each of the URLs that had been previously corrected by Pathologic
 7. Fix each URL instance (eg. if https://dev.web.uoguelph.ca/SITE/ had been previously corrected by Pathologic, you would replace each instance of https://dev.web.uoguelph.ca/SITE/ with /SITE/)
 
+## Fix any files with spaces in the filename
+Until [Issue 571](https://github.com/ccswbs/hjckrrh/issues/571) is fixed, you MAY need to manually fix any inline references to files which have spaces in the file URL, so that the spaces are replaced with %20. Note that these files can be opened by users and appear to act the same way as if there was a %20 in the file URL.
+
+1. Ensure the Find and Replace Scanner is enabled
+2. Navigate to /admin/content/scanner
+3. Ensure "Use regular expressions in search" is checked and "Published nodes only" is not checked.
+4. Use the following regex pattern in **Step 1: Search for** to find file URLs with spaces: ```href\=[\"|\']\/SITENAME\/sites\/uoguelph\.ca\.SITENAME\/files\/public\/([^'][^"]*\s+)```
+5. Press Search
+6. Take note of each result. Note that any results which say ```Can't display search result due to conflict between search term and internal preg_match_all function.``` may have results as well.
+7. If there are many results (eg. more than 20), review with the team/project manager and check if you should still proceed with fixing these filenames. Remember that users can still open the files, so this may be considered a non-issue.
+8. If you do decide to fix the issue, do not use the Find and Replace Scanner module to replace each instance. Instead, you will need to manually fix each inline file URL.
 
 ## Copy files not associated with migration
 The migration module will only copy over files that the source database is aware of (ie. files which have an entry in the files_managed table). For the rest of the files, perform an rsync so the files directory is up-to-date. Note that if your source site does not have a public folder inside files, you may have to rsync your source files from files into files/public.
