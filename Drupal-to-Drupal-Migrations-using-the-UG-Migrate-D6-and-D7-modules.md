@@ -357,6 +357,14 @@ If a system-generated menu item is missing, all of its children are going to app
 
 This occurs when you run the UGBookMenuLinks7 migration, and it shows something like ```Processed 1262 (0 created, 419 updated, 0 failed, 843 ignored)```. This is because (for some reason) UGBookMenuLinks7 shows the total number of menu items, not the total number of book-related menu items. Just confirm that the number of updated items matches the number of items brought over in UGBook7. For example if 419 items were updated in UGBookMenuLinks7, I would want to see ```Processed 419``` in the UGBook7 migration. If that is the case, you can consider this a non-issue.
 
+#### Private files are not being migrated
+
+1. Confirm all your public files have been migrated
+2. Navigate to the private folder of your sites folder ie. /sites/uoguelph.ca.SITE/files/private. The next command assumes you are running it from inside the private folder.
+3. Copy the private files from your temporary SITE_holder directory into the private directory: ```cp -rp /var/tmp/SITENAME/sites/uoguelph.ca.SITENAME/files/private/* .```
+4. Re-run your files migration: ```drush mi UGFile7 --update```
+5. If the migration is still not fixed, try updating the $file_arguments 'source_directory' value so it points to ```/var/tmp/SITENAME_holder/sites/uoguelph.ca.SITENAME/files/private```. If the migration is STILL not fixed, try updating the $file_arguments 'source_directory' value so it points to ```/var/tmp/SITENAME_holder/sites/uoguelph.ca.SITENAME/files```
+
 ####The file used in the Image field may not be referenced.
 
 This occurs when there is a file associated with a node, but the file is missing an entry in the file_usage table. Typically happens when manually inserting rows into tables associated with file attachments. You'll need to insert an entry into the file_usage table for each entry you've added to a file attachment table. Entry might look like this: ```INSERT into file_usage values (5152,'file','node',1566,1);```
