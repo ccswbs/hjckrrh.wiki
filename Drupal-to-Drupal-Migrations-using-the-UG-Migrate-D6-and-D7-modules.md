@@ -130,10 +130,10 @@ $databases = array (
 
 ```
 
-## Set up Legacy Database
+## Set up Legacy Database and Files
 At this point, you should already have created the empty aoda-client and aoda-web sites. You should also have a database user associated with each site. You are now going to make a copy of the source site database on the AODA dev server.
 
-### Create the legacy database
+### Prepare the legacy database holder on the AODA dev server
 1. On the AODA dev server, navigate to the sites folder for the aoda-web site you created (the one you are going to migrate into)
 2. Open the settings.php file and take note of the ```username``` listed in the default section of the $databases array
 3. Close the settings.php file and type ```mysql```
@@ -141,22 +141,27 @@ At this point, you should already have created the empty aoda-client and aoda-we
 6. Give your site database user access to the legacy database you just created: ```grant all on SITENAME_legacy.* to 'USERNAME'@'localhost';```
 7. Type ```show grants for 'USERNAME`@'localhost';``` to confirm that the user has access to the database.
 
-### Copy over the legacy files
+### Prepare the legacy files holder on the AODA dev server
 1. On the AODA server, navigate to /var/tmp
 2. Create a directory to hold your legacy source files: ```mkdir SITENAME_holder```
 3. In a browser, navigate to your source site and search for a public image or file on the site. Right click on the image or file and select "Open in a new tab". Take a look at the browser URL. You should see something like ```/sites/uoguelph.ca.SITENAME/files``` in the URL. If you do not see a /sites folder in the URL (eg. if you see /system instead), search for another image or file and repeat the process until you find a good sample. Then copy everything in the browser url from ```sites``` down to ```files``` and paste it in a notepad so you remember it. 
 4. Return to the AODA server /var/tmp/SITENAME_holder directory
 5. Inside the SITENAME_holder directory, mimic the folder structure you saw on the site. For example, if you saw /sites/uoguelph.ca.SITENAME/files, you would type: ```mkdir -p sites/uoguelph.ca.SITENAME/files```
 
-### Copy over the legacy database
+### Copy the legacy database to the AODA dev server
+The following steps involve the live production site. Be extra careful and make sure you understand how [mysqldump](http://tltech.com/info/mysql-via-ssh/) works before proceeding. If you are unsure about any of the following steps, ask for assistance.
+
 1. Go to the server containing your source site
 2. Find the name of the source site database you wish to copy: ```mysql``` followed by ```show databases;```
-3. Once you have the name of the source site database you wish to copy, type ```exit```
+3. Take note of the name of the source site database you wish to copy, type ```exit```
 4. Use the following command (replacing ```SOURCE_SITE_DB``` with the database name you wish to copy, ```AODA_DEVSERVER ``` with the name of the AODA dev server AND ```SITENAME_legacy``` with the name of the holder database you just created on the AODA dev server) ```mysqldump SOURCE_SITE_DB | ssh AODA_DEVSERVER 'mysql SITENAME_legacy'```
 
-### Copy over the legacy site files
-1. While in the server containing your source site, navigate to the folder containing your source site files. (It will likely be in a directory called ```/var/www/drupal/sites/uoguelph.ca.SITENAME``` or something to that effect.)
-2. 
+### Copy the legacy site files to the AODA dev server
+The following steps involve the live production site. Be extra careful and make sure you understand how [rsync](https://linux.die.net/man/1/rsync) works before proceeding. If you are unsure about any of the following steps, ask for assistance.
+
+1. Navigate to the folder containing your source site files. It will likely be in a directory called ```/drupal/sites/uoguelph.ca.SITENAME``` or something to that effect. Ask for assistance if you cannot find it.
+2. You should now be a folder containing the files directory for your source site. Type ```ls`` to confirm that the files directory is there. Remember that the following command depends upon you being in the right location.
+3. Copy the legacy site files from here TO the AODA dev server. Remember to replace AODA_DEVSERVER with the name of the AODA dev server and SITENAME with your sitename (Note: if your path in /var/tmp/SITENAME_holder differs from /sites/uoguelph.ca.SITENAME, change the directory accordingly.): ```rsync -rva files AODA_DEVSERVER:/var/tmp/SITENAME_holder/sites/uoguelph.ca.SITENAME```
 
 ---
 # Analyze Source (Legacy) Site Mappings
