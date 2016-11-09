@@ -154,6 +154,10 @@ At this point, you should already have created the empty aoda-client and aoda-we
 3. Once you have the name of the source site database you wish to copy, type ```exit```
 4. Use the following command (replacing ```SOURCE_SITE_DB``` with the database name you wish to copy, ```AODA_DEVSERVER ``` with the name of the AODA dev server AND ```SITENAME_legacy``` with the name of the holder database you just created on the AODA dev server) ```mysqldump SOURCE_SITE_DB | ssh AODA_DEVSERVER 'mysql SITENAME_legacy'```
 
+### Copy over the legacy site files
+1. While in the server containing your source site, navigate to the folder containing your source site files. (It will likely be in a directory called ```/var/www/drupal/sites/uoguelph.ca.SITENAME``` or something to that effect.)
+2. 
+
 ---
 # Analyze Source (Legacy) Site Mappings
 This steps assumes you have access to the [AODA Drupal Migration Overview spreadsheet](https://docs.google.com/spreadsheets/d/1Lbg_nbKCfVjpxJDeo6bKOcTbi2lgUV221VVP86GCU3k/edit#gid=0). If you do not have access, you can create your own spreadsheet with the necessary mappings for each field, provided you have a list of all the fields for each AODA Drupal framework feature content type.
@@ -372,7 +376,7 @@ the profile information you are trying to migrated is contained in fields associ
 - you are very comfortable with the Migrate module
 - you've talked to your team and they all think this is the way to go
 
-An example of this process is available on the ws-securehst17.cs.uoguelph.ca ~/scripts/migrateUsersAsProfiles folder. Note that the scripted process in that folder is not generic at this time. For now, use it is as a method for understanding what is necessary in order to migrate profiles using this method. If you plan to go forward, copy the entire folder and adapt the scripts so you can use them on your specific site. Note that this process can be very slow without the scripts.
+An example of this process is available on the AODA dev server under ~/scripts/migrateUsersAsProfiles folder. Note that the scripted process in that folder is not generic at this time. For now, use it is as a method for understanding what is necessary in order to migrate profiles using this method. If you plan to go forward, copy the entire folder and adapt the scripts so you can use them on your specific site. Note that this process can be very slow without the scripts.
 
 Once complete, you will be able to redo your migration, but you will NOT be able to update the info in the legacy database. That means that once we start this process, whatever's in the legacy database is what gets migrated. Ensure the client is aware of this and arrange a content freeze so that their users are not updating their profiles in the middle of migration.
 
@@ -524,7 +528,7 @@ The migration module will only copy over files that the source database is aware
 ##Switch All Content to Filtered HTML
 Both the UG Migrate D6 and D7 modules will migrate content in their original format, after which it will switch to Full HTML as a default format. There is an issue to update this so the default format is Filtered HTML. See [Issue 539](https://github.com/ccswbs/hjckrrh/issues/539) to check status of issue. If issue has not yet been fixed, you will need to perform this fix manually.
 
-1. On ws-securehst17.cs.uoguelph.ca under wsadmin home directory, go to ~/scripts/updateFormatQueries/updateFormat
+1. On the AODA dev server under wsadmin home directory, go to ~/scripts/updateFormatQueries/updateFormat
 2. Run ```mysql [name of database] --f < updateFormat``` 
 3. Navigate to the site directory and run ```drush cc all`` to clear cache
 
