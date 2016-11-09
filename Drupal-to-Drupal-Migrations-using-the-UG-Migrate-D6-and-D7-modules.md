@@ -118,8 +118,8 @@ $databases = array (
     'default' =>
     array (
       'database' => 'source_database_name',
-      'username' => 'source_database_username',
-      'password' => 'source_database_password',
+      'username' => 'database_username',
+      'password' => 'database_password',
       'host' => 'localhost',
       'port' => '',
       'driver' => 'mysql',
@@ -129,6 +129,30 @@ $databases = array (
 );
 
 ```
+
+## Set up Legacy Database
+At this point, you should already have created the empty aoda-client and aoda-web sites. You should also have a database user associated with each site. You are now going to make a copy of the source site database on the AODA dev server.
+
+### Create the legacy database
+1. On the AODA dev server, navigate to the sites folder for the aoda-web site you created (the one you are going to migrate into)
+2. Open the settings.php file and take note of the ```username``` listed in the default section of the $databases array
+3. Close the settings.php file and type ```mysql```
+4. Create a holder site for your source legacy database (replacing ```SITENAME``` with the name of the site you are migrating): ```create database SITENAME_legacy;```
+6. Give your site database user access to the legacy database you just created: ```grant all on SITENAME_legacy.* to 'USERNAME'@'localhost';```
+7. Type ```show grants for 'USERNAME`@'localhost';``` to confirm that the user has access to the database.
+
+### Copy over the legacy files
+1. On the AODA server, navigate to /var/tmp
+2. Create a directory to hold your legacy source files: ```mkdir SITENAME_holder```
+3. In a browser, navigate to your source site and search for a public image or file on the site. Right click on the image or file and select "Open in a new tab". Take a look at the browser URL. You should see something like ```/sites/uoguelph.ca.SITENAME/files``` in the URL. If you do not see a /sites folder in the URL (eg. if you see /system instead), search for another image or file and repeat the process until you find a good sample. Then copy everything in the browser url from ```sites``` down to ```files``` and paste it in a notepad so you remember it. 
+4. Return to the AODA server /var/tmp/SITENAME_holder directory
+5. Inside the SITENAME_holder directory, mimic the folder structure you saw on the site. For example, if you saw /sites/uoguelph.ca.SITENAME/files, you would type: ```mkdir -p sites/uoguelph.ca.SITENAME/files```
+
+### Copy over the legacy database
+1. Go to the server containing your source site
+2. Find the name of the source site database you wish to copy: ```mysql``` followed by ```show databases;```
+3. Once you have the name of the source site database you wish to copy, type ```exit```
+4. Use the following command (replacing ```SOURCE_SITE_DB``` with the database name you wish to copy, ```AODA_DEVSERVER ``` with the name of the AODA dev server AND ```SITENAME_legacy``` with the name of the holder database you just created on the AODA dev server) ```mysqldump SOURCE_SITE_DB | ssh AODA_DEVSERVER 'mysql SITENAME_legacy'```
 
 ---
 # Analyze Source (Legacy) Site Mappings
