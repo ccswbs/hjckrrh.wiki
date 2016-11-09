@@ -131,10 +131,10 @@ $databases = array (
 ```
 
 ## Set up Legacy Database and Files
-At this point, you should already have created the empty aoda-client and aoda-web sites. You should also have a database user associated with each site. You are now going to make a copy of the source site database on the AODA dev server.
+At this point, you should already have created an empty destination site. You should also have a database user associated with each site. You are now going to make a copy of the source site database on the AODA dev server.
 
 ### Prepare the legacy database holder on the AODA dev server
-1. On the AODA dev server, navigate to the sites folder for the aoda-web site you created (the one you are going to migrate into)
+1. On the AODA dev server, navigate to the sites folder for the empty destination site you created (the one you are going to migrate into)
 2. Open the settings.php file and take note of the ```username``` listed in the default section of the $databases array
 3. Close the settings.php file and type ```mysql```
 4. Create a holder site for your source legacy database (replacing ```SITENAME``` with the name of the site you are migrating): ```create database SITENAME_legacy;```
