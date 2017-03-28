@@ -885,75 +885,97 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &nbsp;&nbsp; &nbsp;&lt;/tbody&gt;
 &lt;/table&gt;</pre>
 
+
 <h3>Responsive Tables</h3>
+
 <div class="table-responsive">
 <table class="table">
-	<caption>Optional table caption.</caption>
 	<thead>
 		<tr>
 			<th>#</th>
-			<th>First Name</th>
-			<th>Last Name</th>
-			<th>Username</th>
+			<th>Table heading</th>
+			<th>Table heading</th>
+			<th>Table heading</th>
+			<th>Table heading</th>
+			<th>Table heading</th>
+			<th>Table heading</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
 			<th scope="row">1</th>
-			<td>Mark</td>
-			<td>Otto</td>
-			<td>@mdo</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
 		</tr>
 		<tr>
 			<th scope="row">2</th>
-			<td>Jacob</td>
-			<td>Thornton</td>
-			<td>@fat</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
 		</tr>
 		<tr>
 			<th scope="row">3</th>
-			<td>Larry</td>
-			<td>the Bird</td>
-			<td>@twitter</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
+			<td>Table cell</td>
 		</tr>
 	</tbody>
 </table>
 </div>
 
-<pre>
-&lt;div class="table-responsive"&gt;
-&lt;table class="table"&gt;
-  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
-  &lt;thead&gt;
-&nbsp;   &lt;tr&gt;
-&nbsp;     &lt;th&gt;#&lt;/th&gt;
-&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
-&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
-&nbsp;     &lt;th&gt;Username&lt;/th&gt;
-&nbsp;   &lt;/tr&gt;
-&nbsp; &lt;/thead&gt;
-&nbsp; &lt;tbody&gt;
-&nbsp;   &lt;tr&gt;
-&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
-&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
-&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
-&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
-&nbsp;   &lt;/tr&gt;
-&nbsp;   &lt;tr&gt;
-&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
-&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
-      &lt;td&gt;Thornton&lt;/td&gt;
-      &lt;td&gt;@fat&lt;/td&gt;
-&nbsp;   &lt;/tr&gt;
-&nbsp;   &lt;tr&gt;
-&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
-&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
-&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
-&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
-&nbsp;   &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;/div&gt;
-</pre>
+<pre>&nbsp;&lt;div class="table-responsive"&gt;
+&nbsp;&nbsp; &nbsp;&lt;table class="table"&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;thead&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;#&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Table heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Table heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Table heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Table heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Table heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Table heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/thead&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tbody&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Table cell&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tbody&gt;
+&nbsp;&nbsp; &nbsp;&lt;/table&gt;
+&lt;/div&gt;</pre>
 
 ```
