@@ -8,10 +8,15 @@ Code is based on snippets available at http://getbootstrap.com/css/
 
 ```
 <h1>h1. Bootstrap heading</h1>
+
 <h2>h2. Bootstrap heading</h2>
+
 <h3>h3. Bootstrap heading</h3>
+
 <h4>h4. Bootstrap heading</h4>
+
 <h5>h5. Bootstrap heading</h5>
+
 <h6>h6. Bootstrap heading</h6>
 
 <pre>
@@ -24,10 +29,15 @@ Code is based on snippets available at http://getbootstrap.com/css/
 </pre>
 
 <h1>h1. Bootstrap heading <small>Secondary text</small></h1>
+
 <h2>h2. Bootstrap heading <small>Secondary text</small></h2>
+
 <h3>h3. Bootstrap heading <small>Secondary text</small></h3>
+
 <h4>h4. Bootstrap heading <small>Secondary text</small></h4>
+
 <h5>h5. Bootstrap heading <small>Secondary text</small></h5>
+
 <h6>h6. Bootstrap heading <small>Secondary text</small></h6>
 
 <pre>
@@ -64,12 +74,19 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Inline elements</h2>
 
 <p>You can use the mark tag to <mark>highlight</mark> text.</p>
+
 <p><del>This line of text is meant to be treated as deleted text.</del></p>
+
 <p><s>This line of text is meant to be treated as no longer accurate.</s></p>
+
 <p><ins>This line of text is meant to be treated as an addition to the document.</ins></p>
+
 <p><u>This line of text will render as underlined</u></p>
+
 <p><small>This line of text is meant to be treated as fine print.</small></p>
+
 <p><strong>rendered as bold text</strong></p>
+
 <p><em>rendered as italicized text</em></p>
 
 <pre>
@@ -86,9 +103,13 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Alignment</h2>
 
 <p class="text-left">Left aligned text.</p>
+
 <p class="text-center">Center aligned text.</p>
+
 <p class="text-right">Right aligned text.</p>
+
 <p class="text-justify">Justified text.</p>
+
 <p class="text-nowrap">No wrap text.</p>
 
 <pre>
@@ -101,7 +122,9 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Transformation</h2>
 
 <p class="text-lowercase">Lowercased text.</p>
+
 <p class="text-uppercase">Uppercased text.</p>
+
 <p class="text-capitalize">Capitalized text.</p>
 
 <pre>
@@ -112,6 +135,7 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Abbreviations</h2>
 
 <p>An abbreviation of the word attribute is <abbr title="attribute">attr</abbr></p>
+
 <p><abbr class="initialism" title="HyperText Markup Language">HTML</abbr> is the best thing since sliced bread</p>
 
 <pre>
@@ -883,7 +907,6 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &nbsp;&nbsp; &nbsp;&lt;/tbody&gt;
 &lt;/table&gt;</pre>
 
-
 <h3>Responsive Tables</h3>
 
 <div class="table-responsive">
@@ -931,7 +954,8 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </table>
 </div>
 
-<pre>&nbsp;&lt;div class="table-responsive"&gt;
+<pre>
+&nbsp;&lt;div class="table-responsive"&gt;
 &nbsp;&nbsp; &nbsp;&lt;table class="table"&gt;
 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;thead&gt;
 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
@@ -978,27 +1002,19 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 
 <h2>Forms</h2>
 
+<h3>Default</h3>
+
 <form>
-  <div class="form-group">
-    <label for="exampleInputEmail1">Email address</label>
-    <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Email">
-  </div>
-  <div class="form-group">
-    <label for="exampleInputPassword1">Password</label>
-    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
-  </div>
-  <div class="form-group">
-    <label for="exampleInputFile">File input</label>
-    <input type="file" id="exampleInputFile">
-    <p class="help-block">Example block-level help text here.</p>
-  </div>
-  <div class="checkbox">
-    <label>
-      <input type="checkbox"> Check me out
-    </label>
-  </div>
-  <button type="submit" class="btn btn-default">Submit</button>
-</form>
+<div class="form-group"><label for="exampleInputEmail1">Email address</label> <input class="form-control" id="exampleInputEmail1" placeholder="Email" type="email" /></div>
+
+<div class="form-group"><label for="exampleInputPassword1">Password</label> <input class="form-control" id="exampleInputPassword1" placeholder="Password" type="password" /></div>
+
+<div class="form-group"><label for="exampleInputFile">File input</label> <input id="exampleInputFile" type="file" />
+<p class="help-block">Example block-level help text here.</p>
+</div>
+
+<div class="checkbox"><label><input type="checkbox" /> Check me out </label></div>
+<button class="btn btn-default" type="submit">Submit</button></form>
 
 <pre>
 &lt;form&gt;
@@ -1022,6 +1038,223 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
   &lt;/div&gt;
   &lt;button type="submit" class="btn btn-default"&gt;Submit&lt;/button&gt;
 &lt;/form&gt;
+</pre>
+
+<h3>Inline</h3>
+
+<form class="form-inline">
+<div class="form-group"><label for="exampleInputName2">Name</label> <input class="form-control" id="exampleInputName2" placeholder="Jane Doe" type="text" /></div>
+
+<div class="form-group"><label for="exampleInputEmail2">Email</label> <input class="form-control" id="exampleInputEmail2" placeholder="jane.doe@example.com" type="email" /></div>
+<button class="btn btn-default" type="submit">Send invitation</button></form>
+
+<pre>
+&lt;form class="form-inline"&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="exampleInputName2"&gt;Name&lt;/label&gt;
+    &lt;input type="text" class="form-control" id="exampleInputName2" placeholder="Jane Doe"&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="exampleInputEmail2"&gt;Email&lt;/label&gt;
+    &lt;input type="email" class="form-control" id="exampleInputEmail2" placeholder="jane.doe@example.com"&gt;
+  &lt;/div&gt;
+  &lt;button type="submit" class="btn btn-default"&gt;Send invitation&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+
+<form class="form-inline">
+<div class="form-group"><label class="sr-only" for="exampleInputEmail3">Email address</label> <input class="form-control" id="exampleInputEmail3" placeholder="Email" type="email" /></div>
+
+<div class="form-group"><label class="sr-only" for="exampleInputPassword3">Password</label> <input class="form-control" id="exampleInputPassword3" placeholder="Password" type="password" /></div>
+
+<div class="checkbox"><label><input type="checkbox" /> Remember me </label></div>
+<button class="btn btn-default" type="submit">Sign in</button></form>
+
+<pre>
+&lt;form class="form-inline"&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label class="sr-only" for="exampleInputEmail3"&gt;Email address&lt;/label&gt;
+    &lt;input type="email" class="form-control" id="exampleInputEmail3" placeholder="Email"&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label class="sr-only" for="exampleInputPassword3"&gt;Password&lt;/label&gt;
+    &lt;input type="password" class="form-control" id="exampleInputPassword3" placeholder="Password"&gt;
+  &lt;/div&gt;
+  &lt;div class="checkbox"&gt;
+    &lt;label&gt;
+      &lt;input type="checkbox"&gt; Remember me
+    &lt;/label&gt;
+  &lt;/div&gt;
+  &lt;button type="submit" class="btn btn-default"&gt;Sign in&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+
+<form class="form-inline">
+  <div class="form-group">
+    <label class="sr-only" for="exampleInputAmount">Amount (in dollars)</label>
+    <div class="input-group">
+      <div class="input-group-addon">$</div>
+      <input type="text" class="form-control" id="exampleInputAmount" placeholder="Amount">
+      <div class="input-group-addon">.00</div>
+    </div>
+  </div>
+  <button type="submit" class="btn btn-primary">Transfer cash</button>
+</form>
+
+<pre>
+&lt;form class="form-inline"&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label class="sr-only" for="exampleInputAmount"&gt;Amount (in dollars)&lt;/label&gt;
+    &lt;div class="input-group"&gt;
+      &lt;div class="input-group-addon"&gt;$&lt;/div&gt;
+      &lt;input type="text" class="form-control" id="exampleInputAmount" placeholder="Amount"&gt;
+      &lt;div class="input-group-addon"&gt;.00&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;button type="submit" class="btn btn-primary"&gt;Transfer cash&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+
+<h3>Horizontal Form</h3>
+<form class="form-horizontal">
+  <div class="form-group">
+    <label for="inputEmail3" class="col-sm-2 control-label">Email</label>
+    <div class="col-sm-10">
+      <input type="email" class="form-control" id="inputEmail3" placeholder="Email">
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="inputPassword3" class="col-sm-2 control-label">Password</label>
+    <div class="col-sm-10">
+      <input type="password" class="form-control" id="inputPassword3" placeholder="Password">
+    </div>
+  </div>
+  <div class="form-group">
+    <div class="col-sm-offset-2 col-sm-10">
+      <div class="checkbox">
+        <label>
+          <input type="checkbox"> Remember me
+        </label>
+      </div>
+    </div>
+  </div>
+  <div class="form-group">
+    <div class="col-sm-offset-2 col-sm-10">
+      <button type="submit" class="btn btn-default">Sign in</button>
+    </div>
+  </div>
+</form>
+
+<pre>
+&lt;form class="form-horizontal"&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="inputEmail3" class="col-sm-2 control-label"&gt;Email&lt;/label&gt;
+    &lt;div class="col-sm-10"&gt;
+      &lt;input type="email" class="form-control" id="inputEmail3" placeholder="Email"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="inputPassword3" class="col-sm-2 control-label"&gt;Password&lt;/label&gt;
+    &lt;div class="col-sm-10"&gt;
+      &lt;input type="password" class="form-control" id="inputPassword3" placeholder="Password"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;div class="col-sm-offset-2 col-sm-10"&gt;
+      &lt;div class="checkbox"&gt;
+        &lt;label&gt;
+          &lt;input type="checkbox"&gt; Remember me
+        &lt;/label&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;div class="col-sm-offset-2 col-sm-10"&gt;
+      &lt;button type="submit" class="btn btn-default"&gt;Sign in&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+</pre>
+
+<h2>Controls</h2>
+
+<h3>Input fields</h3>
+<input type="text" class="form-control" placeholder="Text input">
+<pre>
+&lt;input type="text" class="form-control" placeholder="Text input"&gt;
+</pre>
+
+<h3>Textarea</h3>
+<textarea class="form-control" rows="3"></textarea>
+<pre>
+&lt;textarea class="form-control" rows="3"&gt;&lt;/textarea&gt;
+</pre>
+
+<h3>Checkboxes and Radios</h3>
+<div class="checkbox">
+  <label>
+    <input type="checkbox" value="">
+    Option one is this and that&mdash;be sure to include why it's great
+  </label>
+</div>
+<div class="checkbox disabled">
+  <label>
+    <input type="checkbox" value="" disabled>
+    Option two is disabled
+  </label>
+</div>
+
+<div class="radio">
+  <label>
+    <input type="radio" name="optionsRadios" id="optionsRadios1" value="option1" checked>
+    Option one is this and that&mdash;be sure to include why it's great
+  </label>
+</div>
+<div class="radio">
+  <label>
+    <input type="radio" name="optionsRadios" id="optionsRadios2" value="option2">
+    Option two can be something else and selecting it will deselect option one
+  </label>
+</div>
+<div class="radio disabled">
+  <label>
+    <input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled>
+    Option three is disabled
+  </label>
+</div>
+
+<pre>
+&lt;div class="checkbox"&gt;
+  &lt;label&gt;
+    &lt;input type="checkbox" value=""&gt;
+    Option one is this and that&mdash;be sure to include why it's great
+  &lt;/label&gt;
+&lt;/div&gt;
+&lt;div class="checkbox disabled"&gt;
+  &lt;label&gt;
+    &lt;input type="checkbox" value="" disabled&gt;
+    Option two is disabled
+  &lt;/label&gt;
+&lt;/div&gt;
+
+&lt;div class="radio"&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="optionsRadios" id="optionsRadios1" value="option1" checked&gt;
+    Option one is this and that&mdash;be sure to include why it's great
+  &lt;/label&gt;
+&lt;/div&gt;
+&lt;div class="radio"&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="optionsRadios" id="optionsRadios2" value="option2"&gt;
+    Option two can be something else and selecting it will deselect option one
+  &lt;/label&gt;
+&lt;/div&gt;
+&lt;div class="radio disabled"&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled&gt;
+    Option three is disabled
+  &lt;/label&gt;
+&lt;/div&gt;
 </pre>
 
 ```
