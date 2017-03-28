@@ -8,15 +8,10 @@ Code is based on snippets available at http://getbootstrap.com/css/
 
 ```
 <h1>h1. Bootstrap heading</h1>
-
 <h2>h2. Bootstrap heading</h2>
-
 <h3>h3. Bootstrap heading</h3>
-
 <h4>h4. Bootstrap heading</h4>
-
 <h5>h5. Bootstrap heading</h5>
-
 <h6>h6. Bootstrap heading</h6>
 
 <pre>
@@ -29,15 +24,10 @@ Code is based on snippets available at http://getbootstrap.com/css/
 </pre>
 
 <h1>h1. Bootstrap heading <small>Secondary text</small></h1>
-
 <h2>h2. Bootstrap heading <small>Secondary text</small></h2>
-
 <h3>h3. Bootstrap heading <small>Secondary text</small></h3>
-
 <h4>h4. Bootstrap heading <small>Secondary text</small></h4>
-
 <h5>h5. Bootstrap heading <small>Secondary text</small></h5>
-
 <h6>h6. Bootstrap heading <small>Secondary text</small></h6>
 
 <pre>
@@ -74,19 +64,12 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Inline elements</h2>
 
 <p>You can use the mark tag to <mark>highlight</mark> text.</p>
-
 <p><del>This line of text is meant to be treated as deleted text.</del></p>
-
 <p><s>This line of text is meant to be treated as no longer accurate.</s></p>
-
 <p><ins>This line of text is meant to be treated as an addition to the document.</ins></p>
-
 <p><u>This line of text will render as underlined</u></p>
-
 <p><small>This line of text is meant to be treated as fine print.</small></p>
-
 <p><strong>rendered as bold text</strong></p>
-
 <p><em>rendered as italicized text</em></p>
 
 <pre>
@@ -103,13 +86,9 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Alignment</h2>
 
 <p class="text-left">Left aligned text.</p>
-
 <p class="text-center">Center aligned text.</p>
-
 <p class="text-right">Right aligned text.</p>
-
 <p class="text-justify">Justified text.</p>
-
 <p class="text-nowrap">No wrap text.</p>
 
 <pre>
@@ -135,7 +114,6 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Abbreviations</h2>
 
 <p>An abbreviation of the word attribute is <abbr title="attribute">attr</abbr></p>
-
 <p><abbr class="initialism" title="HyperText Markup Language">HTML</abbr> is the best thing since sliced bread</p>
 
 <pre>
@@ -906,5 +884,76 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
 &nbsp;&nbsp; &nbsp;&lt;/tbody&gt;
 &lt;/table&gt;</pre>
+
+<h3>Responsive Tables</h3>
+<div class="table-responsive">
+<table class="table">
+	<caption>Optional table caption.</caption>
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
+<pre>
+&lt;div class="table-responsive"&gt;
+&lt;table class="table"&gt;
+  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
+  &lt;thead&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th&gt;#&lt;/th&gt;
+&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Username&lt;/th&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp; &lt;/thead&gt;
+&nbsp; &lt;tbody&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
+&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
+&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
+      &lt;td&gt;Thornton&lt;/td&gt;
+      &lt;td&gt;@fat&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
+&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
+&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+</pre>
 
 ```
