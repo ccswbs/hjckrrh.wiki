@@ -1286,19 +1286,19 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Static Control</h3>
+
 <form class="form-horizontal">
-  <div class="form-group">
-    <label class="col-sm-2 control-label">Email</label>
-    <div class="col-sm-10">
-      <p class="form-control-static">email@example.com</p>
-    </div>
-  </div>
-  <div class="form-group">
-    <label for="inputPassword" class="col-sm-2 control-label">Password</label>
-    <div class="col-sm-10">
-      <input type="password" class="form-control" id="inputPassword" placeholder="Password">
-    </div>
-  </div>
+<div class="form-group"><label class="col-sm-2 control-label">Email</label>
+
+<div class="col-sm-10">
+<p class="form-control-static">email@example.com</p>
+</div>
+</div>
+
+<div class="form-group"><label class="col-sm-2 control-label" for="inputPassword">Password</label>
+
+<div class="col-sm-10"><input class="form-control" id="inputPassword" placeholder="Password" type="password" /></div>
+</div>
 </form>
 
 <pre>
@@ -1319,16 +1319,13 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <form class="form-inline">
-  <div class="form-group">
-    <label class="sr-only">Email</label>
-    <p class="form-control-static">email@example.com</p>
-  </div>
-  <div class="form-group">
-    <label for="inputPassword2" class="sr-only">Password</label>
-    <input type="password" class="form-control" id="inputPassword2" placeholder="Password">
-  </div>
-  <button type="submit" class="btn btn-default">Confirm identity</button>
-</form>
+<div class="form-group"><label class="sr-only">Email</label>
+
+<p class="form-control-static">email@example.com</p>
+</div>
+
+<div class="form-group"><label class="sr-only" for="inputPassword2">Password</label> <input class="form-control" id="inputPassword2" placeholder="Password" type="password" /></div>
+<button class="btn btn-default" type="submit">Confirm identity</button></form>
 
 <pre>
 &lt;form class="form-inline"&gt;
@@ -1345,29 +1342,22 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Disabled Input Field State</h3>
-<input class="form-control" id="disabledInput" type="text" placeholder="Disabled input here..." disabled>
-<pre>&lt;input class="form-control" id="disabledInput" type="text" placeholder="Disabled input here..." disabled&gt;</pre>
+
+<p><input class="form-control" disabled="disabled" id="disabledInput" placeholder="Disabled input here..." type="text" /></p>
+
+<pre>
+&lt;input class="form-control" id="disabledInput" type="text" placeholder="Disabled input here..." disabled&gt;</pre>
 
 <h3>Disabled Fieldsets</h3>
+
 <form>
-  <fieldset disabled>
-    <div class="form-group">
-      <label for="disabledTextInput">Disabled input</label>
-      <input type="text" id="disabledTextInput" class="form-control" placeholder="Disabled input">
-    </div>
-    <div class="form-group">
-      <label for="disabledSelect">Disabled select menu</label>
-      <select id="disabledSelect" class="form-control">
-        <option>Disabled select</option>
-      </select>
-    </div>
-    <div class="checkbox">
-      <label>
-        <input type="checkbox"> Can't check this
-      </label>
-    </div>
-    <button type="submit" class="btn btn-primary">Submit</button>
-  </fieldset>
+<fieldset disabled="disabled">
+<div class="form-group"><label for="disabledTextInput">Disabled input</label> <input class="form-control" id="disabledTextInput" placeholder="Disabled input" type="text" /></div>
+
+<div class="form-group"><label for="disabledSelect">Disabled select menu</label> <select class="form-control" id="disabledSelect"><option>Disabled select</option> </select></div>
+
+<div class="checkbox"><label><input type="checkbox" /> Can't check this </label></div>
+<button class="btn btn-primary" type="submit">Submit</button></fieldset>
 </form>
 
 <pre>
@@ -1390,6 +1380,25 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
     &lt;/div&gt;
     &lt;button type="submit" class="btn btn-primary"&gt;Submit&lt;/button&gt;
   &lt;/fieldset&gt;
+&lt;/form&gt;
+</pre>
+
+<h3>Readonly state</h3>
+<input class="form-control" type="text" placeholder="Readonly input here…" readonly>
+<pre>
+&lt;input class="form-control" type="text" placeholder="Readonly input here…" readonly&gt;
+</pre>
+
+<h3>Help Text</h3>
+<form> <div class="form-group"> <label for="inputHelpBlock">Input with help text</label> <input id="inputHelpBlock" class="form-control" aria-describedby="helpBlock"> </div> <span class="help-block" id="helpBlock">A block of help text that breaks onto a new line and may extend beyond one line.</span> </form>
+
+<pre>
+&lt;form&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="inputHelpBlock"&gt;Input with help text&lt;/label&gt; 
+    &lt;input id="inputHelpBlock" class="form-control" aria-describedby="helpBlock"&gt; 
+  &lt;/div&gt; 
+  &lt;span class="help-block" id="helpBlock"&gt;A block of help text that breaks onto a new line and may extend beyond one line.&lt;/span&gt; 
 &lt;/form&gt;
 </pre>
 
