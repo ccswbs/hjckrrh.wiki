@@ -569,5 +569,342 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
   &lt;/tbody&gt;
 &lt;/table&gt;&nbsp;</pre>
 
+<h3>Bordered</h3>
+
+<table class="table table-bordered">
+	<caption>Optional table caption.</caption>
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
+
+<pre>
+&lt;table class="table table-bordered"&gt;
+  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
+  &lt;thead&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th&gt;#&lt;/th&gt;
+&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Username&lt;/th&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp; &lt;/thead&gt;
+&nbsp; &lt;tbody&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
+&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
+&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
+      &lt;td&gt;Thornton&lt;/td&gt;
+      &lt;td&gt;@fat&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
+&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
+&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&nbsp;</pre>
+
+<h3>Hover Rows</h3>
+
+<table class="table table-hover">
+	<caption>Optional table caption.</caption>
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
+
+<pre>
+&lt;table class="table table-hover"&gt;
+  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
+  &lt;thead&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th&gt;#&lt;/th&gt;
+&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Username&lt;/th&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp; &lt;/thead&gt;
+&nbsp; &lt;tbody&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
+&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
+&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
+      &lt;td&gt;Thornton&lt;/td&gt;
+      &lt;td&gt;@fat&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
+&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
+&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&nbsp;</pre>
+
+<h3>Condensed Columns</h3>
+
+<table class="table table-condensed">
+	<caption>Optional table caption.</caption>
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
+
+<pre>
+&lt;table class="table table-condensed"&gt;
+  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
+  &lt;thead&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th&gt;#&lt;/th&gt;
+&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Username&lt;/th&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp; &lt;/thead&gt;
+&nbsp; &lt;tbody&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
+&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
+&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
+      &lt;td&gt;Thornton&lt;/td&gt;
+      &lt;td&gt;@fat&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
+&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
+&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&nbsp;</pre>
+
+<h3>Contextual Classes</h3>
+
+<table class="table">
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>Column heading</th>
+			<th>Column heading</th>
+			<th>Column heading</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr class="active">
+			<th scope="row">1</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr class="success">
+			<th scope="row">3</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr>
+			<th scope="row">4</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr class="info">
+			<th scope="row">5</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr>
+			<th scope="row">6</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr class="warning">
+			<th scope="row">7</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr>
+			<th scope="row">8</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+		<tr class="danger">
+			<th scope="row">9</th>
+			<td>Column content</td>
+			<td>Column content</td>
+			<td>Column content</td>
+		</tr>
+	</tbody>
+</table>
+
+<pre>
+&lt;table class="table"&gt;
+&nbsp;&nbsp; &nbsp;&lt;thead&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;#&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Column heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Column heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th&gt;Column heading&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&lt;/thead&gt;
+&nbsp;&nbsp; &nbsp;&lt;tbody&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr class="active"&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr class="success"&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;4&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr class="info"&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;5&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;6&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr class="warning"&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;7&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;8&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;tr class="danger"&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;th scope="row"&gt;9&lt;/th&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;td&gt;Column content&lt;/td&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;/tr&gt;
+&nbsp;&nbsp; &nbsp;&lt;/tbody&gt;
+&lt;/table&gt;</pre>
 
 ```
