@@ -1,3 +1,5 @@
+Code is based on snippets available at http://getbootstrap.com/css/
+
 # Instructions
 1. Create a Full HTML page
 2. Paste the following code into the Source of the page
