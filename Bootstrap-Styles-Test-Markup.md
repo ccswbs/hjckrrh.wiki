@@ -1090,16 +1090,15 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <form class="form-inline">
-  <div class="form-group">
-    <label class="sr-only" for="exampleInputAmount">Amount (in dollars)</label>
-    <div class="input-group">
-      <div class="input-group-addon">$</div>
-      <input type="text" class="form-control" id="exampleInputAmount" placeholder="Amount">
-      <div class="input-group-addon">.00</div>
-    </div>
-  </div>
-  <button type="submit" class="btn btn-primary">Transfer cash</button>
-</form>
+<div class="form-group"><label class="sr-only" for="exampleInputAmount">Amount (in dollars)</label>
+
+<div class="input-group">
+<div class="input-group-addon">$</div>
+<input class="form-control" id="exampleInputAmount" placeholder="Amount" type="text" />
+<div class="input-group-addon">.00</div>
+</div>
+</div>
+<button class="btn btn-primary" type="submit">Transfer cash</button></form>
 
 <pre>
 &lt;form class="form-inline"&gt;
@@ -1116,33 +1115,27 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Horizontal Form</h3>
+
 <form class="form-horizontal">
-  <div class="form-group">
-    <label for="inputEmail3" class="col-sm-2 control-label">Email</label>
-    <div class="col-sm-10">
-      <input type="email" class="form-control" id="inputEmail3" placeholder="Email">
-    </div>
-  </div>
-  <div class="form-group">
-    <label for="inputPassword3" class="col-sm-2 control-label">Password</label>
-    <div class="col-sm-10">
-      <input type="password" class="form-control" id="inputPassword3" placeholder="Password">
-    </div>
-  </div>
-  <div class="form-group">
-    <div class="col-sm-offset-2 col-sm-10">
-      <div class="checkbox">
-        <label>
-          <input type="checkbox"> Remember me
-        </label>
-      </div>
-    </div>
-  </div>
-  <div class="form-group">
-    <div class="col-sm-offset-2 col-sm-10">
-      <button type="submit" class="btn btn-default">Sign in</button>
-    </div>
-  </div>
+<div class="form-group"><label class="col-sm-2 control-label" for="inputEmail3">Email</label>
+
+<div class="col-sm-10"><input class="form-control" id="inputEmail3" placeholder="Email" type="email" /></div>
+</div>
+
+<div class="form-group"><label class="col-sm-2 control-label" for="inputPassword3">Password</label>
+
+<div class="col-sm-10"><input class="form-control" id="inputPassword3" placeholder="Password" type="password" /></div>
+</div>
+
+<div class="form-group">
+<div class="col-sm-offset-2 col-sm-10">
+<div class="checkbox"><label><input type="checkbox" /> Remember me </label></div>
+</div>
+</div>
+
+<div class="form-group">
+<div class="col-sm-offset-2 col-sm-10"><button class="btn btn-default" type="submit">Sign in</button></div>
+</div>
 </form>
 
 <pre>
@@ -1179,55 +1172,38 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 <h2>Controls</h2>
 
 <h3>Input fields</h3>
-<input type="text" class="form-control" placeholder="Text input">
+
+<p><input class="form-control" placeholder="Text input" type="text" /></p>
+
 <pre>
 &lt;input type="text" class="form-control" placeholder="Text input"&gt;
 </pre>
 
 <h3>Textarea</h3>
-<textarea class="form-control" rows="3"></textarea>
+
+<p><textarea class="form-control" rows="3"></textarea></p>
+
 <pre>
 &lt;textarea class="form-control" rows="3"&gt;&lt;/textarea&gt;
 </pre>
 
 <h3>Checkboxes and Radios</h3>
-<div class="checkbox">
-  <label>
-    <input type="checkbox" value="">
-    Option one is this and that&mdash;be sure to include why it's great
-  </label>
-</div>
-<div class="checkbox disabled">
-  <label>
-    <input type="checkbox" value="" disabled>
-    Option two is disabled
-  </label>
-</div>
 
-<div class="radio">
-  <label>
-    <input type="radio" name="optionsRadios" id="optionsRadios1" value="option1" checked>
-    Option one is this and that&mdash;be sure to include why it's great
-  </label>
-</div>
-<div class="radio">
-  <label>
-    <input type="radio" name="optionsRadios" id="optionsRadios2" value="option2">
-    Option two can be something else and selecting it will deselect option one
-  </label>
-</div>
-<div class="radio disabled">
-  <label>
-    <input type="radio" name="optionsRadios" id="optionsRadios3" value="option3" disabled>
-    Option three is disabled
-  </label>
-</div>
+<div class="checkbox"><label><input type="checkbox" value="" /> Option one is this and that—be sure to include why it's great </label></div>
+
+<div class="checkbox disabled"><label><input disabled="disabled" type="checkbox" value="" /> Option two is disabled </label></div>
+
+<div class="radio"><label><input checked="checked" id="optionsRadios1" name="optionsRadios" type="radio" value="option1" /> Option one is this and that—be sure to include why it's great </label></div>
+
+<div class="radio"><label><input id="optionsRadios2" name="optionsRadios" type="radio" value="option2" /> Option two can be something else and selecting it will deselect option one </label></div>
+
+<div class="radio disabled"><label><input disabled="disabled" id="optionsRadios3" name="optionsRadios" type="radio" value="option3" /> Option three is disabled </label></div>
 
 <pre>
 &lt;div class="checkbox"&gt;
   &lt;label&gt;
     &lt;input type="checkbox" value=""&gt;
-    Option one is this and that&mdash;be sure to include why it's great
+    Option one is this and that—be sure to include why it's great
   &lt;/label&gt;
 &lt;/div&gt;
 &lt;div class="checkbox disabled"&gt;
@@ -1240,7 +1216,7 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;div class="radio"&gt;
   &lt;label&gt;
     &lt;input type="radio" name="optionsRadios" id="optionsRadios1" value="option1" checked&gt;
-    Option one is this and that&mdash;be sure to include why it's great
+    Option one is this and that—be sure to include why it's great
   &lt;/label&gt;
 &lt;/div&gt;
 &lt;div class="radio"&gt;
@@ -1255,6 +1231,166 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
     Option three is disabled
   &lt;/label&gt;
 &lt;/div&gt;
+</pre>
+
+<h3>Inline Checkboxes and Radio Buttons</h3>
+
+<p><label class="checkbox-inline"><input id="inlineCheckbox1" type="checkbox" value="option1" /> 1 </label> <label class="checkbox-inline"> <input id="inlineCheckbox2" type="checkbox" value="option2" /> 2 </label> <label class="checkbox-inline"> <input id="inlineCheckbox3" type="checkbox" value="option3" /> 3 </label> <label class="radio-inline"> <input id="inlineRadio1" name="inlineRadioOptions" type="radio" value="option1" /> 1 </label> <label class="radio-inline"> <input id="inlineRadio2" name="inlineRadioOptions" type="radio" value="option2" /> 2 </label> <label class="radio-inline"> <input id="inlineRadio3" name="inlineRadioOptions" type="radio" value="option3" /> 3 </label></p>
+
+<pre>
+&lt;label class="checkbox-inline"&gt;
+  &lt;input type="checkbox" id="inlineCheckbox1" value="option1"&gt; 1
+&lt;/label&gt;
+&lt;label class="checkbox-inline"&gt;
+  &lt;input type="checkbox" id="inlineCheckbox2" value="option2"&gt; 2
+&lt;/label&gt;
+&lt;label class="checkbox-inline"&gt;
+  &lt;input type="checkbox" id="inlineCheckbox3" value="option3"&gt; 3
+&lt;/label&gt;
+
+&lt;label class="radio-inline"&gt;
+  &lt;input type="radio" name="inlineRadioOptions" id="inlineRadio1" value="option1"&gt; 1
+&lt;/label&gt;
+&lt;label class="radio-inline"&gt;
+  &lt;input type="radio" name="inlineRadioOptions" id="inlineRadio2" value="option2"&gt; 2
+&lt;/label&gt;
+&lt;label class="radio-inline"&gt;
+  &lt;input type="radio" name="inlineRadioOptions" id="inlineRadio3" value="option3"&gt; 3
+&lt;/label&gt;
+</pre>
+
+<h3>Select Menus</h3>
+
+<p><select class="form-control"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option> </select></p>
+
+<pre>
+&lt;select class="form-control"&gt;
+  &lt;option&gt;1&lt;/option&gt;
+  &lt;option&gt;2&lt;/option&gt;
+  &lt;option&gt;3&lt;/option&gt;
+  &lt;option&gt;4&lt;/option&gt;
+  &lt;option&gt;5&lt;/option&gt;
+&lt;/select&gt;
+</pre>
+
+<p><select class="form-control" multiple="multiple"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option> </select></p>
+
+<pre>
+&lt;select multiple class="form-control"&gt;
+  &lt;option&gt;1&lt;/option&gt;
+  &lt;option&gt;2&lt;/option&gt;
+  &lt;option&gt;3&lt;/option&gt;
+  &lt;option&gt;4&lt;/option&gt;
+  &lt;option&gt;5&lt;/option&gt;
+&lt;/select&gt;
+</pre>
+
+<h3>Static Control</h3>
+<form class="form-horizontal">
+  <div class="form-group">
+    <label class="col-sm-2 control-label">Email</label>
+    <div class="col-sm-10">
+      <p class="form-control-static">email@example.com</p>
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="inputPassword" class="col-sm-2 control-label">Password</label>
+    <div class="col-sm-10">
+      <input type="password" class="form-control" id="inputPassword" placeholder="Password">
+    </div>
+  </div>
+</form>
+
+<pre>
+&lt;form class="form-horizontal"&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label class="col-sm-2 control-label"&gt;Email&lt;/label&gt;
+    &lt;div class="col-sm-10"&gt;
+      &lt;p class="form-control-static"&gt;email@example.com&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="inputPassword" class="col-sm-2 control-label"&gt;Password&lt;/label&gt;
+    &lt;div class="col-sm-10"&gt;
+      &lt;input type="password" class="form-control" id="inputPassword" placeholder="Password"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+</pre>
+
+<form class="form-inline">
+  <div class="form-group">
+    <label class="sr-only">Email</label>
+    <p class="form-control-static">email@example.com</p>
+  </div>
+  <div class="form-group">
+    <label for="inputPassword2" class="sr-only">Password</label>
+    <input type="password" class="form-control" id="inputPassword2" placeholder="Password">
+  </div>
+  <button type="submit" class="btn btn-default">Confirm identity</button>
+</form>
+
+<pre>
+&lt;form class="form-inline"&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label class="sr-only"&gt;Email&lt;/label&gt;
+    &lt;p class="form-control-static"&gt;email@example.com&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="inputPassword2" class="sr-only"&gt;Password&lt;/label&gt;
+    &lt;input type="password" class="form-control" id="inputPassword2" placeholder="Password"&gt;
+  &lt;/div&gt;
+  &lt;button type="submit" class="btn btn-default"&gt;Confirm identity&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+
+<h3>Disabled Input Field State</h3>
+<input class="form-control" id="disabledInput" type="text" placeholder="Disabled input here..." disabled>
+<pre>&lt;input class="form-control" id="disabledInput" type="text" placeholder="Disabled input here..." disabled&gt;</pre>
+
+<h3>Disabled Fieldsets</h3>
+<form>
+  <fieldset disabled>
+    <div class="form-group">
+      <label for="disabledTextInput">Disabled input</label>
+      <input type="text" id="disabledTextInput" class="form-control" placeholder="Disabled input">
+    </div>
+    <div class="form-group">
+      <label for="disabledSelect">Disabled select menu</label>
+      <select id="disabledSelect" class="form-control">
+        <option>Disabled select</option>
+      </select>
+    </div>
+    <div class="checkbox">
+      <label>
+        <input type="checkbox"> Can't check this
+      </label>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </fieldset>
+</form>
+
+<pre>
+&lt;form&gt;
+  &lt;fieldset disabled&gt;
+    &lt;div class="form-group"&gt;
+      &lt;label for="disabledTextInput"&gt;Disabled input&lt;/label&gt;
+      &lt;input type="text" id="disabledTextInput" class="form-control" placeholder="Disabled input"&gt;
+    &lt;/div&gt;
+    &lt;div class="form-group"&gt;
+      &lt;label for="disabledSelect"&gt;Disabled select menu&lt;/label&gt;
+      &lt;select id="disabledSelect" class="form-control"&gt;
+        &lt;option&gt;Disabled select&lt;/option&gt;
+      &lt;/select&gt;
+    &lt;/div&gt;
+    &lt;div class="checkbox"&gt;
+      &lt;label&gt;
+        &lt;input type="checkbox"&gt; Can't check this
+      &lt;/label&gt;
+    &lt;/div&gt;
+    &lt;button type="submit" class="btn btn-primary"&gt;Submit&lt;/button&gt;
+  &lt;/fieldset&gt;
+&lt;/form&gt;
 </pre>
 
 ```
