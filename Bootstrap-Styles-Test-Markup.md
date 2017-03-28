@@ -101,9 +101,7 @@ Code is based on snippets available at http://getbootstrap.com/css/
 <h2>Transformation</h2>
 
 <p class="text-lowercase">Lowercased text.</p>
-
 <p class="text-uppercase">Uppercased text.</p>
-
 <p class="text-capitalize">Capitalized text.</p>
 
 <pre>
