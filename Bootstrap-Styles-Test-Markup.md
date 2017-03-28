@@ -1384,13 +1384,18 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Readonly state</h3>
-<input class="form-control" type="text" placeholder="Readonly input here…" readonly>
+
+<p><input class="form-control" placeholder="Readonly input here…" readonly="readonly" type="text" /></p>
+
 <pre>
 &lt;input class="form-control" type="text" placeholder="Readonly input here…" readonly&gt;
 </pre>
 
 <h3>Help Text</h3>
-<form> <div class="form-group"> <label for="inputHelpBlock">Input with help text</label> <input id="inputHelpBlock" class="form-control" aria-describedby="helpBlock"> </div> <span class="help-block" id="helpBlock">A block of help text that breaks onto a new line and may extend beyond one line.</span> </form>
+
+<form>
+<div class="form-group"><label for="inputHelpBlock">Input with help text</label> <input aria-describedby="helpBlock" class="form-control" id="inputHelpBlock" /></div>
+<span class="help-block" id="helpBlock">A block of help text that breaks onto a new line and may extend beyond one line.</span></form>
 
 <pre>
 &lt;form&gt;
@@ -1400,6 +1405,154 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
   &lt;/div&gt; 
   &lt;span class="help-block" id="helpBlock"&gt;A block of help text that breaks onto a new line and may extend beyond one line.&lt;/span&gt; 
 &lt;/form&gt;
+</pre>
+
+<h3>Validation States</h3>
+
+<div class="form-group has-success has-feedback"><label class="control-label" for="inputSuccess2">Input with success</label> <input aria-describedby="inputSuccess2Status" class="form-control" id="inputSuccess2" type="text" /> <span class="sr-only" id="inputSuccess2Status">(success)</span></div>
+
+<div class="form-group has-warning has-feedback"><label class="control-label" for="inputWarning2">Input with warning</label> <input aria-describedby="inputWarning2Status" class="form-control" id="inputWarning2" type="text" /> <span class="sr-only" id="inputWarning2Status">(warning)</span></div>
+
+<div class="form-group has-error has-feedback"><label class="control-label" for="inputError2">Input with error</label> <input aria-describedby="inputError2Status" class="form-control" id="inputError2" type="text" /> <span class="sr-only" id="inputError2Status">(error)</span></div>
+
+<div class="form-group has-success has-feedback"><label class="control-label" for="inputGroupSuccess1">Input group with success</label>
+
+<div class="input-group"><span class="input-group-addon">@</span> <input aria-describedby="inputGroupSuccess1Status" class="form-control" id="inputGroupSuccess1" type="text" /></div>
+<span class="sr-only" id="inputGroupSuccess1Status">(success)</span></div>
+
+<pre>
+&lt;div class="form-group has-success has-feedback"&gt;
+  &lt;label class="control-label" for="inputSuccess2"&gt;Input with success&lt;/label&gt;
+  &lt;input type="text" class="form-control" id="inputSuccess2" aria-describedby="inputSuccess2Status"&gt;
+  &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;span id="inputSuccess2Status" class="sr-only"&gt;(success)&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="form-group has-warning has-feedback"&gt;
+  &lt;label class="control-label" for="inputWarning2"&gt;Input with warning&lt;/label&gt;
+  &lt;input type="text" class="form-control" id="inputWarning2" aria-describedby="inputWarning2Status"&gt;
+  &lt;span class="glyphicon glyphicon-warning-sign form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;span id="inputWarning2Status" class="sr-only"&gt;(warning)&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="form-group has-error has-feedback"&gt;
+  &lt;label class="control-label" for="inputError2"&gt;Input with error&lt;/label&gt;
+  &lt;input type="text" class="form-control" id="inputError2" aria-describedby="inputError2Status"&gt;
+  &lt;span class="glyphicon glyphicon-remove form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;span id="inputError2Status" class="sr-only"&gt;(error)&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="form-group has-success has-feedback"&gt;
+  &lt;label class="control-label" for="inputGroupSuccess1"&gt;Input group with success&lt;/label&gt;
+  &lt;div class="input-group"&gt;
+    &lt;span class="input-group-addon"&gt;@&lt;/span&gt;
+    &lt;input type="text" class="form-control" id="inputGroupSuccess1" aria-describedby="inputGroupSuccess1Status"&gt;
+  &lt;/div&gt;
+  &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;span id="inputGroupSuccess1Status" class="sr-only"&gt;(success)&lt;/span&gt;
+&lt;/div&gt;
+</pre>
+
+<form class="form-horizontal">
+<div class="form-group has-success has-feedback"><label class="control-label col-sm-3" for="inputSuccess3">Input with success</label>
+
+<div class="col-sm-9"><input aria-describedby="inputSuccess3Status" class="form-control" id="inputSuccess3" type="text" /> <span class="sr-only" id="inputSuccess3Status">(success)</span></div>
+</div>
+
+<div class="form-group has-success has-feedback"><label class="control-label col-sm-3" for="inputGroupSuccess2">Input group with success</label>
+
+<div class="col-sm-9">
+<div class="input-group"><span class="input-group-addon">@</span> <input aria-describedby="inputGroupSuccess2Status" class="form-control" id="inputGroupSuccess2" type="text" /></div>
+<span class="sr-only" id="inputGroupSuccess2Status">(success)</span></div>
+</div>
+</form>
+
+<pre>
+&lt;form class="form-horizontal"&gt;
+  &lt;div class="form-group has-success has-feedback"&gt;
+    &lt;label class="control-label col-sm-3" for="inputSuccess3"&gt;Input with success&lt;/label&gt;
+    &lt;div class="col-sm-9"&gt;
+      &lt;input type="text" class="form-control" id="inputSuccess3" aria-describedby="inputSuccess3Status"&gt;
+      &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+      &lt;span id="inputSuccess3Status" class="sr-only"&gt;(success)&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group has-success has-feedback"&gt;
+    &lt;label class="control-label col-sm-3" for="inputGroupSuccess2"&gt;Input group with success&lt;/label&gt;
+    &lt;div class="col-sm-9"&gt;
+      &lt;div class="input-group"&gt;
+        &lt;span class="input-group-addon"&gt;@&lt;/span&gt;
+        &lt;input type="text" class="form-control" id="inputGroupSuccess2" aria-describedby="inputGroupSuccess2Status"&gt;
+      &lt;/div&gt;
+      &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+      &lt;span id="inputGroupSuccess2Status" class="sr-only"&gt;(success)&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+</pre>
+
+<form class="form-inline">
+<div class="form-group has-success has-feedback"><label class="control-label" for="inputSuccess4">Input with success</label> <input aria-describedby="inputSuccess4Status" class="form-control" id="inputSuccess4" type="text" /> <span class="sr-only" id="inputSuccess4Status">(success)</span></div>
+</form>
+
+<form class="form-inline">
+<div class="form-group has-success has-feedback"><label class="control-label" for="inputGroupSuccess3">Input group with success</label>
+
+<div class="input-group"><span class="input-group-addon">@</span> <input aria-describedby="inputGroupSuccess3Status" class="form-control" id="inputGroupSuccess3" type="text" /></div>
+<span class="sr-only" id="inputGroupSuccess3Status">(success)</span></div>
+</form>
+
+<pre>
+&lt;form class="form-inline"&gt;
+  &lt;div class="form-group has-success has-feedback"&gt;
+    &lt;label class="control-label" for="inputSuccess4"&gt;Input with success&lt;/label&gt;
+    &lt;input type="text" class="form-control" id="inputSuccess4" aria-describedby="inputSuccess4Status"&gt;
+    &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+    &lt;span id="inputSuccess4Status" class="sr-only"&gt;(success)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+&lt;form class="form-inline"&gt;
+  &lt;div class="form-group has-success has-feedback"&gt;
+    &lt;label class="control-label" for="inputGroupSuccess3"&gt;Input group with success&lt;/label&gt;
+    &lt;div class="input-group"&gt;
+      &lt;span class="input-group-addon"&gt;@&lt;/span&gt;
+      &lt;input type="text" class="form-control" id="inputGroupSuccess3" aria-describedby="inputGroupSuccess3Status"&gt;
+    &lt;/div&gt;
+    &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+    &lt;span id="inputGroupSuccess3Status" class="sr-only"&gt;(success)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+</pre>
+
+<div class="form-group has-success has-feedback">
+  <label class="control-label sr-only" for="inputSuccess5">Hidden label</label>
+  <input type="text" class="form-control" id="inputSuccess5" aria-describedby="inputSuccess5Status">
+  <span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"></span>
+  <span id="inputSuccess5Status" class="sr-only">(success)</span>
+</div>
+<div class="form-group has-success has-feedback">
+  <label class="control-label sr-only" for="inputGroupSuccess4">Input group with success</label>
+  <div class="input-group">
+    <span class="input-group-addon">@</span>
+    <input type="text" class="form-control" id="inputGroupSuccess4" aria-describedby="inputGroupSuccess4Status">
+  </div>
+  <span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"></span>
+  <span id="inputGroupSuccess4Status" class="sr-only">(success)</span>
+</div>
+
+<pre>
+&lt;div class="form-group has-success has-feedback"&gt;
+  &lt;label class="control-label sr-only" for="inputSuccess5"&gt;Hidden label&lt;/label&gt;
+  &lt;input type="text" class="form-control" id="inputSuccess5" aria-describedby="inputSuccess5Status"&gt;
+  &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;span id="inputSuccess5Status" class="sr-only"&gt;(success)&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="form-group has-success has-feedback"&gt;
+  &lt;label class="control-label sr-only" for="inputGroupSuccess4"&gt;Input group with success&lt;/label&gt;
+  &lt;div class="input-group"&gt;
+    &lt;span class="input-group-addon"&gt;@&lt;/span&gt;
+    &lt;input type="text" class="form-control" id="inputGroupSuccess4" aria-describedby="inputGroupSuccess4Status"&gt;
+  &lt;/div&gt;
+  &lt;span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;span id="inputGroupSuccess4Status" class="sr-only"&gt;(success)&lt;/span&gt;
+&lt;/div&gt;
 </pre>
 
 ```
