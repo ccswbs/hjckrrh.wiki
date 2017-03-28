@@ -1,0 +1,571 @@
+# Instructions
+1. Create a Full HTML page
+2. Paste the following code into the Source of the page
+
+# Code
+
+```
+<h1>h1. Bootstrap heading</h1>
+
+<h2>h2. Bootstrap heading</h2>
+
+<h3>h3. Bootstrap heading</h3>
+
+<h4>h4. Bootstrap heading</h4>
+
+<h5>h5. Bootstrap heading</h5>
+
+<h6>h6. Bootstrap heading</h6>
+
+<pre>
+&lt;h1&gt;h1. Bootstrap heading&lt;/h1&gt;
+&lt;h2&gt;h2. Bootstrap heading&lt;/h2&gt;
+&lt;h3&gt;h3. Bootstrap heading&lt;/h3&gt;
+&lt;h4&gt;h4. Bootstrap heading&lt;/h4&gt;
+&lt;h5&gt;h5. Bootstrap heading&lt;/h5&gt;
+&lt;h6&gt;h6. Bootstrap heading&lt;/h6&gt;
+</pre>
+
+<h1>h1. Bootstrap heading <small>Secondary text</small></h1>
+
+<h2>h2. Bootstrap heading <small>Secondary text</small></h2>
+
+<h3>h3. Bootstrap heading <small>Secondary text</small></h3>
+
+<h4>h4. Bootstrap heading <small>Secondary text</small></h4>
+
+<h5>h5. Bootstrap heading <small>Secondary text</small></h5>
+
+<h6>h6. Bootstrap heading <small>Secondary text</small></h6>
+
+<pre>
+&lt;h1&gt;h1. Bootstrap heading &lt;small&gt;Secondary text&lt;/small&gt;&lt;/h1&gt;
+&lt;h2&gt;h2. Bootstrap heading &lt;small&gt;Secondary text&lt;/small&gt;&lt;/h2&gt;
+&lt;h3&gt;h3. Bootstrap heading &lt;small&gt;Secondary text&lt;/small&gt;&lt;/h3&gt;
+&lt;h4&gt;h4. Bootstrap heading &lt;small&gt;Secondary text&lt;/small&gt;&lt;/h4&gt;
+&lt;h5&gt;h5. Bootstrap heading &lt;small&gt;Secondary text&lt;/small&gt;&lt;/h5&gt;
+&lt;h6&gt;h6. Bootstrap heading &lt;small&gt;Secondary text&lt;/small&gt;&lt;/h6&gt;
+</pre>
+
+<h2>Body Copy</h2>
+
+<p>Nullam quis risus eget urna mollis ornare vel eu leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam id dolor id nibh ultricies vehicula.</p>
+
+<p>Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec ullamcorper nulla non metus auctor fringilla. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec ullamcorper nulla non metus auctor fringilla.</p>
+
+<p>Maecenas sed diam eget risus varius blandit sit amet non magna. Donec id elit non mi porta gravida at eget metus. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit.</p>
+
+<pre>
+&lt;p&gt;Nullam quis risus eget urna mollis ornare vel eu leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam id dolor id nibh ultricies vehicula.&lt;/p&gt;
+&lt;p&gt;Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec ullamcorper nulla non metus auctor fringilla. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec ullamcorper nulla non metus auctor fringilla.&lt;/p&gt;
+&lt;p&gt;Maecenas sed diam eget risus varius blandit sit amet non magna. Donec id elit non mi porta gravida at eget metus. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit.&lt;/p&gt;
+</pre>
+
+<h2>Lead</h2>
+
+<p class="lead">Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Duis mollis, est non commodo luctus.</p>
+
+<pre>
+&lt;p class="lead"&gt;Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Duis mollis, est non commodo luctus.&lt;/p&gt;
+</pre>
+
+<h2>Inline elements</h2>
+
+<p>You can use the mark tag to <mark>highlight</mark> text.</p>
+
+<p><del>This line of text is meant to be treated as deleted text.</del></p>
+
+<p><s>This line of text is meant to be treated as no longer accurate.</s></p>
+
+<p><ins>This line of text is meant to be treated as an addition to the document.</ins></p>
+
+<p><u>This line of text will render as underlined</u></p>
+
+<p><small>This line of text is meant to be treated as fine print.</small></p>
+
+<p><strong>rendered as bold text</strong></p>
+
+<p><em>rendered as italicized text</em></p>
+
+<pre>
+&lt;p&gt;You can use the mark tag to &lt;mark&gt;highlight&lt;/mark&gt; text.&lt;/p&gt;
+&lt;p&gt;&lt;del&gt;This line of text is meant to be treated as deleted text.&lt;/del&gt;&lt;/p&gt;
+&lt;p&gt;&lt;s&gt;This line of text is meant to be treated as no longer accurate.&lt;/s&gt;&lt;/p&gt;
+&lt;p&gt;&lt;ins&gt;This line of text is meant to be treated as an addition to the document.&lt;/ins&gt;&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;This line of text will render as underlined&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;This line of text is meant to be treated as fine print.&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;rendered as bold text&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;rendered as italicized text&lt;/em&gt;&lt;/p&gt;
+</pre>
+
+<h2>Alignment</h2>
+
+<p class="text-left">Left aligned text.</p>
+
+<p class="text-center">Center aligned text.</p>
+
+<p class="text-right">Right aligned text.</p>
+
+<p class="text-justify">Justified text.</p>
+
+<p class="text-nowrap">No wrap text.</p>
+
+<pre>
+&lt;p class="text-left"&gt;Left aligned text.&lt;/p&gt;
+&lt;p class="text-center"&gt;Center aligned text.&lt;/p&gt;
+&lt;p class="text-right"&gt;Right aligned text.&lt;/p&gt;
+&lt;p class="text-justify"&gt;Justified text.&lt;/p&gt;
+&lt;p class="text-nowrap"&gt;No wrap text.&lt;/p&gt;</pre>
+
+<h2>Transformation</h2>
+
+<p class="text-lowercase">Lowercased text.</p>
+
+<p class="text-uppercase">Uppercased text.</p>
+
+<p class="text-capitalize">Capitalized text.</p>
+
+<pre>
+&lt;p class="text-lowercase"&gt;Lowercased text.&lt;/p&gt;
+&lt;p class="text-uppercase"&gt;Uppercased text.&lt;/p&gt;
+&lt;p class="text-capitalize"&gt;Capitalized text.&lt;/p&gt;</pre>
+
+<h2>Abbreviations</h2>
+
+<p>An abbreviation of the word attribute is <abbr title="attribute">attr</abbr></p>
+
+<p><abbr class="initialism" title="HyperText Markup Language">HTML</abbr> is the best thing since sliced bread</p>
+
+<pre>
+&lt;p&gt;An abbreviation of the word attribute is &lt;abbr title="attribute"&gt;attr&lt;/abbr&gt;&lt;/p&gt;
+&lt;p&gt;&lt;abbr class="initialism" title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt; is the best thing since sliced bread&lt;/p&gt;
+</pre>
+
+<h2>Addresses</h2>
+
+<address><strong>Twitter, Inc.</strong><br />
+1355 Market Street, Suite 900<br />
+San Francisco, CA 94103<br />
+<abbr title="Phone">P:</abbr> (123) 456-7890</address>
+
+<address><strong>Full Name</strong><br />
+<a href="mailto:#">first.last@example.com</a></address>
+
+<pre>
+&lt;address&gt;&lt;strong&gt;Twitter, Inc.&lt;/strong&gt;&lt;br /&gt;
+1355 Market Street, Suite 900&lt;br /&gt;
+San Francisco, CA 94103&lt;br /&gt;
+
+&lt;abbr title="Phone"&gt;P:&lt;/abbr&gt; (123) 456-7890&lt;/address&gt;
+&lt;address&gt;&lt;strong&gt;Full Name&lt;/strong&gt;&lt;br /&gt;
+&lt;a href="mailto:#"&gt;first.last@example.com&lt;/a&gt;&lt;/address&gt;
+</pre>
+
+<h2>Blockquotes</h2>
+
+<h3>Default</h3>
+
+<blockquote>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+</blockquote>
+
+<pre>
+&lt;blockquote&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.&lt;/p&gt;
+&lt;/blockquote&gt;
+</pre>
+
+<h3>Blockquote Options</h3>
+
+<blockquote>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+
+<footer>Someone famous in <cite title="Source Title">Source Title</cite></footer>
+</blockquote>
+
+<pre>
+&lt;blockquote&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.&lt;/p&gt;
+&lt;footer&gt;Someone famous in &lt;cite title="Source Title"&gt;Source Title&lt;/cite&gt;&lt;/footer&gt;
+&lt;/blockquote&gt;
+</pre>
+
+<h3>Alternate Displays</h3>
+
+<blockquote class="blockquote-reverse">
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+
+<footer>
+<p>Someone famous in <cite title="Source Title">Source Title</cite></p>
+</footer>
+</blockquote>
+
+<pre>
+&lt;blockquote class="blockquote-reverse"&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.&lt;/p&gt;
+&lt;footer&gt;Someone famous in &lt;cite title="Source Title"&gt;Source Title&lt;/cite&gt;&lt;/footer&gt;
+&lt;/blockquote&gt;
+</pre>
+
+<h2>Lists</h2>
+
+<h3>Unordered List</h3>
+
+<ul>
+	<li>Lorem ipsum dolor sit amet</li>
+	<li>Consectetur adipiscing elit</li>
+	<li>Integer molestie lorem at massa</li>
+	<li>Facilisis in pretium nisl aliquet</li>
+	<li>Nulla volutpat aliquam velit
+	<ul>
+		<li>Phasellus iaculis neque</li>
+		<li>Purus sodales ultricies</li>
+		<li>Vestibulum laoreet porttitor sem</li>
+		<li>Ac tristique libero volutpat at</li>
+	</ul>
+	</li>
+	<li>Faucibus porta lacus fringilla vel</li>
+	<li>Aenean sit amet erat nunc</li>
+	<li>Eget porttitor lorem</li>
+</ul>
+
+<pre>
+&lt;ul&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Lorem ipsum dolor sit amet&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Consectetur adipiscing elit&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Integer molestie lorem at massa&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Facilisis in pretium nisl aliquet&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Nulla volutpat aliquam velit
+&nbsp;&nbsp; &nbsp;&lt;ul&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Phasellus iaculis neque&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Purus sodales ultricies&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Vestibulum laoreet porttitor sem&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Ac tristique libero volutpat at&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;/ul&gt;
+&nbsp;&nbsp; &nbsp;&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Faucibus porta lacus fringilla vel&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Aenean sit amet erat nunc&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Eget porttitor lorem&lt;/li&gt;
+&lt;/ul&gt;&nbsp;
+</pre>
+
+<h3>Ordered List</h3>
+
+<ol>
+	<li>Lorem ipsum dolor sit amet</li>
+	<li>Consectetur adipiscing elit</li>
+	<li>Integer molestie lorem at massa</li>
+	<li>Facilisis in pretium nisl aliquet</li>
+	<li>Nulla volutpat aliquam velit</li>
+	<li>Faucibus porta lacus fringilla vel</li>
+	<li>Aenean sit amet erat nunc</li>
+	<li>Eget porttitor lorem</li>
+</ol>
+
+<pre>
+&lt;ol&gt;
+&lt;li&gt;Lorem ipsum dolor sit amet&lt;/li&gt;
+&lt;li&gt;Consectetur adipiscing elit&lt;/li&gt;
+&lt;li&gt;Integer molestie lorem at massa&lt;/li&gt;
+&lt;li&gt;Facilisis in pretium nisl aliquet&lt;/li&gt;
+&lt;li&gt;Nulla volutpat aliquam velit&lt;/li&gt;
+&lt;li&gt;Faucibus porta lacus fringilla vel&lt;/li&gt;
+&lt;li&gt;Aenean sit amet erat nunc&lt;/li&gt;
+&lt;li&gt;Eget porttitor lorem&lt;/li&gt;
+&lt;/ol&gt;&nbsp;
+</pre>
+
+<h3>Unstyled List</h3>
+
+<ul class="list-unstyled">
+	<li>Lorem ipsum dolor sit amet</li>
+	<li>Consectetur adipiscing elit</li>
+	<li>Integer molestie lorem at massa</li>
+	<li>Facilisis in pretium nisl aliquet</li>
+	<li>Nulla volutpat aliquam velit
+	<ul>
+		<li>Phasellus iaculis neque</li>
+		<li>Purus sodales ultricies</li>
+		<li>Vestibulum laoreet porttitor sem</li>
+		<li>Ac tristique libero volutpat at</li>
+	</ul>
+	</li>
+	<li>Faucibus porta lacus fringilla vel</li>
+	<li>Aenean sit amet erat nunc</li>
+	<li>Eget porttitor lorem</li>
+</ul>
+
+<pre>
+&lt;ul class="list-unstyled"&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Lorem ipsum dolor sit amet&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Consectetur adipiscing elit&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Integer molestie lorem at massa&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Facilisis in pretium nisl aliquet&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Nulla volutpat aliquam velit
+&nbsp;&nbsp; &nbsp;&lt;ul&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Phasellus iaculis neque&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Purus sodales ultricies&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Vestibulum laoreet porttitor sem&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;li&gt;Ac tristique libero volutpat at&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;/ul&gt;
+&nbsp;&nbsp; &nbsp;&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Faucibus porta lacus fringilla vel&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Aenean sit amet erat nunc&lt;/li&gt;
+&nbsp;&nbsp; &nbsp;&lt;li&gt;Eget porttitor lorem&lt;/li&gt;
+&lt;/ul&gt;&nbsp;
+</pre>
+
+<h3>Inline List</h3>
+
+<ul class="list-inline">
+	<li>Lorem ipsum</li>
+	<li>Phasellus iaculis</li>
+	<li>Nulla volutpat</li>
+</ul>
+
+<pre>
+&lt;ul class="list-inline"&gt;
+&lt;li&gt;Lorem ipsum&lt;/li&gt;
+&lt;li&gt;Phasellus iaculis&lt;/li&gt;
+&lt;li&gt;Nulla volutpat&lt;/li&gt;
+&lt;/ul&gt;&nbsp;
+</pre>
+
+<h3>Description List</h3>
+
+<dl>
+	<dt>Description lists</dt>
+	<dd>A description list is perfect for defining terms.</dd>
+	<dt>Euismod</dt>
+	<dd>Vestibulum id ligula porta felis euismod semper eget lacinia odio sem nec elit.</dd>
+	<dd>Donec id elit non mi porta gravida at eget metus.</dd>
+	<dt>Malesuada porta</dt>
+	<dd>Etiam porta sem malesuada magna mollis euismod.</dd>
+</dl>
+
+<pre>
+&lt;dl&gt;
+&lt;dt&gt;Description lists&lt;/dt&gt;
+&lt;dd&gt;A description list is perfect for defining terms.&lt;/dd&gt;
+&lt;dt&gt;Euismod&lt;/dt&gt;
+&lt;dd&gt;Vestibulum id ligula porta felis euismod semper eget lacinia odio sem nec elit.&lt;/dd&gt;
+&lt;dd&gt;Donec id elit non mi porta gravida at eget metus.&lt;/dd&gt;
+&lt;dt&gt;Malesuada porta&lt;/dt&gt;
+&lt;dd&gt;Etiam porta sem malesuada magna mollis euismod.&lt;/dd&gt;
+&lt;/dl&gt;&nbsp;
+</pre>
+
+<h3>Horizontal Description List</h3>
+
+<dl class="dl-horizontal">
+	<dt>Description lists</dt>
+	<dd>A description list is perfect for defining terms.</dd>
+	<dt>Euismod</dt>
+	<dd>Vestibulum id ligula porta felis euismod semper eget lacinia odio sem nec elit.</dd>
+	<dd>Donec id elit non mi porta gravida at eget metus.</dd>
+	<dt>Malesuada porta</dt>
+	<dd>Etiam porta sem malesuada magna mollis euismod.</dd>
+</dl>
+
+<pre>
+&lt;dl class="dl-horizontal"&gt;
+&lt;dt&gt;Description lists&lt;/dt&gt;
+&lt;dd&gt;A description list is perfect for defining terms.&lt;/dd&gt;
+&lt;dt&gt;Euismod&lt;/dt&gt;
+&lt;dd&gt;Vestibulum id ligula porta felis euismod semper eget lacinia odio sem nec elit.&lt;/dd&gt;
+&lt;dd&gt;Donec id elit non mi porta gravida at eget metus.&lt;/dd&gt;
+&lt;dt&gt;Malesuada porta&lt;/dt&gt;
+&lt;dd&gt;Etiam porta sem malesuada magna mollis euismod.&lt;/dd&gt;
+&lt;/dl&gt;&nbsp;
+</pre>
+
+<h2>Code</h2>
+
+<h3>Inline</h3>
+
+<p>For example, <code>&lt;this code section&gt;</code> should be wrapped as inline.</p>
+
+<pre>
+&lt;p&gt;For example, &lt;code&gt;&amp;lt;this code section&amp;gt;&lt;/code&gt; should be wrapped as inline.&lt;/p&gt;
+</pre>
+
+<h3>User Input</h3>
+
+<p>To switch directories, type <kbd>cd</kbd> followed by the name of the directory.<br />
+To edit settings, press <kbd><kbd>ctrl</kbd> + <kbd>,</kbd></kbd></p>
+
+<pre>
+To switch directories, type &lt;kbd&gt;cd&lt;/kbd&gt; followed by the name of the directory.&lt;br&gt;
+To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt;/kbd&gt;&lt;/kbd&gt;
+</pre>
+
+<h3>Basic Block</h3>
+
+<pre>
+&lt;p&gt;Sample text here...&lt;/p&gt;</pre>
+
+<pre>
+&lt;pre&gt;&amp;lt;p&amp;gt;Sample text here...&amp;lt;/p&amp;gt;&lt;/pre&gt;
+</pre>
+
+<pre class="pre-scrollable">
+&lt;p&gt;Sample text here...&lt;/p&gt;</pre>
+
+<pre>
+&lt;pre class="pre-scrollable"&gt;&amp;lt;p&amp;gt;Sample text here...&amp;lt;/p&amp;gt;&lt;/pre&gt;
+</pre>
+
+<h3>Variables</h3>
+
+<p><var>y</var> = <var>m</var><var>x</var> + <var>b</var></p>
+
+<pre>
+&lt;var&gt;y&lt;/var&gt; = &lt;var&gt;m&lt;/var&gt;&lt;var&gt;x&lt;/var&gt; + &lt;var&gt;b&lt;/var&gt;
+</pre>
+
+<h3>Sample Output</h3>
+
+<p><samp>This text is meant to be treated as sample output from a computer program.</samp></p>
+
+<pre>
+&lt;samp&gt;This text is meant to be treated as sample output from a computer program.&lt;/samp&gt;
+</pre>
+
+<h2>Tables</h2>
+
+<h3>Default</h3>
+
+<table class="table">
+	<caption>Optional table caption.</caption>
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
+
+<pre>
+&lt;table class="table"&gt;
+  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
+  &lt;thead&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th&gt;#&lt;/th&gt;
+&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Username&lt;/th&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp; &lt;/thead&gt;
+&nbsp; &lt;tbody&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
+&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
+&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
+      &lt;td&gt;Thornton&lt;/td&gt;
+      &lt;td&gt;@fat&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
+&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
+&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&nbsp;</pre>
+
+<h3>Striped</h3>
+
+<table class="table table-striped">
+	<caption>Optional table caption.</caption>
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
+
+<pre>
+&lt;table class="table table-striped"&gt;
+  &lt;caption&gt;Optional table caption.&lt;/caption&gt;
+  &lt;thead&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th&gt;#&lt;/th&gt;
+&nbsp;     &lt;th&gt;First Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Last Name&lt;/th&gt;
+&nbsp;     &lt;th&gt;Username&lt;/th&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp; &lt;/thead&gt;
+&nbsp; &lt;tbody&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;1&lt;/th&gt;
+&nbsp;     &lt;td&gt;Mark&lt;/td&gt;
+&nbsp;     &lt;td&gt;Otto&lt;/td&gt;
+&nbsp;     &lt;td&gt;@mdo&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;2&lt;/th&gt;
+&nbsp;     &lt;td&gt;Jacob&lt;/td&gt;
+      &lt;td&gt;Thornton&lt;/td&gt;
+      &lt;td&gt;@fat&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+&nbsp;   &lt;tr&gt;
+&nbsp;     &lt;th scope="row"&gt;3&lt;/th&gt;
+&nbsp;     &lt;td&gt;Larry&lt;/td&gt;
+&nbsp;     &lt;td&gt;the Bird&lt;/td&gt;
+&nbsp;     &lt;td&gt;@twitter&lt;/td&gt;
+&nbsp;   &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&nbsp;</pre>
+
+
+```
