@@ -4,6 +4,8 @@ Code is based on snippets available at http://getbootstrap.com/css/
 1. Create a Full HTML page
 2. Paste the following code into the Source of the page
 
+**Note:** If adding to the markup, please add the new code to the *bottom* of the code snippet instead of pasting over the full code snippet. This is to avoid introducing changes to the markup that may result from CKEditor filters (eg. separating a grouped link into two separate links).
+
 # Code
 
 ```
@@ -784,55 +786,55 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 	<tbody>
 		<tr class="active">
 			<th scope="row">1</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr>
 			<th scope="row">2</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr class="success">
 			<th scope="row">3</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr>
 			<th scope="row">4</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr class="info">
 			<th scope="row">5</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr>
 			<th scope="row">6</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr class="warning">
 			<th scope="row">7</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr>
 			<th scope="row">8</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
 		<tr class="danger">
 			<th scope="row">9</th>
-			<td>Column content</td>
+			<td><a href="#">Test link</a>Column content</td>
 			<td>Column content</td>
 			<td>Column content</td>
 		</tr>
