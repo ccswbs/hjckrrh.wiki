@@ -2005,4 +2005,70 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;/nav&gt;
 </pre>
 
+<h3>Sizing</h3>
+
+<nav aria-label="Page navigation">
+<ul class="pagination pagination-lg">
+	<li><a aria-label="Previous" href="#"><span aria-hidden="true">«</span> </a></li>
+	<li><a href="#">1</a></li>
+	<li><a href="#">2</a></li>
+	<li><a href="#">3</a></li>
+	<li><a href="#">4</a></li>
+	<li><a href="#">5</a></li>
+	<li><a aria-label="Next" href="#"><span aria-hidden="true">»</span> </a></li>
+</ul>
+</nav>
+
+<nav aria-label="Page navigation">
+<ul class="pagination pagination-sm">
+	<li><a aria-label="Previous" href="#"><span aria-hidden="true">«</span> </a></li>
+	<li><a href="#">1</a></li>
+	<li><a href="#">2</a></li>
+	<li><a href="#">3</a></li>
+	<li><a href="#">4</a></li>
+	<li><a href="#">5</a></li>
+	<li><a aria-label="Next" href="#"><span aria-hidden="true">»</span> </a></li>
+</ul>
+</nav>
+
+<pre>
+&lt;nav aria-label="..."&gt;&lt;ul class="pagination pagination-lg"&gt;...&lt;/ul&gt;&lt;/nav&gt;
+&lt;nav aria-label="..."&gt;&lt;ul class="pagination"&gt;...&lt;/ul&gt;&lt;/nav&gt;
+&lt;nav aria-label="..."&gt;&lt;ul class="pagination pagination-sm"&gt;...&lt;/ul&gt;&lt;/nav&gt;
+</pre>
+
+<h3>Pagers</h3>
+
+<nav>
+<ul class="pager">
+	<li><a href="#">Previous</a></li>
+	<li><a href="#">Next</a></li>
+</ul>
+</nav>
+
+<pre>
+&lt;nav&gt;
+  &lt;ul class="pager"&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Previous&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Next&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+</pre>
+
+<nav>
+<ul class="pager">
+	<li class="previous"><a href="#"><span aria-hidden="true">←</span> Older</a></li>
+	<li class="next"><a href="#">Newer <span aria-hidden="true">→</span></a></li>
+</ul>
+</nav>
+
+<pre>
+&lt;nav aria-label="..."&gt;
+  &lt;ul class="pager"&gt;
+    &lt;li class="previous"&gt;&lt;a href="#"&gt;&lt;span aria-hidden="true"&gt;←&lt;/span&gt; Older&lt;/a&gt;&lt;/li&gt;
+    &lt;li class="next"&gt;&lt;a href="#"&gt;Newer &lt;span aria-hidden="true"&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+</pre>
+
 ```
