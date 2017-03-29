@@ -2161,10 +2161,14 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h2>Alerts</h2>
-<div class="alert alert-success" role="alert"> <strong>Well done!</strong> You successfully read this important alert message. </div> 
-<div class="alert alert-info" role="alert"> <strong>Heads up!</strong> This alert needs your attention, but it's not super important. </div> 
-<div class="alert alert-warning" role="alert"> <strong>Warning!</strong> Better check yourself, you're not looking too good. </div> 
-<div class="alert alert-danger" role="alert"> <strong>Oh snap!</strong> Change a few things up and try submitting again. </div> 
+
+<div class="alert alert-success" role="alert"><strong>Well done!</strong> You successfully read this important alert message.</div>
+
+<div class="alert alert-info" role="alert"><strong>Heads up!</strong> This alert needs your attention, but it's not super important.</div>
+
+<div class="alert alert-warning" role="alert"><strong>Warning!</strong> Better check yourself, you're not looking too good.</div>
+
+<div class="alert alert-danger" role="alert"><strong>Oh snap!</strong> Change a few things up and try submitting again.</div>
 
 <pre>
 &lt;div class="alert alert-success" role="alert"&gt;...&lt;/div&gt;
@@ -2173,23 +2177,24 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;div class="alert alert-danger" role="alert"&gt;...&lt;/div&gt;
 </pre>
 
-<div class="alert alert-warning alert-dismissible" role="alert">
-  <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-  <strong>Warning!</strong> Better check yourself, you're not looking too good.
-</div>
+<div class="alert alert-warning alert-dismissible" role="alert"><button aria-label="Close" class="close" data-dismiss="alert" type="button"><span aria-hidden="true">×</span></button><strong>Warning!</strong> Better check yourself, you're not looking too good.</div>
 
 <pre>
 &lt;div class="alert alert-warning alert-dismissible" role="alert"&gt;
-  &lt;button type="button" class="close" data-dismiss="alert" aria-label="Close"&gt;&lt;span aria-hidden="true"&gt;&times;&lt;/span&gt;&lt;/button&gt;
+  &lt;button type="button" class="close" data-dismiss="alert" aria-label="Close"&gt;&lt;span aria-hidden="true"&gt;×&lt;/span&gt;&lt;/button&gt;
   &lt;strong&gt;Warning!&lt;/strong&gt; Better check yourself, you're not looking too good.
 &lt;/div&gt;
 </pre>
 
 <h3>Links in alerts</h3>
-<div class="alert alert-success" role="alert"> <strong>Well done!</strong> You successfully read <a href="#" class="alert-link">this important alert message</a>. </div> 
-<div class="alert alert-info" role="alert"> <strong>Heads up!</strong> This <a href="#" class="alert-link">alert needs your attention</a>, but it's not super important. </div> 
-<div class="alert alert-warning" role="alert"> <strong>Warning!</strong> Better check yourself, you're <a href="#" class="alert-link">not looking too good</a>. </div> 
-<div class="alert alert-danger" role="alert"> <strong>Oh snap!</strong> <a href="#" class="alert-link">Change a few things up</a> and try submitting again. </div>
+
+<div class="alert alert-success" role="alert"><strong>Well done!</strong> You successfully read <a class="alert-link" href="#">this important alert message</a>.</div>
+
+<div class="alert alert-info" role="alert"><strong>Heads up!</strong> This <a class="alert-link" href="#">alert needs your attention</a>, but it's not super important.</div>
+
+<div class="alert alert-warning" role="alert"><strong>Warning!</strong> Better check yourself, you're <a class="alert-link" href="#">not looking too good</a>.</div>
+
+<div class="alert alert-danger" role="alert"><strong>Oh snap!</strong> <a class="alert-link" href="#">Change a few things up</a> and try submitting again.</div>
 
 <pre>
 &lt;div class="alert alert-success" role="alert"&gt;
@@ -2207,11 +2212,11 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h2>Progress Bars</h2>
+
 <div class="progress">
-  <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;">
-    60%
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="60" class="progress-bar" role="progressbar" style="width: 60%;">60%</div>
 </div>
+
 <pre>
 &lt;div class="progress"&gt;
   &lt;div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;"&gt;
@@ -2221,15 +2226,13 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <div class="progress">
-  <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em;">
-    0%
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="progress-bar" role="progressbar" style="min-width: 2em;">0%</div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar" role="progressbar" aria-valuenow="2" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em; width: 2%;">
-    2%
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="2" class="progress-bar" role="progressbar" style="min-width: 2em; width: 2%;">2%</div>
 </div>
+
 <pre>
 &lt;div class="progress"&gt;
   &lt;div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em;"&gt;
@@ -2244,25 +2247,21 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <div class="progress">
-  <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%">
-    <span class="sr-only">40% Complete (success)</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="40" class="progress-bar progress-bar-success" role="progressbar" style="width: 40%"><span class="sr-only">40% Complete (success)</span></div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar progress-bar-info" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%">
-    <span class="sr-only">20% Complete</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="20" class="progress-bar progress-bar-info" role="progressbar" style="width: 20%"><span class="sr-only">20% Complete</span></div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar progress-bar-warning" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%">
-    <span class="sr-only">60% Complete (warning)</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="60" class="progress-bar progress-bar-warning" role="progressbar" style="width: 60%"><span class="sr-only">60% Complete (warning)</span></div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%">
-    <span class="sr-only">80% Complete (danger)</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="80" class="progress-bar progress-bar-danger" role="progressbar" style="width: 80%"><span class="sr-only">80% Complete (danger)</span></div>
 </div>
+
 <pre>
 &lt;div class="progress"&gt;
   &lt;div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%"&gt;
@@ -2287,24 +2286,19 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <div class="progress">
-  <div class="progress-bar progress-bar-success progress-bar-striped" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%">
-    <span class="sr-only">40% Complete (success)</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="40" class="progress-bar progress-bar-success progress-bar-striped" role="progressbar" style="width: 40%"><span class="sr-only">40% Complete (success)</span></div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar progress-bar-info progress-bar-striped" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%">
-    <span class="sr-only">20% Complete</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="20" class="progress-bar progress-bar-info progress-bar-striped" role="progressbar" style="width: 20%"><span class="sr-only">20% Complete</span></div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar progress-bar-warning progress-bar-striped" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%">
-    <span class="sr-only">60% Complete (warning)</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="60" class="progress-bar progress-bar-warning progress-bar-striped" role="progressbar" style="width: 60%"><span class="sr-only">60% Complete (warning)</span></div>
 </div>
+
 <div class="progress">
-  <div class="progress-bar progress-bar-danger progress-bar-striped" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%">
-    <span class="sr-only">80% Complete (danger)</span>
-  </div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="80" class="progress-bar progress-bar-danger progress-bar-striped" role="progressbar" style="width: 80%"><span class="sr-only">80% Complete (danger)</span></div>
 </div>
 
 <pre>
@@ -2331,16 +2325,13 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <div class="progress">
-  <div class="progress-bar progress-bar-success" style="width: 35%">
-    <span class="sr-only">35% Complete (success)</span>
-  </div>
-  <div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%">
-    <span class="sr-only">20% Complete (warning)</span>
-  </div>
-  <div class="progress-bar progress-bar-danger" style="width: 10%">
-    <span class="sr-only">10% Complete (danger)</span>
-  </div>
+<div class="progress-bar progress-bar-success" style="width: 35%"><span class="sr-only">35% Complete (success)</span></div>
+
+<div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%"><span class="sr-only">20% Complete (warning)</span></div>
+
+<div class="progress-bar progress-bar-danger" style="width: 10%"><span class="sr-only">10% Complete (danger)</span></div>
 </div>
+
 <pre>
 &lt;div class="progress"&gt;
   &lt;div class="progress-bar progress-bar-success" style="width: 35%"&gt;
@@ -2356,12 +2347,13 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h2>List Group</h2>
+
 <ul class="list-group">
-  <li class="list-group-item"><span class="badge">14</span>Cras justo odio</li>
-  <li class="list-group-item">Dapibus ac facilisis in</li>
-  <li class="list-group-item">Morbi leo risus</li>
-  <li class="list-group-item">Porta ac consectetur ac</li>
-  <li class="list-group-item">Vestibulum at eros</li>
+	<li class="list-group-item"><span class="badge">14</span>Cras justo odio</li>
+	<li class="list-group-item">Dapibus ac facilisis in</li>
+	<li class="list-group-item">Morbi leo risus</li>
+	<li class="list-group-item">Porta ac consectetur ac</li>
+	<li class="list-group-item">Vestibulum at eros</li>
 </ul>
 
 <pre>
@@ -2375,15 +2367,8 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Linked Items</h3>
-<div class="list-group">
-  <a href="#" class="list-group-item active">
-    Cras justo odio
-  </a>
-  <a href="#" class="list-group-item">Dapibus ac facilisis in</a>
-  <a href="#" class="list-group-item">Morbi leo risus</a>
-  <a href="#" class="list-group-item">Porta ac consectetur ac</a>
-  <a href="#" class="list-group-item">Vestibulum at eros</a>
-</div>
+
+<div class="list-group"><a class="list-group-item active" href="#">Cras justo odio </a> <a class="list-group-item" href="#">Dapibus ac facilisis in</a> <a class="list-group-item" href="#">Morbi leo risus</a> <a class="list-group-item" href="#">Porta ac consectetur ac</a> <a class="list-group-item" href="#">Vestibulum at eros</a></div>
 
 <pre>
 &lt;div class="list-group"&gt;
@@ -2398,13 +2383,8 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>List Group Button Items</h3>
-<div class="list-group">
-  <button type="button" class="list-group-item">Cras justo odio</button>
-  <button type="button" class="list-group-item">Dapibus ac facilisis in</button>
-  <button type="button" class="list-group-item">Morbi leo risus</button>
-  <button type="button" class="list-group-item">Porta ac consectetur ac</button>
-  <button type="button" class="list-group-item">Vestibulum at eros</button>
-</div>
+
+<div class="list-group"><button class="list-group-item" type="button">Cras justo odio</button><button class="list-group-item" type="button">Dapibus ac facilisis in</button><button class="list-group-item" type="button">Morbi leo risus</button><button class="list-group-item" type="button">Porta ac consectetur ac</button><button class="list-group-item" type="button">Vestibulum at eros</button></div>
 
 <pre>
 &lt;div class="list-group"&gt;
@@ -2417,15 +2397,8 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Disabled State</h3>
-<div class="list-group">
-  <a href="#" class="list-group-item disabled">
-    Cras justo odio
-  </a>
-  <a href="#" class="list-group-item">Dapibus ac facilisis in</a>
-  <a href="#" class="list-group-item">Morbi leo risus</a>
-  <a href="#" class="list-group-item">Porta ac consectetur ac</a>
-  <a href="#" class="list-group-item">Vestibulum at eros</a>
-</div>
+
+<div class="list-group"><a class="list-group-item disabled" href="#">Cras justo odio </a> <a class="list-group-item" href="#">Dapibus ac facilisis in</a> <a class="list-group-item" href="#">Morbi leo risus</a> <a class="list-group-item" href="#">Porta ac consectetur ac</a> <a class="list-group-item" href="#">Vestibulum at eros</a></div>
 
 <pre>
 &lt;div class="list-group"&gt;
@@ -2440,18 +2413,15 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h3>Contextual Classes</h3>
+
 <ul class="list-group">
-  <li class="list-group-item list-group-item-success">Dapibus ac facilisis in</li>
-  <li class="list-group-item list-group-item-info">Cras sit amet nibh libero</li>
-  <li class="list-group-item list-group-item-warning">Porta ac consectetur ac</li>
-  <li class="list-group-item list-group-item-danger">Vestibulum at eros</li>
+	<li class="list-group-item list-group-item-success">Dapibus ac facilisis in</li>
+	<li class="list-group-item list-group-item-info">Cras sit amet nibh libero</li>
+	<li class="list-group-item list-group-item-warning">Porta ac consectetur ac</li>
+	<li class="list-group-item list-group-item-danger">Vestibulum at eros</li>
 </ul>
-<div class="list-group">
-  <a href="#" class="list-group-item list-group-item-success">Dapibus ac facilisis in</a>
-  <a href="#" class="list-group-item list-group-item-info">Cras sit amet nibh libero</a>
-  <a href="#" class="list-group-item list-group-item-warning">Porta ac consectetur ac</a>
-  <a href="#" class="list-group-item list-group-item-danger">Vestibulum at eros</a>
-</div>
+
+<div class="list-group"><a class="list-group-item list-group-item-success" href="#">Dapibus ac facilisis in</a> <a class="list-group-item list-group-item-info" href="#">Cras sit amet nibh libero</a> <a class="list-group-item list-group-item-warning" href="#">Porta ac consectetur ac</a> <a class="list-group-item list-group-item-danger" href="#">Vestibulum at eros</a></div>
 
 <pre>
 &lt;ul class="list-group"&gt;
@@ -2470,19 +2440,18 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 
 <h3>List Group Custom Content</h3>
 
-<div class="list-group"> 
-	<a href="#" class="list-group-item active"> 
-		<h4 class="list-group-item-heading">List group item heading</h4> 
-		<p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> 
-	</a> 
-	<a href="#" class="list-group-item"> 
-		<h4 class="list-group-item-heading">List group item heading</h4> 
-		<p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> 
-	</a> 
-	<a href="#" class="list-group-item"> 
-		<h4 class="list-group-item-heading">List group item heading</h4> 
-		<p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> 
-	</a> 
+<div class="list-group">
+<h4 class="list-group-item-heading"><a class="list-group-item active" href="#">List group item heading</a></h4>
+
+<p class="list-group-item-text"><a class="list-group-item active" href="#">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</a></p>
+
+<h4 class="list-group-item-heading"><a class="list-group-item" href="#">List group item heading</a></h4>
+
+<p class="list-group-item-text"><a class="list-group-item" href="#">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</a></p>
+
+<h4 class="list-group-item-heading"><a class="list-group-item" href="#">List group item heading</a></h4>
+
+<p class="list-group-item-text"><a class="list-group-item" href="#">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</a></p>
 </div>
 
 <pre>
@@ -2500,6 +2469,135 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 		&lt;p class="list-group-item-text"&gt;Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.&lt;/p&gt; 
 	&lt;/a&gt; 
 &lt;/div&gt;
+</pre>
+
+<h2>Panels</h2>
+<div class="panel panel-default">
+  <div class="panel-body">
+    Basic panel example
+  </div>
+</div>
+
+<pre>
+&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-body"&gt;
+    Basic panel example
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="panel panel-default">
+  <div class="panel-heading">Panel heading without title</div>
+  <div class="panel-body">
+    Panel content
+  </div>
+</div>
+
+<div class="panel panel-default">
+  <div class="panel-heading">
+    <h3 class="panel-title">Panel title</h3>
+  </div>
+  <div class="panel-body">
+    Panel content
+  </div>
+</div>
+
+<pre>
+&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-heading"&gt;Panel heading without title&lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    Panel content
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-heading"&gt;
+    &lt;h3 class="panel-title"&gt;Panel title&lt;/h3&gt;
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    Panel content
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="panel panel-default">
+  <div class="panel-body">
+    Panel content
+  </div>
+  <div class="panel-footer">Panel footer</div>
+</div>
+
+<pre>
+&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-body"&gt;
+    Panel content
+  &lt;/div&gt;
+  &lt;div class="panel-footer"&gt;Panel footer&lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="panel panel-primary"> 
+	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
+	<div class="panel-body"> Panel content </div> 
+</div> 
+<div class="panel panel-success"> 
+	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
+	<div class="panel-body"> Panel content </div> 
+</div> 
+<div class="panel panel-info"> 
+	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
+	<div class="panel-body"> Panel content </div> 
+</div> 
+<div class="panel panel-warning"> 
+	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
+	<div class="panel-body"> Panel content </div> 
+</div> 
+<div class="panel panel-danger"> 
+	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
+	<div class="panel-body"> Panel content </div> 
+</div>
+
+<pre>
+&lt;div class="panel panel-primary"&gt;...&lt;/div&gt;
+&lt;div class="panel panel-success"&gt;...&lt;/div&gt;
+&lt;div class="panel panel-info"&gt;...&lt;/div&gt;
+&lt;div class="panel panel-warning"&gt;...&lt;/div&gt;
+&lt;div class="panel panel-danger"&gt;...&lt;/div&gt;
+</pre>
+
+<div class="panel panel-default"> 
+	<div class="panel-heading">Panel heading</div> 
+	<div class="panel-body"> <p>Some default panel content here. Nulla vitae elit libero, a pharetra augue. Aenean lacinia bibendum nulla sed consectetur. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Nullam id dolor id nibh ultricies vehicula ut id elit.</p> </div> 
+	<table class="table"> 
+		<thead> <tr> <th>#</th> <th>First Name</th> <th>Last Name</th> <th>Username</th> </tr> </thead>
+		 <tbody> <tr> <th scope="row">1</th> <td>Mark</td> <td>Otto</td> <td>@mdo</td> </tr> <tr> <th scope="row">2</th> <td>Jacob</td> <td>Thornton</td> <td>@fat</td> </tr> <tr> <th scope="row">3</th> <td>Larry</td> <td>the Bird</td> <td>@twitter</td> </tr> </tbody> 
+	</table> 
+</div>
+
+<pre>
+&lt;div class="panel panel-default"&gt;
+  &lt;!-- Default panel contents --&gt;
+  &lt;div class="panel-heading"&gt;Panel heading&lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    &lt;p&gt;...&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Table --&gt;
+  &lt;table class="table"&gt;
+    ...
+  &lt;/table&gt;
+&lt;/div&gt;
+</pre>
+
+<h2>Wells</h2>
+<div class="well"> Look, I'm in a well! </div>
+<div class="well well-lg"> Look, I'm in a large well! </div>
+<div class="well well-sm"> Look, I'm in a small well! </div>
+
+<pre>
+&lt;div class="well"&gt; Look, I'm in a well! &lt;/div&gt;
+&lt;div class="well well-lg"&gt; Look, I'm in a large well! &lt;/div&gt;
+&lt;div class="well well-sm"&gt; Look, I'm in a small well! &lt;/div&gt;
 </pre>
 
 ```
