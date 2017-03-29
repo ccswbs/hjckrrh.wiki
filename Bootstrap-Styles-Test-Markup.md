@@ -2071,4 +2071,90 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;/nav&gt;
 </pre>
 
+<nav aria-label="...">
+<ul class="pager">
+	<li class="previous disabled"><a href="#"><span aria-hidden="true">←</span> Older</a></li>
+	<li class="next"><a href="#">Newer <span aria-hidden="true">→</span></a></li>
+</ul>
+</nav>
+
+<pre>
+&lt;nav aria-label="..."&gt;
+  &lt;ul class="pager"&gt;
+    &lt;li class="previous disabled"&gt;&lt;a href="#"&gt;&lt;span aria-hidden="true"&gt;←&lt;/span&gt; Older&lt;/a&gt;&lt;/li&gt;
+    &lt;li class="next"&gt;&lt;a href="#"&gt;Newer &lt;span aria-hidden="true"&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+</pre>
+
+<h2>Labels</h2>
+
+<h1>Example heading <span class="label label-default">New</span></h1>
+
+<h2>Example heading <span class="label label-default">New</span></h2>
+
+<h3>Example heading <span class="label label-default">New</span></h3>
+
+<h4>Example heading <span class="label label-default">New</span></h4>
+
+<h5>Example heading <span class="label label-default">New</span></h5>
+
+<h6>Example heading <span class="label label-default">New</span></h6>
+
+<pre>
+&lt;h3&gt;Example heading &lt;span class="label label-default"&gt;New&lt;/span&gt;&lt;/h3&gt;
+</pre>
+
+<p><span class="label label-default">Default</span> <span class="label label-primary">Primary</span> <span class="label label-success">Success</span> <span class="label label-info">Info</span> <span class="label label-warning">Warning</span> <span class="label label-danger">Danger</span></p>
+
+<pre>
+&lt;span class="label label-default"&gt;Default&lt;/span&gt;
+&lt;span class="label label-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="label label-success"&gt;Success&lt;/span&gt;
+&lt;span class="label label-info"&gt;Info&lt;/span&gt;
+&lt;span class="label label-warning"&gt;Warning&lt;/span&gt;
+&lt;span class="label label-danger"&gt;Danger&lt;/span&gt;
+</pre>
+
+<h2>Badges</h2>
+
+<p><a href="#">Inbox <span class="badge">42</span></a><button class="btn btn-primary" type="button">Messages <span class="badge">4</span></button></p>
+
+<pre>
+&lt;a href="#"&gt;Inbox &lt;span class="badge"&gt;42&lt;/span&gt;&lt;/a&gt;
+
+&lt;button class="btn btn-primary" type="button"&gt;
+  Messages &lt;span class="badge"&gt;4&lt;/span&gt;
+&lt;/button&gt;
+</pre>
+
+<ul class="nav nav-pills" role="tablist">
+  <li role="presentation" class="active"><a href="#">Home <span class="badge">42</span></a></li>
+  <li role="presentation"><a href="#">Profile</a></li>
+  <li role="presentation"><a href="#">Messages <span class="badge">3</span></a></li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-pills" role="tablist"&gt;
+  &lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home &lt;span class="badge"&gt;42&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Profile&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Messages &lt;span class="badge"&gt;3&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<h2>Jumbotron</h2>
+<div class="jumbotron"> 
+	<h1>Hello, world!</h1> 
+	<p>This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.</p> 
+	<p><a href="#" class="btn btn-primary btn-lg" role="button">Learn more</a></p> 
+</div>
+
+<pre>
+&lt;div class="jumbotron"&gt; 
+	&lt;h1&gt;Hello, world!&lt;/h1&gt; 
+	&lt;p&gt;This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.&lt;/p&gt; 
+	&lt;p&gt;&lt;a href="#" class="btn btn-primary btn-lg" role="button"&gt;Learn more&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt;
+</pre>
+
 ```
