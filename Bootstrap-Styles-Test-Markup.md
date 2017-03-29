@@ -2440,19 +2440,7 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 
 <h3>List Group Custom Content</h3>
 
-<div class="list-group">
-<h4 class="list-group-item-heading"><a class="list-group-item active" href="#">List group item heading</a></h4>
-
-<p class="list-group-item-text"><a class="list-group-item active" href="#">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</a></p>
-
-<h4 class="list-group-item-heading"><a class="list-group-item" href="#">List group item heading</a></h4>
-
-<p class="list-group-item-text"><a class="list-group-item" href="#">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</a></p>
-
-<h4 class="list-group-item-heading"><a class="list-group-item" href="#">List group item heading</a></h4>
-
-<p class="list-group-item-text"><a class="list-group-item" href="#">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</a></p>
-</div>
+<div class="list-group"> <a href="#" class="list-group-item active"> <h4 class="list-group-item-heading">List group item heading</h4> <p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> </a> <a href="#" class="list-group-item"> <h4 class="list-group-item-heading">List group item heading</h4> <p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> </a> <a href="#" class="list-group-item"> <h4 class="list-group-item-heading">List group item heading</h4> <p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> </a> </div>
 
 <pre>
 &lt;div class="list-group"&gt; 
@@ -2647,5 +2635,6 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;div class="well well-lg"&gt; Look, I'm in a large well! &lt;/div&gt;
 &lt;div class="well well-sm"&gt; Look, I'm in a small well! &lt;/div&gt;
 </pre>
+
 
 ```
