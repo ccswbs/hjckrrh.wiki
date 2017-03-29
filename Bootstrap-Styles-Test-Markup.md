@@ -2472,10 +2472,9 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h2>Panels</h2>
+
 <div class="panel panel-default">
-  <div class="panel-body">
-    Basic panel example
-  </div>
+<div class="panel-body">Basic panel example</div>
 </div>
 
 <pre>
@@ -2487,19 +2486,17 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <div class="panel panel-default">
-  <div class="panel-heading">Panel heading without title</div>
-  <div class="panel-body">
-    Panel content
-  </div>
+<div class="panel-heading">Panel heading without title</div>
+
+<div class="panel-body">Panel content</div>
 </div>
 
 <div class="panel panel-default">
-  <div class="panel-heading">
-    <h3 class="panel-title">Panel title</h3>
-  </div>
-  <div class="panel-body">
-    Panel content
-  </div>
+<div class="panel-heading">
+<h3 class="panel-title">Panel title</h3>
+</div>
+
+<div class="panel-body">Panel content</div>
 </div>
 
 <pre>
@@ -2521,10 +2518,9 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <div class="panel panel-default">
-  <div class="panel-body">
-    Panel content
-  </div>
-  <div class="panel-footer">Panel footer</div>
+<div class="panel-body">Panel content</div>
+
+<div class="panel-footer">Panel footer</div>
 </div>
 
 <pre>
@@ -2536,25 +2532,44 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;/div&gt;
 </pre>
 
-<div class="panel panel-primary"> 
-	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
-	<div class="panel-body"> Panel content </div> 
-</div> 
-<div class="panel panel-success"> 
-	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
-	<div class="panel-body"> Panel content </div> 
-</div> 
-<div class="panel panel-info"> 
-	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
-	<div class="panel-body"> Panel content </div> 
-</div> 
-<div class="panel panel-warning"> 
-	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
-	<div class="panel-body"> Panel content </div> 
-</div> 
-<div class="panel panel-danger"> 
-	<div class="panel-heading"><h3 class="panel-title">Panel title</h3></div> 
-	<div class="panel-body"> Panel content </div> 
+<div class="panel panel-primary">
+<div class="panel-heading">
+<h3 class="panel-title">Panel title</h3>
+</div>
+
+<div class="panel-body">Panel content</div>
+</div>
+
+<div class="panel panel-success">
+<div class="panel-heading">
+<h3 class="panel-title">Panel title</h3>
+</div>
+
+<div class="panel-body">Panel content</div>
+</div>
+
+<div class="panel panel-info">
+<div class="panel-heading">
+<h3 class="panel-title">Panel title</h3>
+</div>
+
+<div class="panel-body">Panel content</div>
+</div>
+
+<div class="panel panel-warning">
+<div class="panel-heading">
+<h3 class="panel-title">Panel title</h3>
+</div>
+
+<div class="panel-body">Panel content</div>
+</div>
+
+<div class="panel panel-danger">
+<div class="panel-heading">
+<h3 class="panel-title">Panel title</h3>
+</div>
+
+<div class="panel-body">Panel content</div>
 </div>
 
 <pre>
@@ -2565,13 +2580,43 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;div class="panel panel-danger"&gt;...&lt;/div&gt;
 </pre>
 
-<div class="panel panel-default"> 
-	<div class="panel-heading">Panel heading</div> 
-	<div class="panel-body"> <p>Some default panel content here. Nulla vitae elit libero, a pharetra augue. Aenean lacinia bibendum nulla sed consectetur. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Nullam id dolor id nibh ultricies vehicula ut id elit.</p> </div> 
-	<table class="table"> 
-		<thead> <tr> <th>#</th> <th>First Name</th> <th>Last Name</th> <th>Username</th> </tr> </thead>
-		 <tbody> <tr> <th scope="row">1</th> <td>Mark</td> <td>Otto</td> <td>@mdo</td> </tr> <tr> <th scope="row">2</th> <td>Jacob</td> <td>Thornton</td> <td>@fat</td> </tr> <tr> <th scope="row">3</th> <td>Larry</td> <td>the Bird</td> <td>@twitter</td> </tr> </tbody> 
-	</table> 
+<div class="panel panel-default">
+<div class="panel-heading">Panel heading</div>
+
+<div class="panel-body">
+<p>Some default panel content here. Nulla vitae elit libero, a pharetra augue. Aenean lacinia bibendum nulla sed consectetur. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+</div>
+
+<table class="table">
+	<thead>
+		<tr>
+			<th>#</th>
+			<th>First Name</th>
+			<th>Last Name</th>
+			<th>Username</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th scope="row">1</th>
+			<td>Mark</td>
+			<td>Otto</td>
+			<td>@mdo</td>
+		</tr>
+		<tr>
+			<th scope="row">2</th>
+			<td>Jacob</td>
+			<td>Thornton</td>
+			<td>@fat</td>
+		</tr>
+		<tr>
+			<th scope="row">3</th>
+			<td>Larry</td>
+			<td>the Bird</td>
+			<td>@twitter</td>
+		</tr>
+	</tbody>
+</table>
 </div>
 
 <pre>
@@ -2590,9 +2635,12 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h2>Wells</h2>
-<div class="well"> Look, I'm in a well! </div>
-<div class="well well-lg"> Look, I'm in a large well! </div>
-<div class="well well-sm"> Look, I'm in a small well! </div>
+
+<div class="well">Look, I'm in a well!</div>
+
+<div class="well well-lg">Look, I'm in a large well!</div>
+
+<div class="well well-sm">Look, I'm in a small well!</div>
 
 <pre>
 &lt;div class="well"&gt; Look, I'm in a well! &lt;/div&gt;
