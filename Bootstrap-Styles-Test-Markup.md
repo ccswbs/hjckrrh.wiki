@@ -1521,21 +1521,12 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;/form&gt;
 </pre>
 
-<div class="form-group has-success has-feedback">
-  <label class="control-label sr-only" for="inputSuccess5">Hidden label</label>
-  <input type="text" class="form-control" id="inputSuccess5" aria-describedby="inputSuccess5Status">
-  <span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"></span>
-  <span id="inputSuccess5Status" class="sr-only">(success)</span>
-</div>
-<div class="form-group has-success has-feedback">
-  <label class="control-label sr-only" for="inputGroupSuccess4">Input group with success</label>
-  <div class="input-group">
-    <span class="input-group-addon">@</span>
-    <input type="text" class="form-control" id="inputGroupSuccess4" aria-describedby="inputGroupSuccess4Status">
-  </div>
-  <span class="glyphicon glyphicon-ok form-control-feedback" aria-hidden="true"></span>
-  <span id="inputGroupSuccess4Status" class="sr-only">(success)</span>
-</div>
+<div class="form-group has-success has-feedback"><label class="control-label sr-only" for="inputSuccess5">Hidden label</label> <input aria-describedby="inputSuccess5Status" class="form-control" id="inputSuccess5" type="text" /> <span class="sr-only" id="inputSuccess5Status">(success)</span></div>
+
+<div class="form-group has-success has-feedback"><label class="control-label sr-only" for="inputGroupSuccess4">Input group with success</label>
+
+<div class="input-group"><span class="input-group-addon">@</span> <input aria-describedby="inputGroupSuccess4Status" class="form-control" id="inputGroupSuccess4" type="text" /></div>
+<span class="sr-only" id="inputGroupSuccess4Status">(success)</span></div>
 
 <pre>
 &lt;div class="form-group has-success has-feedback"&gt;
@@ -1554,5 +1545,163 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
   &lt;span id="inputGroupSuccess4Status" class="sr-only"&gt;(success)&lt;/span&gt;
 &lt;/div&gt;
 </pre>
+
+<h3>Control Sizing</h3>
+
+<p><input class="form-control input-lg" placeholder=".input-lg" type="text" /> <input class="form-control" placeholder="Default input" type="text" /> <input class="form-control input-sm" placeholder=".input-sm" type="text" /> <select class="form-control input-lg">...</select> <select class="form-control">...</select> <select class="form-control input-sm">...</select></p>
+
+<pre>
+&lt;input class="form-control input-lg" type="text" placeholder=".input-lg"&gt;
+&lt;input class="form-control" type="text" placeholder="Default input"&gt;
+&lt;input class="form-control input-sm" type="text" placeholder=".input-sm"&gt;
+
+&lt;select class="form-control input-lg"&gt;...&lt;/select&gt;
+&lt;select class="form-control"&gt;...&lt;/select&gt;
+&lt;select class="form-control input-sm"&gt;...&lt;/select&gt;
+</pre>
+
+<h3>Horizontal Form Group Sizing</h3>
+
+<form class="form-horizontal">
+<div class="form-group form-group-lg"><label class="col-sm-2 control-label" for="formGroupInputLarge">Large label</label>
+
+<div class="col-sm-10"><input class="form-control" id="formGroupInputLarge" placeholder="Large input" type="text" /></div>
+</div>
+
+<div class="form-group form-group-sm"><label class="col-sm-2 control-label" for="formGroupInputSmall">Small label</label>
+
+<div class="col-sm-10"><input class="form-control" id="formGroupInputSmall" placeholder="Small input" type="text" /></div>
+</div>
+</form>
+
+<pre>
+&lt;form class="form-horizontal"&gt;
+  &lt;div class="form-group form-group-lg"&gt;
+    &lt;label class="col-sm-2 control-label" for="formGroupInputLarge"&gt;Large label&lt;/label&gt;
+    &lt;div class="col-sm-10"&gt;
+      &lt;input class="form-control" type="text" id="formGroupInputLarge" placeholder="Large input"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group form-group-sm"&gt;
+    &lt;label class="col-sm-2 control-label" for="formGroupInputSmall"&gt;Small label&lt;/label&gt;
+    &lt;div class="col-sm-10"&gt;
+      &lt;input class="form-control" type="text" id="formGroupInputSmall" placeholder="Small input"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/form&gt;
+</pre>
+
+<h3>Column Sizing</h3>
+
+<div class="row">
+<div class="col-xs-2"><input class="form-control" placeholder=".col-xs-2" type="text" /></div>
+
+<div class="col-xs-3"><input class="form-control" placeholder=".col-xs-3" type="text" /></div>
+
+<div class="col-xs-4"><input class="form-control" placeholder=".col-xs-4" type="text" /></div>
+</div>
+
+<pre>
+&lt;div class="row"&gt;
+  &lt;div class="col-xs-2"&gt;
+    &lt;input type="text" class="form-control" placeholder=".col-xs-2"&gt;
+  &lt;/div&gt;
+  &lt;div class="col-xs-3"&gt;
+    &lt;input type="text" class="form-control" placeholder=".col-xs-3"&gt;
+  &lt;/div&gt;
+  &lt;div class="col-xs-4"&gt;
+    &lt;input type="text" class="form-control" placeholder=".col-xs-4"&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<h2>Buttons</h2>
+
+<h3>Button Tags</h3>
+
+<p><a class="btn btn-default" href="#" role="button">Link</a><button class="btn btn-default" type="submit">Button</button> <input class="btn btn-default" type="button" value="Input" /> <input class="btn btn-default" type="submit" value="Submit" /></p>
+
+<pre>
+&lt;a class="btn btn-default" href="#" role="button"&gt;Link&lt;/a&gt;
+&lt;button class="btn btn-default" type="submit"&gt;Button&lt;/button&gt;
+&lt;input class="btn btn-default" type="button" value="Input"&gt;
+&lt;input class="btn btn-default" type="submit" value="Submit"&gt;
+</pre>
+
+<h3>Options</h3>
+<!-- Standard button -->
+
+<p><button class="btn btn-default" type="button">Default</button><!-- Provides extra visual weight and identifies the primary action in a set of buttons --><button class="btn btn-primary" type="button">Primary</button><!-- Indicates a successful or positive action --><button class="btn btn-success" type="button">Success</button><!-- Contextual button for informational alert messages --><button class="btn btn-info" type="button">Info</button><!-- Indicates caution should be taken with this action --><button class="btn btn-warning" type="button">Warning</button><!-- Indicates a dangerous or potentially negative action --><button class="btn btn-danger" type="button">Danger</button><!-- Deemphasize a button by making it look like a link while maintaining button behavior --><button class="btn btn-link" type="button">Link</button></p>
+
+<pre>
+&lt;!-- Standard button --&gt;
+&lt;button type="button" class="btn btn-default"&gt;Default&lt;/button&gt;
+
+&lt;!-- Provides extra visual weight and identifies the primary action in a set of buttons --&gt;
+&lt;button type="button" class="btn btn-primary"&gt;Primary&lt;/button&gt;
+
+&lt;!-- Indicates a successful or positive action --&gt;
+&lt;button type="button" class="btn btn-success"&gt;Success&lt;/button&gt;
+
+&lt;!-- Contextual button for informational alert messages --&gt;
+&lt;button type="button" class="btn btn-info"&gt;Info&lt;/button&gt;
+
+&lt;!-- Indicates caution should be taken with this action --&gt;
+&lt;button type="button" class="btn btn-warning"&gt;Warning&lt;/button&gt;
+
+&lt;!-- Indicates a dangerous or potentially negative action --&gt;
+&lt;button type="button" class="btn btn-danger"&gt;Danger&lt;/button&gt;
+
+&lt;!-- Deemphasize a button by making it look like a link while maintaining button behavior --&gt;
+&lt;button type="button" class="btn btn-link"&gt;Link&lt;/button&gt;
+</pre>
+
+<h3>Sizes</h3>
+
+<p><button class="btn btn-primary btn-lg" type="button">Large button</button><button class="btn btn-default btn-lg" type="button">Large button</button></p>
+
+<p><button class="btn btn-primary" type="button">Default button</button><button class="btn btn-default" type="button">Default button</button></p>
+
+<p><button class="btn btn-primary btn-sm" type="button">Small button</button><button class="btn btn-default btn-sm" type="button">Small button</button></p>
+
+<p><button class="btn btn-primary btn-xs" type="button">Extra small button</button><button class="btn btn-default btn-xs" type="button">Extra small button</button></p>
+
+<pre>
+&lt;p&gt;
+  &lt;button type="button" class="btn btn-primary btn-lg"&gt;Large button&lt;/button&gt;
+  &lt;button type="button" class="btn btn-default btn-lg"&gt;Large button&lt;/button&gt;
+&lt;/p&gt;
+&lt;p&gt;
+  &lt;button type="button" class="btn btn-primary"&gt;Default button&lt;/button&gt;
+  &lt;button type="button" class="btn btn-default"&gt;Default button&lt;/button&gt;
+&lt;/p&gt;
+&lt;p&gt;
+  &lt;button type="button" class="btn btn-primary btn-sm"&gt;Small button&lt;/button&gt;
+  &lt;button type="button" class="btn btn-default btn-sm"&gt;Small button&lt;/button&gt;
+&lt;/p&gt;
+&lt;p&gt;
+  &lt;button type="button" class="btn btn-primary btn-xs"&gt;Extra small button&lt;/button&gt;
+  &lt;button type="button" class="btn btn-default btn-xs"&gt;Extra small button&lt;/button&gt;
+&lt;/p&gt;
+</pre>
+
+<h3>Block Level Button</h3>
+
+<p><button class="btn btn-primary btn-lg btn-block" type="button">Block level button</button><button class="btn btn-default btn-lg btn-block" type="button">Block level button</button></p>
+
+<pre>
+&lt;button type="button" class="btn btn-primary btn-lg btn-block"&gt;Block level button&lt;/button&gt;
+&lt;button type="button" class="btn btn-default btn-lg btn-block"&gt;Block level button&lt;/button&gt;
+</pre>
+
+<h3>Active State</h3>
+
+<p><button class="btn btn-primary btn-lg active" type="button">Primary button</button><button class="btn btn-default btn-lg active" type="button">Button</button></p>
+
+<pre>
+&lt;button type="button" class="btn btn-primary btn-lg active"&gt;Primary button&lt;/button&gt;
+&lt;button type="button" class="btn btn-default btn-lg active"&gt;Button&lt;/button&gt;
+</pre>
+
 
 ```
