@@ -1694,7 +1694,7 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;button type="button" class="btn btn-default btn-lg btn-block"&gt;Block level button&lt;/button&gt;
 </pre>
 
-<h3>Active State</h3>
+<h3>Active Button Element</h3>
 
 <p><button class="btn btn-primary btn-lg active" type="button">Primary button</button><button class="btn btn-default btn-lg active" type="button">Button</button></p>
 
@@ -1702,6 +1702,221 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 &lt;button type="button" class="btn btn-primary btn-lg active"&gt;Primary button&lt;/button&gt;
 &lt;button type="button" class="btn btn-default btn-lg active"&gt;Button&lt;/button&gt;
 </pre>
+
+<h3>Active Anchor Element</h3>
+
+<p><a class="btn btn-primary btn-lg active" href="#" role="button">Primary link</a> <a class="btn btn-default btn-lg active" href="#" role="button">Link</a></p>
+
+<pre>
+&lt;&lt;a href="#" class="btn btn-primary btn-lg active" role="button"&gt;Primary link&lt;/a&gt;
+&lt;a href="#" class="btn btn-default btn-lg active" role="button"&gt;Link&lt;/a&gt;
+</pre>
+
+<h3>Disabled Button Element</h3>
+
+<p><button class="btn btn-lg btn-primary" disabled="disabled" type="button">Primary button</button><button class="btn btn-default btn-lg" disabled="disabled" type="button">Button</button></p>
+
+<pre>
+&lt;button type="button" class="btn btn-lg btn-primary" disabled="disabled"&gt;Primary button&lt;/button&gt;
+&lt;button type="button" class="btn btn-default btn-lg" disabled="disabled"&gt;Button&lt;/button&gt;
+</pre>
+
+<h3>Disabled Anchor Element</h3>
+
+<p><a class="btn btn-primary btn-lg disabled" href="#" role="button">Primary link</a> <a class="btn btn-default btn-lg disabled" href="#" role="button">Link</a></p>
+
+<pre>
+&lt;a href="#" class="btn btn-primary btn-lg disabled" role="button"&gt;Primary link&lt;/a&gt;
+&lt;a href="#" class="btn btn-default btn-lg disabled" role="button"&gt;Link&lt;/a&gt;
+</pre>
+
+<h2>Helper Classes</h2>
+
+<h3>Contextual Colours</h3>
+
+<p class="text-muted">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="text-primary">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="text-success">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="text-info">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="text-warning">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="text-danger">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<pre>
+&lt;p class="text-muted"&gt;...&lt;/p&gt;
+&lt;p class="text-primary"&gt;...&lt;/p&gt;
+&lt;p class="text-success"&gt;...&lt;/p&gt;
+&lt;p class="text-info"&gt;...&lt;/p&gt;
+&lt;p class="text-warning"&gt;...&lt;/p&gt;
+&lt;p class="text-danger"&gt;...&lt;/p&gt;
+</pre>
+
+<h3>Contextual Backgrounds</h3>
+
+<p class="bg-primary">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="bg-success">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="bg-info">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="bg-warning">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<p class="bg-danger">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+<pre>
+&lt;p class="bg-primary"&gt;...&lt;/p&gt;
+&lt;p class="bg-success"&gt;...&lt;/p&gt;
+&lt;p class="bg-info"&gt;...&lt;/p&gt;
+&lt;p class="bg-warning"&gt;...&lt;/p&gt;
+&lt;p class="bg-danger"&gt;...&lt;/p&gt;
+</pre>
+
+<h2>Navs</h2>
+
+<h3>Tabs</h3>
+
+<ul class="nav nav-tabs">
+	<li class="active" role="presentation"><a href="#">Home</a></li>
+	<li role="presentation"><a href="#">Profile</a></li>
+	<li role="presentation"><a href="#">Messages</a></li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-tabs"&gt;
+  &lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Profile&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Messages&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<h3>Pills</h3>
+
+<ul class="nav nav-pills">
+	<li class="active" role="presentation"><a href="#">Home</a></li>
+	<li role="presentation"><a href="#">Profile</a></li>
+	<li role="presentation"><a href="#">Messages</a></li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-pills"&gt;
+  &lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Profile&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Messages&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<ul class="nav nav-pills nav-stacked">
+	<li class="active" role="presentation"><a href="#">Home</a></li>
+	<li role="presentation"><a href="#">Profile</a></li>
+	<li role="presentation"><a href="#">Messages</a></li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-pills nav-stacked"&gt;
+  &lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Profile&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Messages&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<h3>Justified Nav</h3>
+
+<ul class="nav nav-pills nav-justified">
+	<li class="active" role="presentation"><a href="#">Home</a></li>
+	<li role="presentation"><a href="#">Profile</a></li>
+	<li role="presentation"><a href="#">Messages</a></li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-pills nav-justified"&gt;
+  &lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Profile&lt;/a&gt;&lt;/li&gt;
+  &lt;li role="presentation"&gt;&lt;a href="#"&gt;Messages&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<h3>Disabled Links</h3>
+
+<ul class="nav nav-pills">
+	<li role="presentation"><a href="#">Clickable link</a></li>
+	<li role="presentation"><a href="#">Clickable link</a></li>
+	<li class="disabled" role="presentation"><a href="#">Disabled link</a></li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-pills"&gt; 
+	&lt;li role="presentation"&gt;&lt;a href="#"&gt;Clickable link&lt;/a&gt;&lt;/li&gt; 
+	&lt;li role="presentation"&gt;&lt;a href="#"&gt;Clickable link&lt;/a&gt;&lt;/li&gt; 
+	&lt;li role="presentation" class="disabled"&gt;&lt;a href="#"&gt;Disabled link&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<h2>Dropdowns</h2>
+
+<ul class="nav nav-tabs">
+	<li class="active" role="presentation"><a href="#">Home</a></li>
+	<li role="presentation"><a href="#">Help</a></li>
+	<li class="dropdown" role="presentation"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">Dropdown </a>
+	<ul class="dropdown-menu">
+		<li><a href="#">Action</a></li>
+		<li><a href="#">Another action</a></li>
+		<li><a href="#">Something else here</a></li>
+		<li class="divider" role="separator">&nbsp;</li>
+		<li><a href="#">Separated link</a></li>
+	</ul>
+	</li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-tabs"&gt; 
+	&lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt; 
+	&lt;li role="presentation"&gt;&lt;a href="#"&gt;Help&lt;/a&gt;&lt;/li&gt; 
+	&lt;li role="presentation" class="dropdown"&gt; &lt;a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"&gt; Dropdown &lt;span class="caret"&gt;&lt;/span&gt; &lt;/a&gt; 
+		&lt;ul class="dropdown-menu"&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Action&lt;/a&gt;&lt;/li&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Another action&lt;/a&gt;&lt;/li&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Something else here&lt;/a&gt;&lt;/li&gt; 
+			&lt;li role="separator" class="divider"&gt;&lt;/li&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Separated link&lt;/a&gt;&lt;/li&gt;
+		&lt;/ul&gt; 
+	&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<ul class="nav nav-pills">
+	<li class="active" role="presentation"><a href="#">Home</a></li>
+	<li role="presentation"><a href="#">Help</a></li>
+	<li class="dropdown" role="presentation"><a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">Dropdown </a>
+	<ul class="dropdown-menu">
+		<li><a href="#">Action</a></li>
+		<li><a href="#">Another action</a></li>
+		<li><a href="#">Something else here</a></li>
+		<li class="divider" role="separator">&nbsp;</li>
+		<li><a href="#">Separated link</a></li>
+	</ul>
+	</li>
+</ul>
+
+<pre>
+&lt;ul class="nav nav-pills"&gt; 
+	&lt;li role="presentation" class="active"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt; 
+	&lt;li role="presentation"&gt;&lt;a href="#"&gt;Help&lt;/a&gt;&lt;/li&gt; 
+	&lt;li role="presentation" class="dropdown"&gt; &lt;a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"&gt; Dropdown &lt;span class="caret"&gt;&lt;/span&gt; &lt;/a&gt; 
+		&lt;ul class="dropdown-menu"&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Action&lt;/a&gt;&lt;/li&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Another action&lt;/a&gt;&lt;/li&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Something else here&lt;/a&gt;&lt;/li&gt; 
+			&lt;li role="separator" class="divider"&gt;&lt;/li&gt; 
+			&lt;li&gt;&lt;a href="#"&gt;Separated link&lt;/a&gt;&lt;/li&gt;
+		&lt;/ul&gt; 
+	&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
 
 
 ```
