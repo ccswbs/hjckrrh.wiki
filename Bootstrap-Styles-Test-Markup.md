@@ -2129,9 +2129,9 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <ul class="nav nav-pills" role="tablist">
-  <li role="presentation" class="active"><a href="#">Home <span class="badge">42</span></a></li>
-  <li role="presentation"><a href="#">Profile</a></li>
-  <li role="presentation"><a href="#">Messages <span class="badge">3</span></a></li>
+	<li class="active" role="presentation"><a href="#">Home <span class="badge">42</span></a></li>
+	<li role="presentation"><a href="#">Profile</a></li>
+	<li role="presentation"><a href="#">Messages <span class="badge">3</span></a></li>
 </ul>
 
 <pre>
@@ -2143,10 +2143,13 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </pre>
 
 <h2>Jumbotron</h2>
-<div class="jumbotron"> 
-	<h1>Hello, world!</h1> 
-	<p>This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.</p> 
-	<p><a href="#" class="btn btn-primary btn-lg" role="button">Learn more</a></p> 
+
+<div class="jumbotron">
+<h1>Hello, world!</h1>
+
+<p>This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.</p>
+
+<p><a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a></p>
 </div>
 
 <pre>
@@ -2154,6 +2157,348 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 	&lt;h1&gt;Hello, world!&lt;/h1&gt; 
 	&lt;p&gt;This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.&lt;/p&gt; 
 	&lt;p&gt;&lt;a href="#" class="btn btn-primary btn-lg" role="button"&gt;Learn more&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt;
+</pre>
+
+<h2>Alerts</h2>
+<div class="alert alert-success" role="alert"> <strong>Well done!</strong> You successfully read this important alert message. </div> 
+<div class="alert alert-info" role="alert"> <strong>Heads up!</strong> This alert needs your attention, but it's not super important. </div> 
+<div class="alert alert-warning" role="alert"> <strong>Warning!</strong> Better check yourself, you're not looking too good. </div> 
+<div class="alert alert-danger" role="alert"> <strong>Oh snap!</strong> Change a few things up and try submitting again. </div> 
+
+<pre>
+&lt;div class="alert alert-success" role="alert"&gt;...&lt;/div&gt;
+&lt;div class="alert alert-info" role="alert"&gt;...&lt;/div&gt;
+&lt;div class="alert alert-warning" role="alert"&gt;...&lt;/div&gt;
+&lt;div class="alert alert-danger" role="alert"&gt;...&lt;/div&gt;
+</pre>
+
+<div class="alert alert-warning alert-dismissible" role="alert">
+  <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+  <strong>Warning!</strong> Better check yourself, you're not looking too good.
+</div>
+
+<pre>
+&lt;div class="alert alert-warning alert-dismissible" role="alert"&gt;
+  &lt;button type="button" class="close" data-dismiss="alert" aria-label="Close"&gt;&lt;span aria-hidden="true"&gt;&times;&lt;/span&gt;&lt;/button&gt;
+  &lt;strong&gt;Warning!&lt;/strong&gt; Better check yourself, you're not looking too good.
+&lt;/div&gt;
+</pre>
+
+<h3>Links in alerts</h3>
+<div class="alert alert-success" role="alert"> <strong>Well done!</strong> You successfully read <a href="#" class="alert-link">this important alert message</a>. </div> 
+<div class="alert alert-info" role="alert"> <strong>Heads up!</strong> This <a href="#" class="alert-link">alert needs your attention</a>, but it's not super important. </div> 
+<div class="alert alert-warning" role="alert"> <strong>Warning!</strong> Better check yourself, you're <a href="#" class="alert-link">not looking too good</a>. </div> 
+<div class="alert alert-danger" role="alert"> <strong>Oh snap!</strong> <a href="#" class="alert-link">Change a few things up</a> and try submitting again. </div>
+
+<pre>
+&lt;div class="alert alert-success" role="alert"&gt;
+  &lt;a href="#" class="alert-link"&gt;...&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+  &lt;a href="#" class="alert-link"&gt;...&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class="alert alert-warning" role="alert"&gt;
+  &lt;a href="#" class="alert-link"&gt;...&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class="alert alert-danger" role="alert"&gt;
+  &lt;a href="#" class="alert-link"&gt;...&lt;/a&gt;
+&lt;/div&gt;
+</pre>
+
+<h2>Progress Bars</h2>
+<div class="progress">
+  <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;">
+    60%
+  </div>
+</div>
+<pre>
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;"&gt;
+    60%
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="progress">
+  <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em;">
+    0%
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar" role="progressbar" aria-valuenow="2" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em; width: 2%;">
+    2%
+  </div>
+</div>
+<pre>
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em;"&gt;
+    0%
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar" role="progressbar" aria-valuenow="2" aria-valuemin="0" aria-valuemax="100" style="min-width: 2em; width: 2%;"&gt;
+    2%
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="progress">
+  <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%">
+    <span class="sr-only">40% Complete (success)</span>
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar progress-bar-info" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%">
+    <span class="sr-only">20% Complete</span>
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar progress-bar-warning" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%">
+    <span class="sr-only">60% Complete (warning)</span>
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%">
+    <span class="sr-only">80% Complete (danger)</span>
+  </div>
+</div>
+<pre>
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%"&gt;
+    &lt;span class="sr-only"&gt;40% Complete (success)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-info" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%"&gt;
+    &lt;span class="sr-only"&gt;20% Complete&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-warning" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%"&gt;
+    &lt;span class="sr-only"&gt;60% Complete (warning)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%"&gt;
+    &lt;span class="sr-only"&gt;80% Complete (danger)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="progress">
+  <div class="progress-bar progress-bar-success progress-bar-striped" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%">
+    <span class="sr-only">40% Complete (success)</span>
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar progress-bar-info progress-bar-striped" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%">
+    <span class="sr-only">20% Complete</span>
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar progress-bar-warning progress-bar-striped" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%">
+    <span class="sr-only">60% Complete (warning)</span>
+  </div>
+</div>
+<div class="progress">
+  <div class="progress-bar progress-bar-danger progress-bar-striped" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%">
+    <span class="sr-only">80% Complete (danger)</span>
+  </div>
+</div>
+
+<pre>
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-success progress-bar-striped" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%"&gt;
+    &lt;span class="sr-only"&gt;40% Complete (success)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-info progress-bar-striped" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%"&gt;
+    &lt;span class="sr-only"&gt;20% Complete&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-warning progress-bar-striped" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%"&gt;
+    &lt;span class="sr-only"&gt;60% Complete (warning)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-danger progress-bar-striped" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%"&gt;
+    &lt;span class="sr-only"&gt;80% Complete (danger)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<div class="progress">
+  <div class="progress-bar progress-bar-success" style="width: 35%">
+    <span class="sr-only">35% Complete (success)</span>
+  </div>
+  <div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%">
+    <span class="sr-only">20% Complete (warning)</span>
+  </div>
+  <div class="progress-bar progress-bar-danger" style="width: 10%">
+    <span class="sr-only">10% Complete (danger)</span>
+  </div>
+</div>
+<pre>
+&lt;div class="progress"&gt;
+  &lt;div class="progress-bar progress-bar-success" style="width: 35%"&gt;
+    &lt;span class="sr-only"&gt;35% Complete (success)&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%"&gt;
+    &lt;span class="sr-only"&gt;20% Complete (warning)&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;div class="progress-bar progress-bar-danger" style="width: 10%"&gt;
+    &lt;span class="sr-only"&gt;10% Complete (danger)&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+
+<h2>List Group</h2>
+<ul class="list-group">
+  <li class="list-group-item"><span class="badge">14</span>Cras justo odio</li>
+  <li class="list-group-item">Dapibus ac facilisis in</li>
+  <li class="list-group-item">Morbi leo risus</li>
+  <li class="list-group-item">Porta ac consectetur ac</li>
+  <li class="list-group-item">Vestibulum at eros</li>
+</ul>
+
+<pre>
+&lt;ul class="list-group"&gt;
+  &lt;li class="list-group-item"&gt;&lt;span class="badge"&gt;14&lt;/span&gt;Cras justo odio&lt;/li&gt;
+  &lt;li class="list-group-item"&gt;Dapibus ac facilisis in&lt;/li&gt;
+  &lt;li class="list-group-item"&gt;Morbi leo risus&lt;/li&gt;
+  &lt;li class="list-group-item"&gt;Porta ac consectetur ac&lt;/li&gt;
+  &lt;li class="list-group-item"&gt;Vestibulum at eros&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<h3>Linked Items</h3>
+<div class="list-group">
+  <a href="#" class="list-group-item active">
+    Cras justo odio
+  </a>
+  <a href="#" class="list-group-item">Dapibus ac facilisis in</a>
+  <a href="#" class="list-group-item">Morbi leo risus</a>
+  <a href="#" class="list-group-item">Porta ac consectetur ac</a>
+  <a href="#" class="list-group-item">Vestibulum at eros</a>
+</div>
+
+<pre>
+&lt;div class="list-group"&gt;
+  &lt;a href="#" class="list-group-item active"&gt;
+    Cras justo odio
+  &lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Dapibus ac facilisis in&lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Morbi leo risus&lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Porta ac consectetur ac&lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Vestibulum at eros&lt;/a&gt;
+&lt;/div&gt;
+</pre>
+
+<h3>List Group Button Items</h3>
+<div class="list-group">
+  <button type="button" class="list-group-item">Cras justo odio</button>
+  <button type="button" class="list-group-item">Dapibus ac facilisis in</button>
+  <button type="button" class="list-group-item">Morbi leo risus</button>
+  <button type="button" class="list-group-item">Porta ac consectetur ac</button>
+  <button type="button" class="list-group-item">Vestibulum at eros</button>
+</div>
+
+<pre>
+&lt;div class="list-group"&gt;
+  &lt;button type="button" class="list-group-item"&gt;Cras justo odio&lt;/button&gt;
+  &lt;button type="button" class="list-group-item"&gt;Dapibus ac facilisis in&lt;/button&gt;
+  &lt;button type="button" class="list-group-item"&gt;Morbi leo risus&lt;/button&gt;
+  &lt;button type="button" class="list-group-item"&gt;Porta ac consectetur ac&lt;/button&gt;
+  &lt;button type="button" class="list-group-item"&gt;Vestibulum at eros&lt;/button&gt;
+&lt;/div&gt;
+</pre>
+
+<h3>Disabled State</h3>
+<div class="list-group">
+  <a href="#" class="list-group-item disabled">
+    Cras justo odio
+  </a>
+  <a href="#" class="list-group-item">Dapibus ac facilisis in</a>
+  <a href="#" class="list-group-item">Morbi leo risus</a>
+  <a href="#" class="list-group-item">Porta ac consectetur ac</a>
+  <a href="#" class="list-group-item">Vestibulum at eros</a>
+</div>
+
+<pre>
+&lt;div class="list-group"&gt;
+  &lt;a href="#" class="list-group-item disabled"&gt;
+    Cras justo odio
+  &lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Dapibus ac facilisis in&lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Morbi leo risus&lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Porta ac consectetur ac&lt;/a&gt;
+  &lt;a href="#" class="list-group-item"&gt;Vestibulum at eros&lt;/a&gt;
+&lt;/div&gt;
+</pre>
+
+<h3>Contextual Classes</h3>
+<ul class="list-group">
+  <li class="list-group-item list-group-item-success">Dapibus ac facilisis in</li>
+  <li class="list-group-item list-group-item-info">Cras sit amet nibh libero</li>
+  <li class="list-group-item list-group-item-warning">Porta ac consectetur ac</li>
+  <li class="list-group-item list-group-item-danger">Vestibulum at eros</li>
+</ul>
+<div class="list-group">
+  <a href="#" class="list-group-item list-group-item-success">Dapibus ac facilisis in</a>
+  <a href="#" class="list-group-item list-group-item-info">Cras sit amet nibh libero</a>
+  <a href="#" class="list-group-item list-group-item-warning">Porta ac consectetur ac</a>
+  <a href="#" class="list-group-item list-group-item-danger">Vestibulum at eros</a>
+</div>
+
+<pre>
+&lt;ul class="list-group"&gt;
+  &lt;li class="list-group-item list-group-item-success"&gt;Dapibus ac facilisis in&lt;/li&gt;
+  &lt;li class="list-group-item list-group-item-info"&gt;Cras sit amet nibh libero&lt;/li&gt;
+  &lt;li class="list-group-item list-group-item-warning"&gt;Porta ac consectetur ac&lt;/li&gt;
+  &lt;li class="list-group-item list-group-item-danger"&gt;Vestibulum at eros&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="list-group"&gt;
+  &lt;a href="#" class="list-group-item list-group-item-success"&gt;Dapibus ac facilisis in&lt;/a&gt;
+  &lt;a href="#" class="list-group-item list-group-item-info"&gt;Cras sit amet nibh libero&lt;/a&gt;
+  &lt;a href="#" class="list-group-item list-group-item-warning"&gt;Porta ac consectetur ac&lt;/a&gt;
+  &lt;a href="#" class="list-group-item list-group-item-danger"&gt;Vestibulum at eros&lt;/a&gt;
+&lt;/div&gt;
+</pre>
+
+<h3>List Group Custom Content</h3>
+
+<div class="list-group"> 
+	<a href="#" class="list-group-item active"> 
+		<h4 class="list-group-item-heading">List group item heading</h4> 
+		<p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> 
+	</a> 
+	<a href="#" class="list-group-item"> 
+		<h4 class="list-group-item-heading">List group item heading</h4> 
+		<p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> 
+	</a> 
+	<a href="#" class="list-group-item"> 
+		<h4 class="list-group-item-heading">List group item heading</h4> 
+		<p class="list-group-item-text">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p> 
+	</a> 
+</div>
+
+<pre>
+&lt;div class="list-group"&gt; 
+	&lt;a href="#" class="list-group-item active"&gt; 
+		&lt;h4 class="list-group-item-heading"&gt;List group item heading&lt;/h4&gt; 
+		&lt;p class="list-group-item-text"&gt;Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.&lt;/p&gt; 
+	&lt;/a&gt; 
+	&lt;a href="#" class="list-group-item"&gt; 
+		&lt;h4 class="list-group-item-heading"&gt;List group item heading&lt;/h4&gt; 
+		&lt;p class="list-group-item-text"&gt;Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.&lt;/p&gt; 
+	&lt;/a&gt; 
+	&lt;a href="#" class="list-group-item"&gt; 
+		&lt;h4 class="list-group-item-heading"&gt;List group item heading&lt;/h4&gt; 
+		&lt;p class="list-group-item-text"&gt;Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.&lt;/p&gt; 
+	&lt;/a&gt; 
 &lt;/div&gt;
 </pre>
 
