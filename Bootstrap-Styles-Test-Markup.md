@@ -2482,11 +2482,29 @@ To edit settings, press &lt;kbd&gt;&lt;kbd&gt;ctrl&lt;/kbd&gt; + &lt;kbd&gt;,&lt
 </div>
 
 <div class="panel panel-default">
+<div class="panel-heading">Panel heading without title, but with a <a href="#">test link</a> in the heading</div>
+
+<div class="panel-body">
+Panel content in just a div with a <a href="#">test link</a>
+<p>Panel content in a paragraph with a <a href="#">test link</a></p>
+</div>
+</div>
+
+<div class="panel panel-default">
 <div class="panel-heading">
 <h3 class="panel-title">Panel title</h3>
 </div>
 
 <div class="panel-body">Panel content</div>
+</div>
+
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">Panel title and with a <a href="#">test link</a> in the heading</h3>
+</div>
+
+<div class="panel-body">Panel content in just a div with a <a href="#">test link</a>
+<p>Panel content in a paragraph with a <a href="#">test link</a></p></div>
 </div>
 
 <pre>
