@@ -2540,9 +2540,11 @@ Panel content in just a div with a <a href="#">test link</a>
 &lt;/div&gt;
 </pre>
 
+<h3>Contextual Panel Titles</h3>
+
 <div class="panel panel-primary">
 <div class="panel-heading">
-<h3 class="panel-title">Panel title</h3>
+<h3 class="panel-title">Panel title with an <a href="#">inline link</a> in the middle</h3>
 </div>
 
 <div class="panel-body">Panel content</div>
@@ -2550,7 +2552,7 @@ Panel content in just a div with a <a href="#">test link</a>
 
 <div class="panel panel-success">
 <div class="panel-heading">
-<h3 class="panel-title">Panel title</h3>
+<h3 class="panel-title">Panel title with an <a href="#">inline link</a> in the middle</h3>
 </div>
 
 <div class="panel-body">Panel content</div>
@@ -2558,7 +2560,7 @@ Panel content in just a div with a <a href="#">test link</a>
 
 <div class="panel panel-info">
 <div class="panel-heading">
-<h3 class="panel-title">Panel title</h3>
+<h3 class="panel-title">Panel title with an <a href="#">inline link</a> in the middle</h3>
 </div>
 
 <div class="panel-body">Panel content</div>
@@ -2566,7 +2568,7 @@ Panel content in just a div with a <a href="#">test link</a>
 
 <div class="panel panel-warning">
 <div class="panel-heading">
-<h3 class="panel-title">Panel title</h3>
+<h3 class="panel-title">Panel title with an <a href="#">inline link</a> in the middle</h3>
 </div>
 
 <div class="panel-body">Panel content</div>
@@ -2574,7 +2576,7 @@ Panel content in just a div with a <a href="#">test link</a>
 
 <div class="panel panel-danger">
 <div class="panel-heading">
-<h3 class="panel-title">Panel title</h3>
+<h3 class="panel-title">Panel title with an <a href="#">inline link</a> in the middle</h3>
 </div>
 
 <div class="panel-body">Panel content</div>
