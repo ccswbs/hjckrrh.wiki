@@ -1,11 +1,12 @@
-# Developers
+# Pull Request Testing Procedure 
+## Developers
 
 For each pull request
 - Include a brief description of how the fix works (feel free to include screenshots if relevant)
 - Include a list of recommended "bare minimum things to test"
 - Screenshots can be helpful
 
-# Testers
+## Testers
 - Use a fresh install when testing
 - Review the Features page (/admin/structure/features) to see how the default state of features are affected by the code changes
 - Review the branch on a Staging environment to see how the Features default state is affected
