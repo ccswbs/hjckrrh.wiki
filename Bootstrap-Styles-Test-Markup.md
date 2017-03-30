@@ -2652,6 +2652,11 @@ Panel content in just a div with a <a href="#">test link</a>
 
 <div class="well well-sm">Look, I'm in a small well!</div>
 
+<div class="well">
+Look, I'm in text in a div in a well!
+<p>I'm paragraph text in a well with an <a href="#">inline link</a> in the middle!</a>
+</div>
+
 <pre>
 &lt;div class="well"&gt; Look, I'm in a well! &lt;/div&gt;
 &lt;div class="well well-lg"&gt; Look, I'm in a large well! &lt;/div&gt;
