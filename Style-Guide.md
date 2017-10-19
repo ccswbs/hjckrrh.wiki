@@ -14,7 +14,7 @@ The following guide can assist you with structuring and styling content on a pag
 
 The following code snippets demonstrate the style classes you would use to style a button or a link so that it looks like a button. You can control the colour and size of each button.
 
-### When to use a button vs a link
+## When to use a button vs a link
 If clicking the button causes the user to go to a different page, use a link. 
 ```HTML
 <a href="#" class="btn btn-default>Link styled as a button</a>
@@ -24,9 +24,9 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <button class="btn btn-default>Button that causes a change on the current page</button>
 ```
 
-### Colours
+## Colours
 
-#### Default / White
+### Default / White
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/whiteButton.jpg)
 
 ```HTML
@@ -35,7 +35,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-default">Default</a>
 ```
 
-#### Primary / Blue
+### Primary / Blue
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/primaryBlueButton.jpg)
 
 ```HTML
@@ -43,7 +43,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <button type="button" class="btn btn-primary">Primary</button>
 <a href="#" class="btn btn-primary">Primary</a>
 ```
-#### Success / Green
+### Success / Green
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/successGreenButton.jpg)
 
 ```HTML
@@ -52,7 +52,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-success">Success</a>
 ```
 
-#### Info / Grey
+### Info / Grey
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/infoGreyButton.jpg)
 
 ```HTML
@@ -61,7 +61,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-info">Info</a>
 ```
 
-#### Warning / Orange
+### Warning / Orange
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/warningOrangeButton.jpg)
 
 ```HTML
@@ -70,7 +70,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-warning">Warning</a>
 ```
 
-#### Danger / Red
+### Danger / Red
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/dangerRedButton.jpg)
 
 ```HTML
@@ -79,9 +79,9 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-danger">Danger</a>
 ```
 
-### Sizes
+## Sizes
 
-#### Large
+### Large
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/largeButton.jpg)
 
 ```HTML
@@ -90,7 +90,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-default btn-lg">Large</a>
 ```
 
-#### Small
+### Small
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/smallButton.jpg)
 
 ```HTML
@@ -99,7 +99,7 @@ If clicking the button triggers a change on the page (but does not go to a diffe
 <a href="#" class="btn btn-default btn-sm">Small</a>
 ```
 
-#### Full Width
+### Full Width
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/fullWidthButton.jpg)
 
 ```HTML
@@ -125,8 +125,8 @@ The following code snippets demonstrates a button toggle that will show or hide 
 
 # Images
 
-### Shapes
-#### Rounded Images
+## Shapes
+### Rounded Images
 This demonstrates an image with rounded corners using the img-rounded class.
 ```HTML
 <img src="/link/to/image" class="img-responsive img-rounded" />
@@ -145,38 +145,37 @@ This demonstrates a circular image using the img-circle class.
 ```
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/circleImage.jpg)
 
-### Aligning Images
+## Aligning Images
 
-####Centering Images
+### Centering Images
 Avoid using ```<center>``` to center images on the page. Instead, use the "center-block" class.
 
 ```HTML
 <img src="..." class="img-responsive center-block" alt="Descriptive alt text" />
 ```
 
-####Floating Images Left
+### Floating Images Left
 Use the "pull-left" or "pull-right" classes to float images left or right.
 ```HTML
 <img src="..." class="img-responsive pull-left" alt="Descriptive alt text" />
 ```
 
-####Floating Images Right
+### Floating Images Right
 
 ```HTML
 <img src="..." class="img-responsive pull-right" alt="Descriptive alt text" />
 ```
 
-####Clearing Floated Images
+### Clearing Floated Images
 To clear a float, you can put a "clearfix" class on the parent element.
 
 ```HTML
 <div class="clearfix"><img src="..." class="img-responsive pull-right" alt="Descriptive alt text" /></div>
 ```
 
+## Creating a Responsive Image Grid
 
-### Creating a Responsive Image Grid
-
-#### 2 Column Responsive Image Grid
+### 2 Column Responsive Image Grid
 Use the following code to create one row of a 2 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
 
 ```HTML
@@ -198,7 +197,7 @@ Use the following code to create one row of a 2 column grid. Repeat for as many 
 ```
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/imageGrid.jpg)
 
-#### 3 Column Responsive Image Grid
+### 3 Column Responsive Image Grid
 Use the following code to create one row of a 3 column grid. Repeat for as many rows as you need. Remember to replace each img element with a decorative image that relates to the associated text link.
 
 ```HTML
@@ -227,7 +226,7 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
 ```
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/imageGrid3.jpg)
 
-#Slideshows
+# Slideshows
 Use the following code to create an inline paginated slideshow.
 
 ```HTML
@@ -331,7 +330,7 @@ Start with content that has a heading, e.g.
 <p>More text here</p>
 ```
 
-To make the section collapsible, it needs to be wrapped in div tags like this:
+To make the section collapsible, it needs to be wrapped in `div` tags like this:
 
 ```HTML
 <div>
@@ -340,7 +339,7 @@ To make the section collapsible, it needs to be wrapped in div tags like this:
 </div>
 ```
 
-After you've put the content in a div, give that div the class name "collapse" and a unique ID:
+After you've put the content in a div, give that div the class name `collapse` and a unique ID:
 
 ```HTML
 <div class="collapse" id="uniqueID">
@@ -355,7 +354,7 @@ Now turn your section title into a link with the following code:
 <h2><a href="#uniqueName" data-target="#uniqueName">Section Title</a></h2>
 ```
 
-Note that href and data-target both have to equal the unique ID of the div. This is so the link, when clicked, knows which div it's supposed to expand or collapse. So If you want multiple divs on page that can be expanded or collapsed, each one must have a unique ID.
+Note that `href` and `data-target` both have to equal the unique ID of the div. This is so the link, when clicked, knows which div it's supposed to expand or collapse. So If you want multiple divs on page that can be expanded or collapsed, each one must have a unique ID.
 
 ## Equal Height Boxes
 
@@ -402,3 +401,7 @@ Code for an individual box is:
     </div>
 </div>
 ```
+
+The bootstrap class `col-md-4` means you'll have, if screen space permits, a maximum of 3 boxes in a row. The `flex-col` class ensures the button always appears under the list of items (as opposed to, say, floating right next to it). The `well` class is optional for getting the grey background and border effect.
+
+The `flex-grow` class, applied to the list, pushes the button down to the bottom of the box (as opposed to right beneath the list). The `list-narrow` class is optional, meant for applying a smaller font size and shorter line heights (as opposed to how default body text looks).
