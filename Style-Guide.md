@@ -318,6 +318,8 @@ This code snippet demonstrates the method you would use to create a listing of c
 - Only need a single "media-listing-page" tag around all article tags
 - You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
 
+![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/leftAllignedImage.jpg)
+
 ## Expand-Collapse headers
 
 Start with content that has a heading, e.g.
@@ -329,7 +331,7 @@ Start with content that has a heading, e.g.
 <p>More text here</p>
 ```
 
-To make the section collapsible, it needs to be wrapped in <div> tags like this:
+To make the section collapsible, it needs to be wrapped in div tags like this:
 
 ```
 <h2>Section Title</h2>
@@ -356,5 +358,3 @@ Now turn your section title into a link with the following code:
 ```
 
 Note that href and data-target both have to equal the unique ID of the div. This is so the link, when clicked, knows which div it's supposed to expand or collapse. So If you want multiple divs on page that can be expanded or collapsed, each one must have a unique ID.
-
-![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/leftAllignedImage.jpg)
