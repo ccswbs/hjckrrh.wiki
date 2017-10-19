@@ -266,7 +266,7 @@ Use the following code to create an inline paginated slideshow.
 
 # Templates
 
-##Two Columns
+## Two Columns
 This code snippet demonstrates the method you would use to create two columns.
 
 ```HTML
@@ -317,5 +317,44 @@ This code snippet demonstrates the method you would use to create a listing of c
 - Add more "<article class='row media'>" tags to add new content
 - Only need a single "media-listing-page" tag around all article tags
 - You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
+
+## Expand-Collapse headers
+
+Start with content that has a heading, e.g.
+
+```
+<h2>Section Title</h2>
+
+<p>Section text here</p>
+<p>More text here</p>
+```
+
+To make the section collapsible, it needs to be wrapped in <div> tags like this:
+
+```
+<h2>Section Title</h2>
+
+<div>
+<p>Section text here</p>
+<p>More text here</p>
+</div>
+```
+
+After you've put the content in a div, give that div the class name "collapse" and a unique ID:
+
+```
+<div class="collapse" id="uniqueID">
+<p>Section text here</p>
+<p>More text here</p>
+</div>
+```
+
+Now turn your section title into a link with the following code:
+
+```
+<h2><a href="#uniqueName" data-target="#uniqueName">Section Title</a></h2>
+```
+
+Note that href and data-target both have to equal the unique ID of the div. This is so the link, when clicked, knows which div it's supposed to expand or collapse. So If you want multiple divs on page that can be expanded or collapsed, each one must have a unique ID.
 
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/leftAllignedImage.jpg)
