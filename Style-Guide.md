@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 The following guide can assist you with structuring and styling content on a page using the AODA Drupal Theme. Many of the recommended code snippets are from the Bootstrap Framework. Visit [Bootstrap CSS](http://getbootstrap.com/css/) for a full list of CSS classes.
 
@@ -264,7 +264,7 @@ Use the following code to create an inline paginated slideshow.
 ```
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/slideshow.jpg)
 
-#Templates
+# Templates
 
 ##Two Columns
 This code snippet demonstrates the method you would use to create two columns.
