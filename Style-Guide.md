@@ -320,11 +320,11 @@ This code snippet demonstrates the method you would use to create a listing of c
 
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/leftAllignedImage.jpg)
 
-## Expand-Collapse headers
+## Headings that expand and collapse sections
 
 Start with content that has a heading, e.g.
 
-```
+```HTML
 <h2>Section Title</h2>
 
 <p>Section text here</p>
@@ -333,9 +333,7 @@ Start with content that has a heading, e.g.
 
 To make the section collapsible, it needs to be wrapped in div tags like this:
 
-```
-<h2>Section Title</h2>
-
+```HTML
 <div>
 <p>Section text here</p>
 <p>More text here</p>
@@ -344,7 +342,7 @@ To make the section collapsible, it needs to be wrapped in div tags like this:
 
 After you've put the content in a div, give that div the class name "collapse" and a unique ID:
 
-```
+```HTML
 <div class="collapse" id="uniqueID">
 <p>Section text here</p>
 <p>More text here</p>
@@ -353,8 +351,54 @@ After you've put the content in a div, give that div the class name "collapse" a
 
 Now turn your section title into a link with the following code:
 
-```
+```HTML
 <h2><a href="#uniqueName" data-target="#uniqueName">Section Title</a></h2>
 ```
 
 Note that href and data-target both have to equal the unique ID of the div. This is so the link, when clicked, knows which div it's supposed to expand or collapse. So If you want multiple divs on page that can be expanded or collapsed, each one must have a unique ID.
+
+## Equal Height Boxes
+
+**NOTE:** This will be available in the next release
+
+Code for the boxes is structured as follows:
+
+```HTML
+<div class="row row-flex row-flex-wrap">
+    <div class="col-md-4">
+        <div class="flex-col well">
+            <ul class="flex-grow list-narrow">
+                <li>Lorem ipsum</li>
+                <li>Dolor sit amet</li>
+                <li>Consectetur adipiscing</li>
+                <li>Sed do eiusmod</li>
+                <li>Tempor incididunt</li>
+                <li>Labore et dolore</li>
+            </ul>
+            <p class="rtecenter"><a href="#" class="btn btn-info btn-sm">Learn more</a></p>
+        </div>
+    </div>
+</div>
+```
+
+Code for the box container is:
+```HTML
+<div class="row row-flex row-flex-wrap"> ... </div>
+```
+
+Code for an individual box is:
+```HTML
+<div class="col-md-4">
+    <div class="flex-col well">
+        <ul class="flex-grow list-narrow">
+            <li>Lorem ipsum</li>
+            <li>Dolor sit amet</li>
+            <li>Consectetur adipiscing</li>
+            <li>Sed do eiusmod</li>
+            <li>Tempor incididunt</li>
+            <li>Labore et dolore</li>
+        </ul>
+        <p class="rtecenter"><a href="#" class="btn btn-info btn-sm">Learn more</a></p>
+    </div>
+</div>
+```
