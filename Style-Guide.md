@@ -356,6 +356,23 @@ Now turn your section title into a link with the following code:
 
 Note that `href` and `data-target` both have to equal the unique ID of the div. This is so the link, when clicked, knows which div it's supposed to expand or collapse. So If you want multiple divs on page that can be expanded or collapsed, each one must have a unique ID.
 
+**Note:** If you want a section to be expanded by default when a page loads instead of hidden/collapsed, rewrite the link heading code as follows:
+
+```HTML
+<h2><a data-toggle="collapse" data-target="#section2" href="#section2">Section title here</a></h2>
+```
+
+That is, remove the code `class=collapsed` (when you include `class=collapsed`, it makes the link show up with a "Plus" icon to indicate the content can be expanded. This "Plus" icon changes to a "Minus" when the content is expanded). You also need to change the section's `div` code from:
+
+```HTML
+<div class="collapse">
+```
+to:
+
+```HTML
+<div class="collapse in">
+```
+
 ## Equal Height Boxes
 
 **NOTE:** This will be available in the next release
