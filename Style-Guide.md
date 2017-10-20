@@ -375,7 +375,9 @@ to:
 
 ## Equal Height Boxes
 
-**NOTE:** This will be available in the next release
+**Note as of 10/20/2017:** This will be available in the next release, v23.0
+
+![Image of equal height boxes](/ccswbs/UoGd7-Training/blob/master/images/image.png)
 
 Code for the boxes is structured as follows:
 
@@ -422,3 +424,4 @@ Code for an individual box is:
 The bootstrap class `col-md-4` means you'll have, if screen space permits, a maximum of 3 boxes in a row. The `flex-col` class ensures the button always appears under the list of items (as opposed to, say, floating right next to it). The `well` class is optional for getting the grey background and border effect.
 
 The `flex-grow` class, applied to the list, pushes the button down to the bottom of the box (as opposed to right beneath the list). The `list-narrow` class is optional, meant for applying a smaller font size and shorter line heights (as opposed to how default body text looks).
+
