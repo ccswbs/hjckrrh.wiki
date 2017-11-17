@@ -313,7 +313,7 @@ This code snippet demonstrates the method you would use to create a listing of c
 ```
 
 ### Notes:
-- Add more "<article class='row media'>" tags to add new content
+- Add more `<article class='row media'>` tags to add new content
 - Only need a single "media-listing-page" tag around all article tags
 - You may need to use "Full HTML" mode before entering this HTML code. Note that only site managers have access to this mode.
 
