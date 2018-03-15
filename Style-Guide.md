@@ -173,6 +173,27 @@ To clear a float, you can put a "clearfix" class on the parent element.
 <div class="clearfix"><img src="..." class="img-responsive pull-right" alt="Descriptive alt text" /></div>
 ```
 
+## Image Captions
+
+Use the following code to add a formatted caption to your image:
+
+```HTML
+<figure class="thumbnail">
+    <img alt="" class="img-responsive img-rounded" src="/src/for/your/image" />
+    <figcaption class="caption">Your caption text here</figcaption>
+</figure>
+```
+
+**Note:** the `img-rounded` class is optional. The code above will provide the following effect:
+
+By default, the border expands to fill available width in the area where the image has been placed. If you don't want that much white space on either side, you can either use a larger image or apply the `pull-left` or `pull-right` class to `figure` like so:
+
+`<figure class="thumbnail pull-right">`
+
+...which will give you the following effect:
+
+
+
 ## Creating a Responsive Image Grid
 
 ### 2 Column Responsive Image Grid
