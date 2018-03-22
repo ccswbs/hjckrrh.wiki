@@ -5,10 +5,28 @@ The following guide can assist you with structuring and styling content on a pag
 # Table of Contents
 
 1. [Buttons](#buttons)
+    1. [When to use a button vs a link](#when-to-use-a-button-vs-a-link)
+    2. [Colours](#colours)
+    3. [Sizes](#sizes)
+    4. [Expanding and Collapsing Buttons](#expanding-and-collapsing-buttons)
 2. [Images](#images)
+    1. [Shapes](#shapes)
+    2. [Aligning images](#aligning-images)
+        1. [Centering Images](#centering-images)
+        2. [Floating Images left](#floating-images-left)
+        3. [Floating Images Right](#floating-images-right)
+        4. [Clearing Floated Images](#clearing-floated-images)
+    3. [Images with Captions](#images-with-captions)
+    4. [Creating a Responsive Image Grid](#creating-a-responsive-image-grid)
+        1. [2 Column Responsive Image Grid](#2-column-responsive-image-grid)
+        2. [3 Column Responsive Image Grid](#3-column-responsive-image-grid)
 3. [Slideshows](#slideshows)
 4. [Templates](#templates)
-
+    1. [Two Columns](#two-columns)
+    2. [Listing text content with a left-aligned image](#listing-text-content-with-a-left-aligned-image)
+    3. [Headings that expand and collapse sections](#headings-that-expand-and-collapse-sections)
+    4. [Equal height boxes](#equal-height-boxes)
+ 
 # Buttons
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/buttons.jpg)
 
