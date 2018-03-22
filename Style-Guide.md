@@ -416,8 +416,6 @@ to:
 
 ## Equal Height Boxes
 
-**Note as of 10/20/2017:** This will be available in the next release, v23.0
-
 ![Image of equal height boxes](/ccswbs/UoGd7-Training/blob/master/images/image.png)
 
 Code for the boxes is structured as follows:
@@ -466,3 +464,82 @@ The bootstrap class `col-md-4` means you'll have, if screen space permits, a max
 
 The `flex-grow` class, applied to the list, pushes the button down to the bottom of the box (as opposed to right beneath the list). The `list-narrow` class is optional, meant for applying a smaller font size and shorter line heights (as opposed to how default body text looks).
 
+## Tabbed Layouts
+
+These are useful for content-heavy Profile pages. Please note that all sections must be in the *Body* field in order for this to work.
+
+First create a list:
+
+```HTML
+<ul>
+	<li>Biography</li>
+	<li>Research</li>
+	<li>Publications</li>
+	<li>Awards</li>
+</ul>
+```
+
+Then turn the list items into anchor links:
+
+```HTML
+<ul>
+	<li><a href="#bio">Biography</a></li>
+	<li><a href="#research">Research</a></li>
+	<li><a href="#pub">Publications</a></li>
+	<li><a href="#awards">Awards</a></li>
+</ul>
+```
+
+Now add the classes and other code to turn the list into navigation tabs:
+
+```HTML
+<ul class="nav nav-tabs">
+	<li class="active"><a data-toggle="tab" href="#bio">Biography</a></li>
+	<li><a data-toggle="tab" href="#research">Research</a></li>
+	<li><a data-toggle="tab" href="#pub">Publications</a></li>
+	<li><a data-toggle="tab" href="#awards">Awards</a></li>
+	<li><a data-toggle="tab" href="#test">Test</a></li>
+</ul>
+```
+
+**Note:** `class="active"` is what you add to the first tab (i.e. the tab that should be active and displayed upon page load). 
+
+For the tabbed content, you need the following structure:
+
+```HTML
+<div class="tab-content">
+    <div class="tab-pane" id="tab1">
+    <div class="tab-pane" id="tab2">
+</div>
+```
+
+That is, one wrapper div to hold all the tabs, and then inner divs to hold the content for each tab. For the navigation menu above, we'd use the following (please note how div IDs match the anchor links):
+
+```HTML
+<div class="tab-content">
+    <div class="tab-pane fade in active" id="bio">
+        <h3>Biography</h3>
+        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+        <p>At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
+    </div>
+    <div class="tab-pane fade" id="research">
+        <h3>Research</h3>
+        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. </p>
+    </div>
+    <div class="tab-pane fade" id="pub">
+        <h3>Publications</h3>
+        <ol>
+            <li>Lorem</li>
+            <li>Ipsum</li>
+            <li>Dolor</li>
+        </ol>
+    </div>
+    <div class="tab-pane fade" id="awards">
+        <h3>Awards</h3>
+        <ul>
+            <li>Sit</li>
+            <li>Amet<li>
+        </ul>
+    </div>
+</div>
+```
