@@ -26,7 +26,8 @@ The following guide can assist you with structuring and styling content on a pag
     2. [Listing text content with a left-aligned image](#listing-text-content-with-a-left-aligned-image)
     3. [Headings that expand and collapse sections](#headings-that-expand-and-collapse-sections)
     4. [Equal height boxes](#equal-height-boxes)
- 
+    5. [Tabbed Layouts](#tabbed-layouts)
+
 # Buttons
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/buttons.jpg)
 
@@ -498,7 +499,6 @@ Now add the classes and other code to turn the list into navigation tabs:
 	<li><a data-toggle="tab" href="#research">Research</a></li>
 	<li><a data-toggle="tab" href="#pub">Publications</a></li>
 	<li><a data-toggle="tab" href="#awards">Awards</a></li>
-	<li><a data-toggle="tab" href="#test">Test</a></li>
 </ul>
 ```
 
@@ -538,7 +538,7 @@ That is, one wrapper div to hold all the tabs, and then inner divs to hold the c
         <h3>Awards</h3>
         <ul>
             <li>Sit</li>
-            <li>Amet<li>
+            <li>Amet</li>
         </ul>
     </div>
 </div>
