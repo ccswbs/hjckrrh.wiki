@@ -467,6 +467,8 @@ The `flex-grow` class, applied to the list, pushes the button down to the bottom
 
 ## Tabbed Layouts
 
+![Image of tabbed Profile](/ccswbs/UoGd7-Training/blob/master/images/gryphon-tabs.PNG)
+
 These are useful for content-heavy Profile pages. Please note that all sections must be in the *Body* field in order for this to work.
 
 First create a list:
