@@ -415,6 +415,30 @@ to:
 <div class="collapse in">
 ```
 
+Complete working example:
+
+```HTML
+<h2><a href="#sec0" data-toggle="collapse">This section expanded by default</a></h2>
+<div class="collapse in" id="sec0">
+<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. </p>
+</div>
+
+<h2><a href="#sec1" class="collapsed" data-toggle="collapse">Section One</a></h2>
+<div class="collapse" id="sec1">
+<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. </p>
+</div>
+
+<h2><a href="#sec2" class="collapsed" data-toggle="collapse">Section Two</a></h2>
+<div class="collapse" id="sec2">
+<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. </p>
+</div>
+
+<h2><a href="#sec3" class="collapsed" data-toggle="collapse">Section Three</a></h2>
+<div class="collapse" id="sec3">
+<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. </p>
+</div>
+```
+
 ## Equal Height Boxes
 
 ![Image of equal height boxes](/ccswbs/UoGd7-Training/blob/master/images/image.png)
