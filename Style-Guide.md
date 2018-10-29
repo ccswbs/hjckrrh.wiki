@@ -270,7 +270,7 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/imageGrid3.jpg)
 
 # Icons
-We are currently using the FontAwesome icon library. To use the icons, make sure to put a non-breaking space between the tags, otherwise ckeditor will remove the icon code when you edit it. eg. HTML ```<i class="fas fa-ghost">&nbsp;</i>```
+We are currently using the FontAwesome icon library. To use the icons, make sure to put a non-breaking space between the tags, otherwise ckeditor will remove the icon code when you edit it. eg.  ```HTML <i class="fas fa-ghost">&nbsp;</i>```
 See the official documentation at: https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use
 
 The cheatsheet of all the available icons is at: https://fontawesome.com/cheatsheet
