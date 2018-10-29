@@ -20,7 +20,7 @@ The following guide can assist you with structuring and styling content on a pag
     4. [Creating a Responsive Image Grid](#creating-a-responsive-image-grid)
         1. [2 Column Responsive Image Grid](#2-column-responsive-image-grid)
         2. [3 Column Responsive Image Grid](#3-column-responsive-image-grid)
-    5. [Fontawesome Icons](#fontawesome)
+    5. [Icons](#Icons)
 3. [Slideshows](#slideshows)
 4. [Templates](#templates)
     1. [Two Columns](#two-columns)
@@ -269,11 +269,10 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
 ```
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/imageGrid3.jpg)
 
-# Font Awesome Icons
-When using the icons, make sure to put a &nbsp; between the tags, otherwise ckeditor will remove
-the code when you edit it. eg. HTML ```<i class="fas fa-ghost">&nbsp;</i>```
+# Icons
+We are currently using the FontAwesome icon library. To use the icons, make sure to put a non-breaking space between the tags, otherwise ckeditor will remove the icon code when you edit it. eg. HTML ```<i class="fas fa-ghost">&nbsp;</i>```
 See the official documentation at: https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use
-The cheatsheet is available at: https://fontawesome.com/cheatsheet
+The cheatsheet of all the available icons is at: https://fontawesome.com/cheatsheet
 
 
 # Slideshows
