@@ -271,7 +271,9 @@ Use the following code to create one row of a 3 column grid. Repeat for as many 
 
 # Icons
 We are currently using the FontAwesome icon library. To use the icons, make sure to put a non-breaking space between the tags, otherwise ckeditor will remove the icon code when you edit it. For example:
+
 ![Image of all bootstrap buttons](/ccswbs/UoGd7-Training/blob/master/images/ghost.PNG)
+
 ```HTML
 <i class="fas fa-ghost">&nbsp;</i>
 ```
