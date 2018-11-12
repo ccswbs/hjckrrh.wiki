@@ -278,6 +278,9 @@ We are currently using the FontAwesome icon library. To use the icons, make sure
 <i class="fas fa-ghost">&nbsp;</i>
 ```
 Different icons may use a different set of classes (eg. "fab" for brand icons):
+
+![image of all bootstrap buttons](ccswbs/UoGd7-Training/blob/master/images/snapchat.png)
+
 ```HTML
 <i class="fab fa-snapchat">&nbsp;</i>
 ```
